@@ -1,10 +1,4 @@
-  
- # Historic image modelling software
- * Micrsoft Photosynth https://medium.com/@dddexperiments/why-i-preserved-photosynth-2f670d5c8dec
- https://ia803009.us.archive.org/29/items/photosynth_ps2_heroes/view_page_75ab592b-908c-4701-ad2c-54d666992692.html
- * Autodesk Realviz
- https://www.fxguide.com/quicktakes/interview-with-autodesk-over-realviz-acquisition/
- 
+
 # Recommended reading
 * A collection of resources on neural rendering: https://pythonrepo.com/repo/weihaox-awesome-neural-rendering
 * https://github.com/natowi/3D-Reconstruction-with-Deep-Learning-Methods
@@ -91,3 +85,11 @@
 # Software Libraries
 * https://github.com/NVIDIAGameWorks/kaolin
 * https://nvlabs.github.io/nvdiffrast
+
+  
+ # Historic image modelling software
+ * Micrsoft Photosynth https://medium.com/@dddexperiments/why-i-preserved-photosynth-2f670d5c8dec
+ https://ia803009.us.archive.org/29/items/photosynth_ps2_heroes/view_page_75ab592b-908c-4701-ad2c-54d666992692.html
+ * Autodesk Realviz
+ https://www.fxguide.com/quicktakes/interview-with-autodesk-over-realviz-acquisition/
+ 
