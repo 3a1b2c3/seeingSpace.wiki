@@ -55,6 +55,10 @@
 * TUM Munich https://www.3dunderstanding.org/publications.html
 * https://rgl.epfl.ch/publications/Nicolet2021Large RGL | Large Steps in Inverse Rendering of Geometry, Realistic Graphics Lab, Same lab as Mitsuba renderer
  
+# Lectures
+*  Sampling and Reconstruction of Visual Appearance: From Denoising to View Synthesis
+CSE 274 Topics in Computer Graphics, Fall 2021, Prof. Ravi Ramamoorthi https://cseweb.ucsd.edu//~viscomp/classes/cse274/fa21/274.html
+
  # DYI
  * https://roblesnotes.com/blog/
  
