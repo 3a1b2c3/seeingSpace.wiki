@@ -199,7 +199,7 @@ While **special cameras and cameras arrangements** have been build to capture li
  <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
  
  
-#####  Local Light Field Fusion (LLFF)<a name="llff">, 2019
+#####  Input format: Local Light Field Fusion (LLFF)<a name="llff">, 2019
 Used in original [Nerf paper](#nerf) for still images, can get light-fields to the nyquist frequency limit.. 
  
 LLFF uses <a href="https://colmap.github.io/">Colmap</a> to calculate the **position of each of the camera*** (poses files), then uses a trained AI to calculate the distance map and from there it generates the MPI, which is the output we'll use to create the MPI videos (and the metadata).
@@ -212,9 +212,7 @@ NDC makes very specific assumptions, that the camera is facing along -z and is e
  * https://bmild.github.io/llff/
  * https://www.youtube.com/watch?v=LY6MgDUzS3M 
 
-Can also be converted to mesh in certain circumstances
-https://github.com/bmild/nerf/blob/master/extract_mesh.ipynb), we need to first infer which locations are occupied by the object. This is done by first create a grid volume in the form of a cuboid covering the whole object, then use the nerf model to predict whether a cell is occupied or not. This is the main reason why mesh construction is only available for 360 inward-facing scenes as forward facing scenes
- 
+
 ##### Multi-plane image (MPI)<a name="mpi">, local layered representation format and DeepMPI representation (2.5 D), 2020
 Deep image or video generation approaches that enable explicit or implicit control of scene properties such as illumination, camera parameters, pose, geometry, appearance, and semantic structure.
 MPIs (rgba) have the ability to produce high-quality novel views of complex scenes in real time and the view consistency that arises from a 3D scene representation (in contrast to neural rendering approaches that decode a separate view for each desired viewpoint).
@@ -227,14 +225,16 @@ Its depth-wise resolution is limited by the number of discrete planes, and thus 
  
 <small><i>Source: https://www.semanticscholar.org/paper/ACORN%3A-Adaptive-Coordinate-Networks-for-Neural-Martel-Lindell/2d0c07aa97b5b422c1ac512b1c184f412a19f28e/</i></small>
  
-**DeepMPI (2020)** extends prior work on multiplane images (MPIs) to model viewing conditions that vary with time.
+**DeepMPI (2020)** extends prior work on multiplane images (MPIs) to model viewing conditions that vary with time
 Our work makes three key contributions: first, a representation, called a
 DeepMPI, for neural rendering that extends prior work on multiplane images
 (MPIs) [68] to model viewing conditions that vary with time; second, a method
 for training DeepMPIs on sparse, unstructured crowdsampled data that is unreg-
 1 [1] describes the plenoptic function as 7D, but we can reduce this to a 4D color lightfield supplemented by time by applying the later observations of [33].
 Crowdsampling the Plenoptic Function 3 istered in time
- 
+
+
+
 ##### Networks, Acorn: Adaptive coordinate networks for neural scene representation, 2021
 ACORN is a hybrid implicit-explicit neural representation that enables large-scale fitting of signals such as shapes or images. The Hybrid implicit-explicit network architecture and training strategy that adaptively allocates resources during training and inference based on the local complexity of a signal of interest. The approach uses a multiscale block-coordinate decomposition, similar to a quadtree or octree, that is optimized during training. The network architecture operates in two stages: using the bulk of the network parameters, a coordinate encoder generates a feature grid in a single forward pass. 
  
@@ -245,9 +245,13 @@ The autors claim the approach is able to represent 3D shapes significantly faste
 
 <small><i>Source: https://www.computationalimaging.org/publications/acorn</i></small>
 
+##### Conversion to mesh or voxel
+The neural network can also be converted to mesh in certain circumstances
+https://github.com/bmild/nerf/blob/master/extract_mesh.ipynb), we need to first infer which locations are occupied by the object. This is done by first create a grid volume in the form of a cuboid covering the whole object, then use the nerf model to predict whether a cell is occupied or not. This is the main reason why mesh construction is only available for 360 inward-facing scenes as forward facing scenes
+ 
 ##### Point-Based Rendering
 ADOP: Approximate Differentiable One-Pixel Point Rendering, abs: https://t.co/npOqsAstAx https://t.co/LE4ZdckQPO
- 
+
 ##### Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">
  
 Proposes a **view-dependent sparse voxel model, Plenoxel (plenoptic volume element)**, that can optimize to the same fidelity as Neural Radiance Fields (NeRFs) without any neural networks. Our typical optimization time is 11 minutes on a single GPU, a speedup of two orders of magnitude compared to NeRF. 
