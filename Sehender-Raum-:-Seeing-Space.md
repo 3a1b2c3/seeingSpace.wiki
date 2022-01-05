@@ -536,6 +536,9 @@ The intrinsic multi-view consistency and smoothness of NeRF benefit semantics by
  
 <small><i>Source:</i></small>
  
+https://github.com/3a1b2c3/seeingSpace/wiki/Related-fields-(Photogrametry,-LIDAR,-SLAM-etc)
+https://github.com/3a1b2c3/seeingSpace/wiki/Important-concepts
+https://github.com/3a1b2c3/seeingSpace/wiki/Recommended-resources-and-reading
 
 # Conclusion
  Over the past year (2020), we’ve learned how to make the rendering process differentiable, and turn it into a deep learning module. This sparks the imagination, because the deep learning motto is: “If it’s differentiable, we can learn through it”. If we know how to differentially go from 3D to 2D, it means we can use deep learning and backpropagation to go back from 2D to 3D as well.
