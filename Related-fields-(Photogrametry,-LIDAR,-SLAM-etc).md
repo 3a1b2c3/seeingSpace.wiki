@@ -1,3 +1,11 @@
+- [Related fields](#related-fields)
+  * [Photogrammetry (first mentioned in 1867)<a name="photogrammetry">](#photogrammetry--first-mentioned-in-1867--a-name--photogrammetry--)
+  * [Temporally Coded Imaging: Time Resolved Imaging (TRI) or Time-of-Flight (ToF) Imaging and LIDAR (1961)<a name="tof">](#temporally-coded-imaging--time-resolved-imaging--tri--or-time-of-flight--tof--imaging-and-lidar--1961--a-name--tof--)
+    + [LIDAR, ca 1960](#lidar--ca-1960)
+  * [Computional imaging for machines (not human observer)](#computional-imaging-for-machines--not-human-observer-)
+    + [Lensless cameras (mid-1990s): Optical images for a computer (not for a human oberserver)](#lensless-cameras--mid-1990s---optical-images-for-a-computer--not-for-a-human-oberserver-)
+    + [Simultaneous localization and mapping: SLAM (1986). Generating machine readable near realtime maps](#simultaneous-localization-and-mapping--slam--1986--generating-machine-readable-near-realtime-maps)
+
 # Related fields 
 ## Photogrammetry (first mentioned in 1867)<a name="photogrammetry"> 
 Photogrammetry is the science of **reconstructing objects and environments that exist in the physical world** through photographs. The technique involves stitching together large collections of overlapping photographs to create **topographical maps, point clouds** and may also produce **2D and 3D digital models**. First mentioned in 1867 it predates digital photography significantly.
