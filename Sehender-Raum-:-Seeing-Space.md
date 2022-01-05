@@ -47,17 +47,7 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
     + [Lensless cameras (mid-1990s): Optical images for a computer (not for a human oberserver)](#lensless-cameras--mid-1990s---optical-images-for-a-computer--not-for-a-human-oberserver-)
     + [Simultaneous localization and mapping: SLAM (1986). Generating machine readable near realtime maps](#simultaneous-localization-and-mapping--slam--1986--generating-machine-readable-near-realtime-maps)
 - [Conclusion](#conclusion)
-- [Important concepts](#important-concepts)
-- [Historic image modelling software](#historic-image-modelling-software)
-- [Recommended reading](#recommended-reading)
-  * [Nerf and Neural Implicit Surfaces](#nerf-and-neural-implicit-surfaces)
-  * [Other](#other)
-- [Academic research groups](#academic-research-groups)
-- [Companies looking into the space](#companies-looking-into-the-space)
-  * [Software](#software)
-  * [DYI](#dyi)
-  * [Hardware](#hardware)
-- [Software Libraries](#software-libraries)
+
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
