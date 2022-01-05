@@ -1,4 +1,3 @@
- 
 # Related fields 
 ## Photogrammetry (first mentioned in 1867)<a name="photogrammetry"> 
 Photogrammetry is the science of **reconstructing objects and environments that exist in the physical world** through photographs. The technique involves stitching together large collections of overlapping photographs to create **topographical maps, point clouds** and may also produce **2D and 3D digital models**. First mentioned in 1867 it predates digital photography significantly.
