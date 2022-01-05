@@ -39,13 +39,6 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
       - [Pose Estimation](#pose-estimation)
     + [Nerf methods in comparison](#nerf-methods-in-comparison)
         * [Open problems / research topics](#open-problems---research-topics)
-- [Related fields](#related-fields)
-  * [Photogrammetry (first mentioned in 1867)<a name="photogrammetry">](#photogrammetry--first-mentioned-in-1867--a-name--photogrammetry--)
-  * [Temporally Coded Imaging: Time Resolved Imaging (TRI) or Time-of-Flight (ToF) Imaging and LIDAR (1961)<a name="tof">](#temporally-coded-imaging--time-resolved-imaging--tri--or-time-of-flight--tof--imaging-and-lidar--1961--a-name--tof--)
-    + [LIDAR, ca 1960](#lidar--ca-1960)
-  * [Computional imaging for machines (not human observer)](#computional-imaging-for-machines--not-human-observer-)
-    + [Lensless cameras (mid-1990s): Optical images for a computer (not for a human oberserver)](#lensless-cameras--mid-1990s---optical-images-for-a-computer--not-for-a-human-oberserver-)
-    + [Simultaneous localization and mapping: SLAM (1986). Generating machine readable near realtime maps](#simultaneous-localization-and-mapping--slam--1986--generating-machine-readable-near-realtime-maps)
 - [Conclusion](#conclusion)
 
 
