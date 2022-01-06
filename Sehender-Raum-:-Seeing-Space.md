@@ -300,6 +300,8 @@ Also called **Differentiable Rendering** it promises to close the loop between c
  
 
 ##### Neural Radiance Fields (NeRF)<a name="nerf"> rendering: Representing Scenes as Neural Radiance Fields, published 2020 Mildenhall
+* https://www.youtube.com/watch?v=nCpGStnayHk Two Minute Papers explonation
+
 NeRF  uses a **differentiable volume rendering** formula to train a coordinate-based multilayer perceptron (MLP)<a name="mlp"> to directly predict color and opacity from 3D position and 2D viewing direction.
 It is a recent and popular **volumetric rendering technique** to generate images is Neural Radiance Fields (NeRF) due to its exceptional simplicity and performance for synthesising high-quality images of complex real-world scenes. 
  
