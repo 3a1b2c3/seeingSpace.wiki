@@ -13,9 +13,10 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
   * [Static 5D and 4D Lightfields: capture and rendering (Andrey Gershun, 1936)](#static-5d-and-4d-lightfields--capture-and-rendering--andrey-gershun--1936-)
     + [Capturing, storing and compressing static and dynamic light fields](#capturing--storing-and-compressing-static-and-dynamic-light-fields)
       - [Neural Scene representations](#neural-scene-representations)
-        * [Local Light Field Fusion (LLFF)<a name="llff">, 2019](#local-light-field-fusion--llff--a-name--llff----2019)
+        * [Input format: Local Light Field Fusion (LLFF)<a name="llff">, 2019](#input-format--local-light-field-fusion--llff--a-name--llff----2019)
         * [Multi-plane image (MPI)<a name="mpi">, local layered representation format and DeepMPI representation (2.5 D), 2020](#multi-plane-image--mpi--a-name--mpi----local-layered-representation-format-and-deepmpi-representation--25-d---2020)
         * [Networks, Acorn: Adaptive coordinate networks for neural scene representation, 2021](#networks--acorn--adaptive-coordinate-networks-for-neural-scene-representation--2021)
+        * [Conversion to mesh or voxel](#conversion-to-mesh-or-voxel)
         * [Point-Based Rendering](#point-based-rendering)
         * [Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">](#plenoxels--radiance-fields-without-neural-networks--2021-a-name--plenoxel--)
       - [Compression](#compression)
@@ -40,7 +41,6 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
     + [Nerf methods in comparison](#nerf-methods-in-comparison)
         * [Open problems / research topics](#open-problems---research-topics)
 - [Conclusion](#conclusion)
-
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
