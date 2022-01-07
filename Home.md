@@ -2,8 +2,8 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
 
 
 
-* Sehender Raum : Seeing Space
-* Related fields (Photogrametry, LIDAR, SLAM etc)
+* Sehender Raum : Seeing Space https://github.com/3a1b2c3/seeingSpace/wiki/Sehender-Raum-:-Seeing-Space
+* Related fields (Photogrametry, LIDAR, SLAM etc) https://github.com/3a1b2c3/seeingSpace/wiki/Related-fields-(Photogrametry,-LIDAR,-SLAM-etc)
 
-* Important concepts
-* Recommended resources and reading
+* Important concepts https://github.com/3a1b2c3/seeingSpace/wiki/Important-concepts
+* Recommended resources and reading https://github.com/3a1b2c3/seeingSpace/wiki/Recommended-resources-and-reading
