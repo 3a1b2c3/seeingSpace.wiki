@@ -1,4 +1,4 @@
-
+http://assimp.sourceforge.net/lib_html/index.html
 https://github.com/irajsb/UE4_Assimp/wiki/How-To-Build#step-3--build-assimp
 data https://github.com/kwea123/nerf_pl/releases to Unreal
 
