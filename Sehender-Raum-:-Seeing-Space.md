@@ -2,7 +2,7 @@
 When I learned about **traditional computer graphics and photogrammetry** I missed the big picture about how all the pieces connect: with hardware, physics and machine learning aspects. It made it harder to understand recent research and its meaning for the field. Rendering 3D models from 2D images remains a challenging problem but incredible progress has been made since I first became interested in the topic 20 years ago (see below)
 
 Catching up with newer research in image based rendering: A TLDR on how traditional **computer graphics fits with computer vision, machine learning and capture hardware**.
-
+unstr
 - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
@@ -365,6 +365,7 @@ mask out transient objects such as people and cars during training and evaluatio
           
 <img src="https://user-images.githubusercontent.com/74843139/135809964-0501661b-2cfa-4ab2-a818-0f60bd6fd152.png" width=500>
 
+
 <small><i>Source: Crowdsampling the Plenoptic Function, 2020</i></small>
                                                                                                                 
 unsupervised manner. The approach takes unstructured Internet photos spanning
@@ -393,8 +394,12 @@ NeRF-W disentangles lighting from the underlying 3D scene geometry. The latter r
                                                                                                                 
 <small><i>Source: nerf in the wild</i></small>
                                                         
-* Reference implemenation (nerf and nerf in the wild using pytorch) https://github.com/kwea123/nerf_pl
-                                                                                                                
+* Reference implementation (nerf and nerf in the wild using pytorch) https://github.com/kwea123/nerf_pl
+           
+###### NeROIC: Neural Object Capture and Rendering from Online Image Collection, 2022
+https://formyfamily.github.io/NeROIC/ We present a novel method to acquire object representations from online image collections, capturing high-quality geometry and material properties of arbitrary objects from photographs with varying cameras, illumination, and backgrounds. 
+
+                                                                                                     
 #### Towards Instant 3D Capture (with a cell phone): Nerfies
 <img src="https://user-images.githubusercontent.com/74843139/137580135-e9373469-3c76-42ff-b44c-7b11878e776c.png" width=500>
 
