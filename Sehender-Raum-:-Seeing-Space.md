@@ -2,7 +2,7 @@
 When I learned about **traditional computer graphics and photogrammetry** I missed the big picture about how all the pieces connect: with hardware, physics and machine learning aspects. It made it harder to understand recent research and its meaning for the field. Rendering 3D models from 2D images remains a challenging problem but incredible progress has been made since I first became interested in the topic 20 years ago (see below)
 
 Catching up with newer research in image based rendering: A TLDR on how traditional **computer graphics fits with computer vision, machine learning and capture hardware**.
-unstr
+
 - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
@@ -28,6 +28,7 @@ unstr
       - [Unconstrained Images](#unconstrained-images)
           + [NeRF in the Wild: Neural Radiance Fields for Unconstrained Photo Collections, Martin-Brualla, 2021](#nerf-in-the-wild--neural-radiance-fields-for-unconstrained-photo-collections--martin-brualla--2021)
           + [Crowdsampling the Plenoptic Function with NeRF, published 2020](#crowdsampling-the-plenoptic-function-with-nerf--published-2020)
+          + [NeROIC: Neural Object Capture and Rendering from Online Image Collection, 2022](#neroic--neural-object-capture-and-rendering-from-online-image-collection--2022)
       - [Towards Instant 3D Capture (with a cell phone): Nerfies](#towards-instant-3d-capture--with-a-cell-phone---nerfies)
     + [Multi-resolution Nerfs<a name="multiscale">](#multi-resolution-nerfs-a-name--multiscale--)
       - [MipNerf (uses [LLFF](#llff)), 2021](#mipnerf--uses--llff---llff----2021)
