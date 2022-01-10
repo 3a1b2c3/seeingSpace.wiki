@@ -60,3 +60,8 @@ Achieving real-time perception is critical to developing a fully autonomous syst
 <img src="https://user-images.githubusercontent.com/74843139/135749450-762580f6-30d8-478c-b45c-0372756dba53.png" width=500>
  
 <small><i>https://medium.com/@hurmh92/autonomous-driving-slam-and-3d-mapping-robot-e3cca3c52e95</i></small>
+
+
+### Computervision
+Modeling the World from Internet Photo Collections
+Noah Snavely · Steven M. Seitz · Richard Szeliski
