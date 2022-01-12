@@ -18,6 +18,7 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
         * [Networks, Acorn: Adaptive coordinate networks for neural scene representation, 2021](#networks--acorn--adaptive-coordinate-networks-for-neural-scene-representation--2021)
         * [Conversion to mesh or voxel](#conversion-to-mesh-or-voxel)
         * [Point-Based Rendering](#point-based-rendering)
+        * [PlenOctrees For Real-time Rendering of Neural Radiance FieldsICCV 2021, NeRF-SH](#plenoctrees-for-real-time-rendering-of-neural-radiance-fieldsiccv-2021--nerf-sh)
         * [Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">](#plenoxels--radiance-fields-without-neural-networks--2021-a-name--plenoxel--)
       - [Compression](#compression)
     + [Novel (virtual) 2D view synthesis from plenoptic samples](#novel--virtual--2d-view-synthesis-from-plenoptic-samples)
@@ -236,8 +237,13 @@ https://github.com/bmild/nerf/blob/master/extract_mesh.ipynb), we need to first 
 ##### Point-Based Rendering
 ADOP: Approximate Differentiable One-Pixel Point Rendering, https://t.co/npOqsAstAx https://t.co/LE4ZdckQPO
 
-##### PlenOctrees For Real-time Rendering of Neural Radiance FieldsICCV 2021
+##### PlenOctrees For Real-time Rendering of Neural Radiance FieldsICCV 2021, NeRF-SH
+
+Neural Radiance Fields (NeRFs) in real time using PlenOctrees, an octree-based 3D representation which supports view-dependent effects. Our method can render 800x800 images at more than 150 FPS, which is over 3000 times faster than conventional NeRFs. We do so without sacrificing quality while preserving the ability of NeRFs to perform free-viewpoint rendering of scenes with arbitrary geometry and view-dependent effects. Real-time performance is achieved by pre-tabulating the NeRF into a PlenOctree. In order to preserve view-dependent effects such as specularities, we factorize the appearance via closed-form spherical basis functions. Specifically, we show that it is possible to train NeRFs to predict a spherical harmonic representation of radiance, removing the viewing direction as an input to the neural network. Furthermore, we show that PlenOctrees can be directly optimized to further minimize the reconstruction loss, which leads to equal or better quality compared to competing methods. Moreover, this octree optimization step can be used to reduce the training time, as we no longer need to wait for the NeRF training to converge fully. Our real-time neural rendering approach may potentially enable new applications such as 6-DOF industrial and product visualizations, as well as next generation AR/VR systems. PlenOctrees are amenable to in-browser rendering as well; 
  https://alexyu.net/plenoctrees/  
+
+**Realtime online demo**:
+https://alexyu.net/plenoctrees/demo/?load=https://angjookanazawa.com/plenoctree_data/ficus_cams.draw.npz;https://angjookanazawa.com/plenoctree_data/ficus.npz&hide_layers=1
 
 ##### Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">
 
