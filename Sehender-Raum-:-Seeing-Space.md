@@ -237,10 +237,11 @@ https://github.com/bmild/nerf/blob/master/extract_mesh.ipynb), we need to first 
 ##### Point-Based Rendering
 ADOP: Approximate Differentiable One-Pixel Point Rendering, https://t.co/npOqsAstAx https://t.co/LE4ZdckQPO
 
-##### PlenOctrees For Real-time Rendering of Neural Radiance FieldsICCV 2021, NeRF-SH
+##### PlenOctrees For Real-time Rendering of Neural Radiance Fields, 2021, NeRF-SH
 
 Neural Radiance Fields (NeRFs) in real time using PlenOctrees, an octree-based 3D representation which supports view-dependent effects. Our method can render 800x800 images at more than 150 FPS, which is over 3000 times faster than conventional NeRFs. We do so without sacrificing quality while preserving the ability of NeRFs to perform free-viewpoint rendering of scenes with arbitrary geometry and view-dependent effects. Real-time performance is achieved by pre-tabulating the NeRF into a PlenOctree. In order to preserve view-dependent effects such as specularities, we factorize the appearance via closed-form spherical basis functions. Specifically, we show that it is possible to train NeRFs to predict a spherical harmonic representation of radiance, removing the viewing direction as an input to the neural network. Furthermore, we show that PlenOctrees can be directly optimized to further minimize the reconstruction loss, which leads to equal or better quality compared to competing methods. Moreover, this octree optimization step can be used to reduce the training time, as we no longer need to wait for the NeRF training to converge fully. Our real-time neural rendering approach may potentially enable new applications such as 6-DOF industrial and product visualizations, as well as next generation AR/VR systems. PlenOctrees are amenable to in-browser rendering as well; 
  https://alexyu.net/plenoctrees/  
+![image](https://user-images.githubusercontent.com/74843139/149097424-e24176d4-aebe-4085-8e79-460cd2998048.png)
 
 **Realtime online demo**:
 https://alexyu.net/plenoctrees/demo/?load=https://angjookanazawa.com/plenoctree_data/ficus_cams.draw.npz;https://angjookanazawa.com/plenoctree_data/ficus.npz&hide_layers=1
@@ -265,7 +266,7 @@ View synthesis can be approached by either **explicit estimation of scene geomet
 One approach aims to **explicitly reconstruct the surface geometry** and the appearance on the surface from the observed sparse views, other approaches adopt volume-based representations to directly to model the appearance of the entire space and use volumetric rendering techniques to generate images for 2D displays. 
 The raw samples of a light field are saved as disks. resolution large amounts of data
 
-The Volume rendering technique known as **ray marching**<a name="raymaeching">. Ray marching is when you shoot out a ray from the observer (camera) through a 3D volume in space and ask a function: what is the color and opacity at this particular point in space? Neural rendering takes the next step by using a neural network to approximate this function. 
+The Volume rendering technique known as **ray marching**<a name="raymarching">. Ray marching is when you shoot out a ray from the observer (camera) through a 3D volume in space and ask a function: what is the color and opacity at this particular point in space? Neural rendering takes the next step by using a neural network to approximate this function. 
  
  <img src="https://user-images.githubusercontent.com/74843139/137583408-aa016bc7-b9c3-4d4b-94bf-1f570e7923c6.png" width=500>
 
