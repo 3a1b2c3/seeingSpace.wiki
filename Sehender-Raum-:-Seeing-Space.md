@@ -251,15 +251,19 @@ https://alexyu.net/plenoctrees/demo/?load=https://angjookanazawa.com/plenoctree_
 ##### Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">
 
 Proposes a **view-dependent sparse voxel model, Plenoxel (plenoptic volume element)**, that can optimize to the same fidelity as Neural Radiance Fields (NeRFs) without any neural networks. Our typical optimization time is 11 minutes on a single GPU, a speedup of two orders of magnitude compared to NeRF. 
+
  <img src="https://user-images.githubusercontent.com/74843139/145987706-63c6d595-e8d2-47bb-bd8d-dfdf2a4674b8.png" width=400>
+
  Source https://github.com/sxyu/svox2
  
  Also https://github.com/naruya/VaxNeRF
+
  ##### Mixed scene representations for neural rendering, 2019
  Mixture of Volumetric Primitives for Efficient Neural Rendering
 
- <img src="https://user-images.githubusercontent.com/74843139/149234718-060cb5b1-d086-4d00-b2e9-f3492245ffa9.png" width=400>
-https://arxiv.org/pdf/2103.01954.pdf
+<img src="https://user-images.githubusercontent.com/74843139/149234718-060cb5b1-d086-4d00-b2e9-f3492245ffa9.png" width=400>
+
+Source: https://arxiv.org/pdf/2103.01954.pdf
 
 
  #### Compression
