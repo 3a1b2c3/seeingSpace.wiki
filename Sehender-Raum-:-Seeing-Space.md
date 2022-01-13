@@ -255,10 +255,12 @@ Proposes a **view-dependent sparse voxel model, Plenoxel (plenoptic volume eleme
  Source https://github.com/sxyu/svox2
  
  Also https://github.com/naruya/VaxNeRF
- ##### Mixed scene representations fro neural rendering, 2019
+ ##### Mixed scene representations for neural rendering, 2019
  Mixture of Volumetric Primitives for Efficient Neural Rendering
+
  <img src="https://user-images.githubusercontent.com/74843139/149234718-060cb5b1-d086-4d00-b2e9-f3492245ffa9.png" width=400>
 https://arxiv.org/pdf/2103.01954.pdf
+
 
  #### Compression
  TODO
