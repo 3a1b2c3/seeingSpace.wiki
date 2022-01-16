@@ -3,6 +3,7 @@ When I learned about **traditional computer graphics and photogrammetry** I miss
 
 Catching up with newer research in image based rendering: A TLDR on how traditional **computer graphics fits with computer vision, machine learning and capture hardware**.
 
+  * [Notes about capturing, rendering and digitally reconstruction the world](#notes-about-capturing--rendering-and-digitally-reconstruction-the-world)
 - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
@@ -18,8 +19,9 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
         * [Networks, Acorn: Adaptive coordinate networks for neural scene representation, 2021](#networks--acorn--adaptive-coordinate-networks-for-neural-scene-representation--2021)
         * [Conversion to mesh or voxel](#conversion-to-mesh-or-voxel)
         * [Point-Based Rendering](#point-based-rendering)
-        * [PlenOctrees For Real-time Rendering of Neural Radiance FieldsICCV 2021, NeRF-SH](#plenoctrees-for-real-time-rendering-of-neural-radiance-fieldsiccv-2021--nerf-sh)
+        * [PlenOctrees For Real-time Rendering of Neural Radiance Fields, 2021, NeRF-SH](#plenoctrees-for-real-time-rendering-of-neural-radiance-fields--2021--nerf-sh)
         * [Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">](#plenoxels--radiance-fields-without-neural-networks--2021-a-name--plenoxel--)
+        * [Mixed scene representations for neural rendering, 2019](#mixed-scene-representations-for-neural-rendering--2019)
       - [Compression](#compression)
     + [Novel (virtual) 2D view synthesis from plenoptic samples](#novel--virtual--2d-view-synthesis-from-plenoptic-samples)
       - [3d scene reconstruction and inverse and differential rendering](#3d-scene-reconstruction-and-inverse-and-differential-rendering)
@@ -31,6 +33,7 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
           + [Crowdsampling the Plenoptic Function with NeRF, published 2020](#crowdsampling-the-plenoptic-function-with-nerf--published-2020)
           + [NeROIC: Neural Object Capture and Rendering from Online Image Collection, 2022](#neroic--neural-object-capture-and-rendering-from-online-image-collection--2022)
       - [Towards Instant 3D Capture (with a cell phone): Nerfies](#towards-instant-3d-capture--with-a-cell-phone---nerfies)
+      - [Neural Residual Flow Fields for Efficient Video Representations](#neural-residual-flow-fields-for-efficient-video-representations)
     + [Multi-resolution Nerfs<a name="multiscale">](#multi-resolution-nerfs-a-name--multiscale--)
       - [MipNerf (uses [LLFF](#llff)), 2021](#mipnerf--uses--llff---llff----2021)
       - [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
@@ -46,7 +49,6 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
- 
 # "Classic rendering" in computer graphics
 Classical computer graphics methods approximate the physical process of image formation in the real world: light sources emit photons that interact with the objects in the scene, as a function of their geometry and material properties, before being recorded by a camera. This process is known as **light transport**.
 The process of transforming a scene definition including cameras, lights, surface geometry and material into a simulated camera image is known as **rendering**.
@@ -428,7 +430,11 @@ https://formyfamily.github.io/NeROIC/ We present a novel method to acquire objec
 
 
  <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
- 
+#### Neural Residual Flow Fields for Efficient Video Representations
+Article:https://lnkd.in/gsMbpD-7
+Code Repo:https://lnkd.in/gRWvhra5
+Implicit neural representation (INR) has emerged as a powerful paradigm for representing signals, such as images, videos, 3D shapes, etc. Although it has shown the ability to represent fine details, its efficiency as a data representation has not been extensively studied. In INR, the data is stored in the form of parameters of a neural network and general purpose optimization algorithms do not generally exploit the spatial and temporal redundancy in signals. In this paper, we suggest a novel INR approach to representing and compressing videos by explicitly removing data redundancy. Instead of storing raw RGB colors, we propose Neural Residual Flow Fields (NRFF), using motion information across video frames and residuals that are necessary to reconstruct a video. Maintaining the motion information, which is usually smoother and less complex than the raw signals, requires far fewer parameters. Furthermore, reusing redundant pixel values further improves the network parameter efficiency. Experimental results have shown that the proposed method outperforms the baseline methods by a significant margin.
+
 ###  Multi-resolution Nerfs<a name="multiscale">
 #### MipNerf (uses [LLFF](#llff)), 2021
 The rendering procedure used by neural radiance fields (NeRF) samples a scene with a single ray per pixel and may therefore produce renderings that are excessively blurred or aliased when training or testing images observe scene content at different resolutions. The straightforward solution of **supersampling** by rendering with multiple rays per pixel is impractical for NeRF, because rendering each ray requires querying a multilayer perceptron hundreds of times. 
