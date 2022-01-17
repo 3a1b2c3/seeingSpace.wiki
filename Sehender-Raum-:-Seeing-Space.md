@@ -3,7 +3,6 @@ When I learned about **traditional computer graphics and photogrammetry** I miss
 
 Catching up with newer research in image based rendering: A TLDR on how traditional **computer graphics fits with computer vision, machine learning and capture hardware**.
 
-  * [Notes about capturing, rendering and digitally reconstruction the world](#notes-about-capturing--rendering-and-digitally-reconstruction-the-world)
 - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
@@ -35,7 +34,7 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
       - [Towards Instant 3D Capture (with a cell phone): Nerfies](#towards-instant-3d-capture--with-a-cell-phone---nerfies)
       - [Neural Residual Flow Fields for Efficient Video Representations](#neural-residual-flow-fields-for-efficient-video-representations)
     + [Multi-resolution Nerfs<a name="multiscale">](#multi-resolution-nerfs-a-name--multiscale--)
-      - [MipNerf (uses [LLFF](#llff)), 2021](#mipnerf--uses--llff---llff----2021)
+      - [MipNerf supersampling, 2021](#mipnerf-supersampling--2021)
       - [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
     + [Relighting with 4D Incident Light Fields](#relighting-with-4d-incident-light-fields)
       - [Relighting with NeRF](#relighting-with-nerf)
@@ -45,6 +44,10 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
       - [Pose Estimation](#pose-estimation)
     + [Nerf methods in comparison](#nerf-methods-in-comparison)
         * [Open problems / research topics](#open-problems---research-topics)
+- [Conclusion](#conclusion)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 - [Conclusion](#conclusion)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
