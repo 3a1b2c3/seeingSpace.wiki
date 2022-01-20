@@ -475,6 +475,15 @@ resources.
  https://city-super.github.io/citynerf/img/video3.mp4
  https://city-super.github.io/citynerf/ 
 
+#### Semantic-Aware Implicit Neural Audio-Driven Video Portrait Generation,(NeRF), 2022
+Animating high-fidelity **video portrait with speech audio
+is crucial for virtual reality and digital entertainment.
+While most previous studies rely on accurate explicit structural
+information, recent works explore the implicit scene
+representation of Neural Radiance Fields (NeRF) for realistic
+generation.
+
+* https://alvinliu0.github.io/projects/SSP-NeRF
  
 ### Relighting with 4D Incident Light Fields
 It is possible to **re-light and de-light real objects** illuminated by a 4D incident light field, representing the illumination of an environment. By exploiting the richness in angular and spatial variation of the light field, objects can be relit with a high degree of realism.
