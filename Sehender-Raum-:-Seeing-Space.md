@@ -273,6 +273,8 @@ Source: https://arxiv.org/pdf/2103.01954.pdf
 
 Implementation of four neural graphics primitives, being neural radiance fields (NeRF), signed distance functions (SDFs), neural images, and neural volumes. In each case, we train and render a MLP with multiresolution hash input encoding using the tiny-cuda-nn framework.
 
+https://github.com/NVlabs/instant-ngp/raw/master/docs/assets_readme/fox.gif
+
 https://github.com/NVlabs/instant-ngp, needs RTX graphics card
 
  #### Compression
