@@ -264,6 +264,9 @@ Proposes a **view-dependent sparse voxel model, Plenoxel (plenoptic volume eleme
  
  Also https://github.com/naruya/VaxNeRF
 
+ #####Point-NeRF: Point-based Neural Radiance Fields, 2022
+Volumetric neural rendering methods like NeRF generate high-quality view synthesis results but are optimized per-scene leading to prohibitive reconstruction time. On the other hand, deep multi-view stereo methods can quickly reconstruct scene geometry via direct network inference. Point-NeRF combines the advantages of these two approaches by using neural 3D point clouds, with associated neural features, to model a radiance field. 
+
  ##### Mixed scene representations for neural rendering, 2019
  Mixture of Volumetric Primitives for Efficient Neural Rendering
 
