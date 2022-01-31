@@ -1,3 +1,5 @@
+https://arxiv-sanity-lite.com/?q=nerf&rank=time&tags=&pid=&time_filter=&svm_c=0.01&skip_have=no
+for the latest research 
 
 # Recommended reading
 * A collection of resources on neural rendering: https://pythonrepo.com/repo/weihaox-awesome-neural-rendering
