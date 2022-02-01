@@ -133,7 +133,7 @@ Light has the properties of waves. Like ocean waves, light waves have crests and
 * The distance between one crest and the next, which is the same as the distance between one trough and the next, is called the **wavelength**. 
 * **Wave phase** is the offset of a wave from a given point. When two waves cross paths, they either cancel each other out or compliment each other, depending on their phase. 
 * **Irradiance** is the amount of light energy from one thing hitting a square meter of another each second. Photons that carry this energy have wavelengths from energetic X-rays and gamma rays to visible light to the infrared and radio. The unit of irradiance is the watt per square meter.
-* **Polarization** and **Bounce** are often ommited for simplicity
+* **Polarization** and **Bounce** are often omitted for simplicity
 * The full equation is also **time dependent**.
 
     
@@ -485,6 +485,10 @@ resources.
   
  https://city-super.github.io/citynerf/img/video3.mp4
  https://city-super.github.io/citynerf/ 
+#### Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs
+We explore how to leverage neural radiance fields (NeRFs) to build interactive 3D environments from large-scale visual captures spanning buildings or even multiple city blocks collected primarily from drone data. In contrast to the single object scenes against which NeRFs have been traditionally evaluated, this setting poses multiple challenges including (1) the need to incorporate thousands of images with varying lighting conditions, all of which capture only a small subset of the scene, (2) prohibitively high model capacity and ray sampling requirements beyond what can be naively trained on a single GPU, and (3) an arbitrarily large number of possible viewpoints that make it unfeasible to precompute all relevant information beforehand (as real-time NeRF renderers typically do).
+https://arxiv.org/abs/2112.10703 
+![image](https://user-images.githubusercontent.com/74843139/152052076-e6dd606a-ad0a-4ef9-88b0-a13eccb6a7a1.png)
 
 #### Semantic-Aware Implicit Neural Audio-Driven Video Portrait Generation,(NeRF), 2022
 Animating high-fidelity **video portrait with speech audio
