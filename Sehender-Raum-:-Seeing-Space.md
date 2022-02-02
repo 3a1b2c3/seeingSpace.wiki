@@ -207,7 +207,11 @@ NDC makes very specific assumptions, that the camera is facing along -z and is e
  * https://www.youtube.com/watch?v=LY6MgDUzS3M 
 
 
-##### Multi-plane image (MPI)<a name="mpi">, local layered representation format and DeepMPI representation (2.5 D), 2020
+##### Multi Sphere Image, Multi-plane image (MPI)<a name="mpi">, local layered representation format and DeepMPI representation (2.5 D), 2020
+MSI: a Multi Sphere Image.
+LM: a Layered Mesh with individual layer textures.
+LM-TA: a Layered Mesh with a texture atlas.
+
 Deep image or video generation approaches that enable explicit or implicit control of scene properties such as illumination, camera parameters, pose, geometry, appearance, and semantic structure.
 MPIs (rgba) have the ability to produce high-quality novel views of complex scenes in real time and the view consistency that arises from a 3D scene representation (in contrast to neural rendering approaches that decode a separate view for each desired viewpoint).
 
