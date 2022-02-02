@@ -6,6 +6,7 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
 
 Recently very interested in "neural rendering" and love to hear from anybody in the field https://www.linkedin.com/in/katrinschmid/
 
+  * [Notes about capturing, rendering and digitally reconstruction the world](#notes-about-capturing--rendering-and-digitally-reconstruction-the-world)
 - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
@@ -24,6 +25,7 @@ Recently very interested in "neural rendering" and love to hear from anybody in 
         * [PlenOctrees For Real-time Rendering of Neural Radiance Fields, 2021, NeRF-SH](#plenoctrees-for-real-time-rendering-of-neural-radiance-fields--2021--nerf-sh)
         * [Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">](#plenoxels--radiance-fields-without-neural-networks--2021-a-name--plenoxel--)
         * [Mixed scene representations for neural rendering, 2019](#mixed-scene-representations-for-neural-rendering--2019)
+          + [Instant Neural Graphics Primitives](#instant-neural-graphics-primitives)
       - [Compression](#compression)
     + [Novel (virtual) 2D view synthesis from plenoptic samples](#novel--virtual--2d-view-synthesis-from-plenoptic-samples)
       - [3d scene reconstruction and inverse and differential rendering](#3d-scene-reconstruction-and-inverse-and-differential-rendering)
@@ -39,6 +41,7 @@ Recently very interested in "neural rendering" and love to hear from anybody in 
     + [Multi-resolution Nerfs<a name="multiscale">](#multi-resolution-nerfs-a-name--multiscale--)
       - [MipNerf supersampling, 2021](#mipnerf-supersampling--2021)
       - [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
+      - [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs)
       - [Semantic-Aware Implicit Neural Audio-Driven Video Portrait Generation,(NeRF), 2022](#semantic-aware-implicit-neural-audio-driven-video-portrait-generation--nerf---2022)
     + [Relighting with 4D Incident Light Fields](#relighting-with-4d-incident-light-fields)
       - [Relighting with NeRF](#relighting-with-nerf)
