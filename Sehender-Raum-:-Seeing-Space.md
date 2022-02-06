@@ -244,6 +244,10 @@ The autors claim the approach is able to represent 3D shapes significantly faste
 <small><i>Source: https://www.computationalimaging.org/publications/acorn</i></small>
 
 ##### Conversion to mesh or voxel
+neural radiance field (NeRF)  techniques from volume
+rendering to accumulate samples of this scene representation along rays to render
+the scene from any viewpoint
+
 The neural network can also be converted to mesh in certain circumstances
 https://github.com/bmild/nerf/blob/master/extract_mesh.ipynb), we need to first infer which locations are occupied by the object. This is done by first create a grid volume in the form of a cuboid covering the whole object, then use the nerf model to predict whether a cell is occupied or not. This is the main reason why mesh construction is only available for 360 inward-facing scenes as forward facing scenes
  
@@ -271,8 +275,11 @@ Proposes a **view-dependent sparse voxel model, Plenoxel (plenoptic volume eleme
  
  Also https://github.com/naruya/VaxNeRF
 
- #####Point-NeRF: Point-based Neural Radiance Fields, 2022
+ ##### Point-NeRF: Point-based Neural Radiance Fields, 2022
 Volumetric neural rendering methods like NeRF generate high-quality view synthesis results but are optimized per-scene leading to prohibitive reconstruction time. On the other hand, deep multi-view stereo methods can quickly reconstruct scene geometry via direct network inference. Point-NeRF combines the advantages of these two approaches by using neural 3D point clouds, with associated neural features, to model a radiance field. 
+
+https://arxiv.org/abs/2201.08845
+
 
  ##### Mixed scene representations for neural rendering, 2019
  Mixture of Volumetric Primitives for Efficient Neural Rendering
@@ -347,6 +354,11 @@ Also called **Differentiable Rendering** it promises to close the loop between c
 
 ##### Neural Radiance Fields (NeRF)<a name="nerf"> rendering: Representing Scenes as Neural Radiance Fields, published 2020 Mildenhall
 * https://www.youtube.com/watch?v=nCpGStnayHk Two Minute Papers explonation
+
+Representd a static scene as a continuous 5D function that outputs the
+radiance emitted in each direction (; ) at each point (x; y; z) in space, and a
+density at each point which acts like a dierential opacity controlling how much
+radiance is accumulated by a ray passing through (x; y; z).
 
 NeRF  uses a **differentiable volume rendering** formula to train a coordinate-based multilayer perceptron (MLP)<a name="mlp"> to directly predict color and opacity from 3D position and 2D viewing direction.
 It is a recent and popular **volumetric rendering technique** to generate images is Neural Radiance Fields (NeRF) due to its exceptional simplicity and performance for synthesising high-quality images of complex real-world scenes. 
