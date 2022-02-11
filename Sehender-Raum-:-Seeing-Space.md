@@ -3,8 +3,7 @@ When I learned about **traditional computer graphics and photogrammetry** I miss
 
 Catching up with newer research in image based rendering: A TLDR on how traditional **computer graphics fits with computer vision, machine learning and capture hardware**.
 
-
-Recently very interested in "neural rendering" and love to hear from anybody in the field https://www.linkedin.com/in/katrinschmid/
+I am very interested in "neural rendering" and love to hear from anybody in the field https://www.linkedin.com/in/katrinschmid/
 
   * [Notes about capturing, rendering and digitally reconstruction the world](#notes-about-capturing--rendering-and-digitally-reconstruction-the-world)
 - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
@@ -18,12 +17,13 @@ Recently very interested in "neural rendering" and love to hear from anybody in 
     + [Capturing, storing and compressing static and dynamic light fields](#capturing--storing-and-compressing-static-and-dynamic-light-fields)
       - [Neural Scene representations](#neural-scene-representations)
         * [Input format: Local Light Field Fusion (LLFF)<a name="llff">, 2019](#input-format--local-light-field-fusion--llff--a-name--llff----2019)
-        * [Multi-plane image (MPI)<a name="mpi">, local layered representation format and DeepMPI representation (2.5 D), 2020](#multi-plane-image--mpi--a-name--mpi----local-layered-representation-format-and-deepmpi-representation--25-d---2020)
+        * [Multi Sphere Image, Multi-plane image (MPI)<a name="mpi">, local layered representation format and DeepMPI representation (2.5 D), 2020](#multi-sphere-image--multi-plane-image--mpi--a-name--mpi----local-layered-representation-format-and-deepmpi-representation--25-d---2020)
         * [Networks, Acorn: Adaptive coordinate networks for neural scene representation, 2021](#networks--acorn--adaptive-coordinate-networks-for-neural-scene-representation--2021)
         * [Conversion to mesh or voxel](#conversion-to-mesh-or-voxel)
         * [Point-Based Rendering](#point-based-rendering)
         * [PlenOctrees For Real-time Rendering of Neural Radiance Fields, 2021, NeRF-SH](#plenoctrees-for-real-time-rendering-of-neural-radiance-fields--2021--nerf-sh)
         * [Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">](#plenoxels--radiance-fields-without-neural-networks--2021-a-name--plenoxel--)
+        * [Point-NeRF: Point-based Neural Radiance Fields, 2022](#point-nerf--point-based-neural-radiance-fields--2022)
         * [Mixed scene representations for neural rendering, 2019](#mixed-scene-representations-for-neural-rendering--2019)
           + [Instant Neural Graphics Primitives](#instant-neural-graphics-primitives)
       - [Compression](#compression)
@@ -41,6 +41,7 @@ Recently very interested in "neural rendering" and love to hear from anybody in 
     + [Multi-resolution Nerfs<a name="multiscale">](#multi-resolution-nerfs-a-name--multiscale--)
       - [MipNerf supersampling, 2021](#mipnerf-supersampling--2021)
       - [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
+      - [Block-NeRF , 2022](#block-nerf---2022)
       - [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs)
       - [Semantic-Aware Implicit Neural Audio-Driven Video Portrait Generation,(NeRF), 2022](#semantic-aware-implicit-neural-audio-driven-video-portrait-generation--nerf---2022)
     + [Relighting with 4D Incident Light Fields](#relighting-with-4d-incident-light-fields)
@@ -54,7 +55,6 @@ Recently very interested in "neural rendering" and love to hear from anybody in 
 - [Conclusion](#conclusion)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 
 # "Classic rendering" in computer graphics
 Classical computer graphics methods approximate the physical process of image formation in the real world: light sources emit photons that interact with the objects in the scene, as a function of their geometry and material properties, before being recorded by a camera. This process is known as **light transport**.
@@ -504,6 +504,14 @@ resources.
   
  https://city-super.github.io/citynerf/img/video3.mp4
  https://city-super.github.io/citynerf/ 
+
+#### Block-NeRF , 2022
+is a method that enables large-scale scene reconstruction by representing the environment using multiple compact
+NeRFs that each fit into memory. At inference time, Block-NeRF seamlessly combines renderings of the relevant NeRFs for the given area.
+In this example, we reconstruct the Alamo Square neighborhood in San Francisco using data collected over 3 months. Block-NeRF can
+update individual blocks of the environment without retraining on the entire scene, as demonstrated by the construction on the right. Video
+results can be found on the project website waymo.com/research/block-nerf.
+
 #### Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs
 We explore how to leverage neural radiance fields (NeRFs) to build interactive 3D environments from large-scale visual captures spanning buildings or even multiple city blocks collected primarily from drone data. In contrast to the single object scenes against which NeRFs have been traditionally evaluated, this setting poses multiple challenges including (1) the need to incorporate thousands of images with varying lighting conditions, all of which capture only a small subset of the scene, (2) prohibitively high model capacity and ray sampling requirements beyond what can be naively trained on a single GPU, and (3) an arbitrarily large number of possible viewpoints that make it unfeasible to precompute all relevant information beforehand (as real-time NeRF renderers typically do).
 https://arxiv.org/abs/2112.10703 
