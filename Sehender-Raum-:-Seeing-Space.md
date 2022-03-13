@@ -355,10 +355,13 @@ Also called **Differentiable Rendering** it promises to close the loop between c
 ##### Neural Radiance Fields (NeRF)<a name="nerf"> rendering: Representing Scenes as Neural Radiance Fields, published 2020 Mildenhall
 * https://www.youtube.com/watch?v=nCpGStnayHk Two Minute Papers explonation
 
-Representd a static scene as a continuous 5D function that outputs the
-radiance emitted in each direction (; ) at each point (x; y; z) in space, and a
-density at each point which acts like a dierential opacity controlling how much
+Represent a static scene as a continuous 5D function that outputs the
+radiance emitted in each direction (theta, phi) at each point (x; y; z) in space, and a
+density at each point which acts like a differential opacity controlling how much
 radiance is accumulated by a ray passing through (x; y; z).
+
+Uses regressing from a single 5D coordinate (x; y; z; theta, phi) to a single volume density
+and view-dependent RGB color.
 
 NeRF  uses a **differentiable volume rendering** formula to train a coordinate-based multilayer perceptron (MLP)<a name="mlp"> to directly predict color and opacity from 3D position and 2D viewing direction.
 It is a recent and popular **volumetric rendering technique** to generate images is Neural Radiance Fields (NeRF) due to its exceptional simplicity and performance for synthesising high-quality images of complex real-world scenes. 
@@ -505,11 +508,13 @@ resources.
  https://city-super.github.io/citynerf/img/video3.mp4
  https://city-super.github.io/citynerf/ 
 
-#### Block-NeRF , 2022
+#### Block-NeRF, 2022
 is a method that enables large-scale scene reconstruction by representing the environment using multiple compact
 NeRFs that each fit into memory. At inference time, Block-NeRF seamlessly combines renderings of the relevant NeRFs for the given area.
 In this example, we reconstruct the Alamo Square neighborhood in San Francisco using data collected over 3 months. Block-NeRF can
-update individual blocks of the environment without retraining on the entire scene, as demonstrated by the construction on the right. Video
+update individual blocks of the environment without retraining on the entire scene, as demonstrated by the construction on the right. 
+
+Video
 results can be found on the project website waymo.com/research/block-nerf.
 
 #### Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs
