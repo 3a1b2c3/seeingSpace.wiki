@@ -5,7 +5,7 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
 
 I am very interested in "neural rendering" and love to hear from anybody in the field https://www.linkedin.com/in/katrinschmid/
 
-  * [Notes about capturing, rendering and digitally reconstruction the world](#notes-about-capturing--rendering-and-digitally-reconstruction-the-world)
+
 - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
@@ -237,7 +237,18 @@ Crowdsampling the Plenoptic Function 3 istered in time
 
 
 
-##### Networks, Acorn: Adaptive coordinate networks for neural scene representation, 2021
+##### Parametric Encoding: Acorn: Adaptive coordinate networks for neural scene representation, 2021
+parametric approach uses a tree subdivision of the domain
+Rd , wherein a large auxiliary coordinate encoder neural network
+(ACORN) [Martel et al. 2021] is trained to output dense feature
+grids in the leaf node around x. These dense feature grids, which
+have on the order of 10 000 entries, are then linearly interpolated, as
+in Liu et al. [2020]. This approach tends to yield a larger degree of
+adaptivity compared with the previous parametric encodings, albeit
+at greater computational cost which can only be amortized when
+sufficiently many inputs x fall into each leaf node.
+Sparse parametric encodings.
+
 ACORN is a hybrid implicit-explicit neural representation that enables large-scale fitting of signals such as shapes or images. The Hybrid implicit-explicit network architecture and training strategy that adaptively allocates resources during training and inference based on the local complexity of a signal of interest. The approach uses a multiscale block-coordinate decomposition, similar to a quadtree or octree, that is optimized during training. The network architecture operates in two stages: using the bulk of the network parameters, a coordinate encoder generates a feature grid in a single forward pass. 
  
 Then, hundreds or thousands of samples within each block can be efficiently evaluated using a lightweight **feature decoder**. With this hybrid implicit-explicit network architecture, we demonstrate the first experiments that fit gigapixel images to nearly 40 dB peak signal-to-noise ratio. Notably this represents an increase in scale of over 1000x compared to the resolution of previously demonstrated image-fitting experiments. 
@@ -246,6 +257,7 @@ The autors claim the approach is able to represent 3D shapes significantly faste
  <img src="https://user-images.githubusercontent.com/74843139/137810541-4cd98156-5085-4c0a-8edd-e2705605e5cc.png" width=400> <img src="https://user-images.githubusercontent.com/74843139/137811969-34734064-90b2-488e-8f0e-b096084e5d91.png" width=400>
 
 <small><i>Source: https://www.computationalimaging.org/publications/acorn</i></small>
+##### multi-resolution decomposition
 
 ##### Conversion to mesh or voxel
 neural radiance field (NeRF)  techniques from volume
