@@ -41,7 +41,7 @@ I am very interested in "neural rendering" and love to hear from anybody in the 
     + [Multi-resolution Nerfs<a name="multiscale">](#multi-resolution-nerfs-a-name--multiscale--)
       - [MipNerf supersampling, 2021](#mipnerf-supersampling--2021)
       - [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
-      - [Block-NeRF , 2022](#block-nerf---2022)
+      - [Block-NeRF, 2022](#block-nerf--2022)
       - [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs)
       - [Semantic-Aware Implicit Neural Audio-Driven Video Portrait Generation,(NeRF), 2022](#semantic-aware-implicit-neural-audio-driven-video-portrait-generation--nerf---2022)
     + [Relighting with 4D Incident Light Fields](#relighting-with-4d-incident-light-fields)
@@ -51,8 +51,12 @@ I am very interested in "neural rendering" and love to hear from anybody in the 
     + [Nerf for computer vision task : Scene Labelling<a name="labelling"> and Understanding with Implicit Scene Representation, 2021](#nerf-for-computer-vision-task---scene-labelling-a-name--labelling---and-understanding-with-implicit-scene-representation--2021)
       - [Pose Estimation](#pose-estimation)
     + [Nerf methods in comparison](#nerf-methods-in-comparison)
+          + [Combining LIDAR and radiance fields](#combining-lidar-and-radiance-fields)
         * [Open problems / research topics](#open-problems---research-topics)
 - [Conclusion](#conclusion)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -601,6 +605,9 @@ The intrinsic multi-view consistency and smoothness of NeRF benefit semantics by
 <small><i>Advances in Neural Rendering, https://arxiv.org/abs/2111.05849</i></small>
  <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
  
+  ###### Combining LIDAR and radiance fields
+https://urban-radiance-fields.github.io/
+
   ##### Open problems / research topics
 * Faster Inference
 * Faster Training
