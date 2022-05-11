@@ -68,6 +68,7 @@ CSE 274 Topics in Computer Graphics, Fall 2021, Prof. Ravi Ramamoorthi https://c
  ## Software
  * Microsoft https://www.microsoft.com/en-us/research/lab/mixed-reality-ai-lab-cambridge/
  * Google research
+   * Maps has *first commercial use* of neural rendering https://blog.google/products/maps/three-maps-updates-io-2022/
    * **Ben Mildenhall's** research page, https://bmild.github.io/
    * https://arxiv.org/abs/2111.05849  Nov 2021 Advances in Neural Rendering
  * Amazon  research
