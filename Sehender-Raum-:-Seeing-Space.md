@@ -6,6 +6,7 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
 I am very interested in "neural rendering" and love to hear from anybody in the field https://www.linkedin.com/in/katrinschmid/
 
 
+  * [Notes about capturing, rendering and digitally reconstruction the world](#notes-about-capturing--rendering-and-digitally-reconstruction-the-world)
 - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
@@ -18,7 +19,8 @@ I am very interested in "neural rendering" and love to hear from anybody in the 
       - [Neural Scene representations](#neural-scene-representations)
         * [Input format: Local Light Field Fusion (LLFF)<a name="llff">, 2019](#input-format--local-light-field-fusion--llff--a-name--llff----2019)
         * [Multi Sphere Image, Multi-plane image (MPI)<a name="mpi">, local layered representation format and DeepMPI representation (2.5 D), 2020](#multi-sphere-image--multi-plane-image--mpi--a-name--mpi----local-layered-representation-format-and-deepmpi-representation--25-d---2020)
-        * [Networks, Acorn: Adaptive coordinate networks for neural scene representation, 2021](#networks--acorn--adaptive-coordinate-networks-for-neural-scene-representation--2021)
+        * [Parametric Encoding: Acorn: Adaptive coordinate networks for neural scene representation, 2021](#parametric-encoding--acorn--adaptive-coordinate-networks-for-neural-scene-representation--2021)
+        * [multi-resolution decomposition](#multi-resolution-decomposition)
         * [Conversion to mesh or voxel](#conversion-to-mesh-or-voxel)
         * [Point-Based Rendering](#point-based-rendering)
         * [PlenOctrees For Real-time Rendering of Neural Radiance Fields, 2021, NeRF-SH](#plenoctrees-for-real-time-rendering-of-neural-radiance-fields--2021--nerf-sh)
