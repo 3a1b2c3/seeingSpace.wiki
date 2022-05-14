@@ -1,5 +1,5 @@
-WIP 
-https://github.com/kwea123/nerf_pl
+## Experiments
+###https://github.com/kwea123/nerf_pl
 
 The code is largely based on NeRF implementation (see master or dev branch), the main difference is the model structure and the rendering process, which can be found in the two files under models/.
 
@@ -11,3 +11,9 @@ to Unreal
 
 
 https://www.unrealengine.com/marketplace/en-US/product/point-cloud-kit
+
+## Instant Neural Graphics Primitives with a Multiresolution Hash Encoding
+https://github.com/bycloudai/instant-ngp-Windows (fork of Nvidia)
+My graphics card with 4 GB memory couldn;t do it, now trying this implementation
+
+https://github.com/yashbhalgat/HashNeRF-pytorch
