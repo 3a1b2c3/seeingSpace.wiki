@@ -14,7 +14,8 @@ https://www.unrealengine.com/marketplace/en-US/product/point-cloud-kit
 
 ## Instant Neural Graphics Primitives with a Multiresolution Hash Encoding
 https://github.com/bycloudai/instant-ngp-Windows (fork of Nvidia)
-My graphics card with 4 GB memory couldn;t do it, now trying this implementation
+My graphics card with 4 GB memory couldn;t do it, now trying this implementations
 
 https://github.com/yashbhalgat/HashNeRF-pytorch
+
 https://github.com/3a1b2c3/torch-ngp
