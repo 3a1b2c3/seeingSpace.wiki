@@ -17,5 +17,10 @@ https://github.com/bycloudai/instant-ngp-Windows (fork of Nvidia)
 My graphics card with 4 GB memory couldn;t do it, now trying this implementations
 
 https://github.com/yashbhalgat/HashNeRF-pytorch
+enum class GridType {
+	Hash,
+	Dense,
+	Tiled,
+};
 
 https://github.com/3a1b2c3/torch-ngp
