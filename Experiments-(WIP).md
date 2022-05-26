@@ -1,4 +1,8 @@
 ## Experiments
+###  NVIDIA Instant Nerf on a 1000 series gpu
+
+--scene data/nerf/fox --mode nerf --screenshot_spp 4 --marching_cubes_res 64 --gui
+
 ### https://github.com/kwea123/nerf_pl
 
 The code is largely based on NeRF implementation (see master or dev branch), the main difference is the model structure and the rendering process, which can be found in the two files under models/.
