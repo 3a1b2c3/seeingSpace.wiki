@@ -16,7 +16,7 @@ quality, thus significantly reducing the number of floating point
 and memory access operations: a small neural network is augmented by a
 multiresolution hash table of trainable feature vectors whose values are optimized
 through stochastic gradient descent.
-
+More theory here.
 
 ### Colab https://colab.research.google.com
 It needs an NVIDIA card with 8 GB memory but its possible torun on 
@@ -28,6 +28,6 @@ Inspired by and modified from here https://github.com/NVlabs/instant-ngp/discuss
 
 The provided Fox example trained in a bit over half an hour, so you loose some "instant":
 Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
-https://github.com/NVlabs/instant-ngp/raw/master/docs/assets_readme/fox.gif
+![image](https://user-images.githubusercontent.com/74843139/170633660-c46573b0-d881-4589-85f5-1378e818a295.png)
 
 I am adding step by step instructions in the next days
