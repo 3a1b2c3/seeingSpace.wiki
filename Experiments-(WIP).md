@@ -8,6 +8,7 @@ multiresolution hash table of trainable feature vectors whose values are optimiz
 through stochastic gradient descent.
 
 --scene data/nerf/fox --mode nerf --screenshot_spp 4 --marching_cubes_res 64 --gui
+https://github.com/NVlabs/instant-ngp/blob/master/docs/nerf_dataset_tips.md
 
 ### https://github.com/kwea123/nerf_pl
 
