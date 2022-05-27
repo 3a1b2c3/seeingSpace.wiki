@@ -1,5 +1,11 @@
 ## Experiments
 ###  NVIDIA Instant Nerf on a 1000 series gpu
+Reduces this cost with a versatile
+new input encoding that permits the use of a smaller network without sacrificing
+quality, thus significantly reducing the number of floating point
+and memory access operations: a small neural network is augmented by a
+multiresolution hash table of trainable feature vectors whose values are optimized
+through stochastic gradient descent.
 
 --scene data/nerf/fox --mode nerf --screenshot_spp 4 --marching_cubes_res 64 --gui
 
