@@ -7,6 +7,8 @@ and memory access operations: a small neural network is augmented by a
 multiresolution hash table of trainable feature vectors whose values are optimized
 through stochastic gradient descent.
 
+Colab https://github.com/NVlabs/instant-ngp/discussions/147
+
 --scene data/nerf/fox --mode nerf --screenshot_spp 4 --marching_cubes_res 64 --gui
 https://github.com/NVlabs/instant-ngp/blob/master/docs/nerf_dataset_tips.md
 
