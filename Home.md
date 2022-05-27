@@ -9,4 +9,4 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
 * <a href="https://github.com/3a1b2c3/seeingSpace/wiki/Recommended-resources-and-reading">Recommended resources and reading </a>
 
 Getting hands on:
-* [NVIDIA  instant NEf in google colab](<a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-colab-(so-you-dont-need-a-massive-gpu-to-train)")>WIP</a>)
+*  <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">NVIDIA instant Nerf on google colab, train a nerf without a massive gpu</a> 
