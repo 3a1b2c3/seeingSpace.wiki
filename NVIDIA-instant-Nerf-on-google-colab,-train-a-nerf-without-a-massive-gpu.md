@@ -16,7 +16,8 @@ quality, thus significantly reducing the number of floating point
 and memory access operations: a small neural network is augmented by a
 multiresolution hash table of trainable feature vectors whose values are optimized
 through stochastic gradient descent.
-More theory here.
+
+The long version and more theory is [here](https://github.com/3a1b2c3/seeingSpace/wiki/Sehender-Raum-:-Seeing-Space)
 
 ### Colab https://colab.research.google.com
 It needs an NVIDIA card with 8 GB memory but its possible torun on 
@@ -31,3 +32,5 @@ Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 ![image](https://user-images.githubusercontent.com/74843139/170633660-c46573b0-d881-4589-85f5-1378e818a295.png)
 
 I am adding step by step instructions in the next days
+
+*  https://towardsdatascience.com/an-informative-colab-guide-to-load-image-datasets-from-github-kaggle-and-local-machine-75cae89ffa1e
