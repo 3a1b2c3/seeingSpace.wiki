@@ -1,4 +1,4 @@
-Because my graphics card is a bit too old to train locally I am working on a google colab setup for NVIDIA Instant Nerf, so you can try before buying a new one
+Because my graphics card is a bit too old to train locally I am working on a google colab setup for NVIDIA Instant Nerf, so you can try before buying a new one...
 
 ###  NVIDIA Instant Nerf for the rest of us
 https://github.com/NVlabs/instant-ngp
@@ -25,11 +25,7 @@ It needs an NVIDIA card with 8 GB memory but its possible torun on https://colab
 
 **Note:** NVIDIA instant Nerf uses a **commercial license**, please check it [here](https://github.com/NVlabs/instant-ngp)
 
-Inspired by and modified from here https://github.com/NVlabs/instant-ngp/discussions/147
 
-The provided Fox example trained in a bit over half an hour, so you loose some "instant":
-Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
-https://github.com/NVlabs/instant-ngp/raw/master/docs/assets_readme/fox.gif
 
 ## TLDR the theory
 
@@ -38,7 +34,11 @@ It needs an NVIDIA card with 8 GB memory but its possible torun on
 https://colab.research.google.com/drive/10TgQ4gyVejlHiinrmm5XOvQQmgVziK3i?usp=sharing
 https://github.com/NVlabs/instant-ngp/discussions/147
 
-
 * Get the notebook https://github.com/3a1b2c3/seeingSpace/blob/main/instantNerf/instant_ngp.ipynb
+Inspired by and modified from here https://github.com/NVlabs/instant-ngp/discussions/147
+
+The provided Fox example trained in a bit over half an hour, so you loose some "instant":
+Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
+https://github.com/NVlabs/instant-ngp/raw/master/docs/assets_readme/fox.gif
 
 I am adding step by step instructions in the next days
