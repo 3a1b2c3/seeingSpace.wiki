@@ -53,8 +53,12 @@ You may want to adjust aabb_scale in the transforms.json file
 * Make sure your runtime has a gpu by choosing the connect option: 
 * Your notebook will first **install and build instant Nerf** from github, that can take a few minutes
 
-
 * We are using the **python wrapper script run.py** since it gives you more options than the testbed.exe to run without gui.
+You can run a cell with
+!python ./scripts/run.py -h
+command to see all script options
+* I am using something like !python ./scripts/run.py --mode nerf --scene /content/drive/MyDrive/ColabNERF/table/images --screenshot_frames 1  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/snap --save_snapshot 1 --screenshot_frames *
+
 * The notebook connects to your google drive and will prompt for your login, for alternatives see link below in Colab resources
 ![image](https://user-images.githubusercontent.com/74843139/171066795-d1ffa85a-7034-4b2a-bc63-30bd3bd4cd82.png)
 
