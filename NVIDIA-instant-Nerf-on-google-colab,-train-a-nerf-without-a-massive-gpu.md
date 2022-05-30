@@ -53,12 +53,17 @@ You may want to adjust aabb_scale in the transforms.json file
 * Make sure your runtime has a gpu by choosing the connect option: 
 * Your notebook will first **install and build instant Nerf** from github, that can take a few minutes
 
-![image](https://user-images.githubusercontent.com/74843139/170639658-ac1c9848-48af-4bb9-b5ae-78254ddd5fa0.png)
+
 * We are using the **python wrapper script run.py** since it gives you more options than the testbed.exe to run without gui
 * The notebook connects to your google drive and will prompt for your login, for alternatives see link below in Colab resources
+![image](https://user-images.githubusercontent.com/74843139/171066795-d1ffa85a-7034-4b2a-bc63-30bd3bd4cd82.png)
+
+![image](https://user-images.githubusercontent.com/74843139/170639658-ac1c9848-48af-4bb9-b5ae-78254ddd5fa0.png)
 
 #### Download the result
+* from google drive
 
+please feel free to contribute or call out any errors 
 
 ### Colab resources
 *  https://towardsdatascience.com/an-informative-colab-guide-to-load-image-datasets-from-github-kaggle-and-local-machine-75cae89ffa1e
