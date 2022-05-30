@@ -9,7 +9,7 @@ is probably the first commercial Nerf application out there
 
 ## TLDR: the theory
 
-Reduces this cost with a versatile
+Instant nerf reduces this cost with a versatile
 new input encoding that permits the use of a smaller network without sacrificing
 quality, thus significantly reducing the number of floating point
 and memory access operations: a small neural network is augmented by a
@@ -21,7 +21,7 @@ Read the paper here.
 The long version and more theory about neural rendering is [here](https://github.com/3a1b2c3/seeingSpace/wiki/Sehender-Raum-:-Seeing-Space)
 
 ### Colab https://colab.research.google.com
-Instant Nerf needs an NVIDIA card with 8 GB memory but its possible to run on 
+Instant Nerf needs an **NVIDIA graphics card** with 8 GB memory but it is also possible to run on **goolge's free colab** offering.
 https://colab.research.google.com/drive/10TgQ4gyVejlHiinrmm5XOvQQmgVziK3i?usp=sharing
 https://github.com/NVlabs/instant-ngp/discussions/147
 
