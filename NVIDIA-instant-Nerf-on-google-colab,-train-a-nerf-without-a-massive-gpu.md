@@ -16,7 +16,7 @@ and memory access operations: a small neural network is augmented by a
 multiresolution hash table of trainable feature vectors whose values are optimized
 through stochastic gradient descent.
 
-Read the paper here.
+Read the paper [here](https://github.com/NVlabs/instant-ngp).
 
 The long version and more theory about neural rendering is [here](https://github.com/3a1b2c3/seeingSpace/wiki/Sehender-Raum-:-Seeing-Space)
 
