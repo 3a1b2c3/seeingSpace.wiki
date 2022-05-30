@@ -36,7 +36,7 @@ Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 
 ![image](https://user-images.githubusercontent.com/74843139/170633660-c46573b0-d881-4589-85f5-1378e818a295.png)
 
-
+### Step by step
 I am adding step by step instructions in the next days:
 * Sign up or log into **google drive**.
 * Upload the **notebook** file from https://github.com/3a1b2c3/seeingSpace/blob/main/instantNerf/instant_ngp.ipynb to your drive
@@ -45,7 +45,8 @@ I am adding step by step instructions in the next days:
 You may want to adjust aabb_scale in the transforms.json file
 * Upload your images and transforms.json file to a folder in google drive
 
-* We are using the python wrapper script run.py since it gives you more options than the .exe to run without gui
+* We are using the **python wrapper script run.py** since it gives you more options than the testbed.exe to run without gui
+* The notebook connects to your google drive and will prompt for your login, for alternatives see link below in Colab resources
 
 ### Colab resources
 *  https://towardsdatascience.com/an-informative-colab-guide-to-load-image-datasets-from-github-kaggle-and-local-machine-75cae89ffa1e
