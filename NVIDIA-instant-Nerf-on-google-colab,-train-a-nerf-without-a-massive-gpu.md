@@ -43,16 +43,18 @@ I am adding step by step instructions in the next days:
 #### Prepare your data
 * Sign up or log into **google drive**.
 * Upload the **notebook** file from https://github.com/3a1b2c3/seeingSpace/blob/main/instantNerf/instant_ngp.ipynb to your drive
-![image](https://user-images.githubusercontent.com/74843139/170639658-ac1c9848-48af-4bb9-b5ae-78254ddd5fa0.png)
 *If you use your **own data** follow the instants nerfs instructions for colmap to create the camera transforms as a transforms.json file. 
 You may want to adjust aabb_scale in the transforms.json file
 * Upload your images and transforms.json file to a folder in google drive
 
 #### Run the training in Colab
 * You can open a notebook in goole drive and you are able to ru
-
+![image](https://user-images.githubusercontent.com/74843139/170639658-ac1c9848-48af-4bb9-b5ae-78254ddd5fa0.png)
 * We are using the **python wrapper script run.py** since it gives you more options than the testbed.exe to run without gui
 * The notebook connects to your google drive and will prompt for your login, for alternatives see link below in Colab resources
+
+#### Download the result
+
 
 ### Colab resources
 *  https://towardsdatascience.com/an-informative-colab-guide-to-load-image-datasets-from-github-kaggle-and-local-machine-75cae89ffa1e
