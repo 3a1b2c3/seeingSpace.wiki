@@ -28,13 +28,22 @@ https://github.com/NVlabs/instant-ngp/discussions/147
 * **Download the notebook:** https://github.com/3a1b2c3/seeingSpace/blob/main/instantNerf/instant_ngp.ipynb
 Inspired by and modified from [here].( https://github.com/NVlabs/instant-ngp/discussions/147)
 
+
 The provided **Fox example** trained in a bit over half an hour, so you will loose some "instant":
 Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
+
 ![image](https://user-images.githubusercontent.com/74843139/170633660-c46573b0-d881-4589-85f5-1378e818a295.png)
+
 
 I am adding step by step instructions in the next days:
 * Sign up or log into google drive.
 * Upload the notebook from https://github.com/3a1b2c3/seeingSpace/blob/main/instantNerf/instant_ngp.ipynb to your drive
 ![image](https://user-images.githubusercontent.com/74843139/170639658-ac1c9848-48af-4bb9-b5ae-78254ddd5fa0.png)
+*If you use your own data follow the instants nerfs instructions for colmap to create the camera transforms as a transforms.json file. 
+You may want to adjust aabb_scale in the transforms.json file
+* Upload your images and transforms.json file to a folder in google drive
 
+* We are using the python wrapper script run.py since it gives you more options to run without gui
+
+### Colab resources
 *  https://towardsdatascience.com/an-informative-colab-guide-to-load-image-datasets-from-github-kaggle-and-local-machine-75cae89ffa1e
