@@ -20,7 +20,7 @@ Read the paper [here](https://github.com/NVlabs/instant-ngp).
 
 The long version and more theory about neural rendering is [here](https://github.com/3a1b2c3/seeingSpace/wiki/Sehender-Raum-:-Seeing-Space)
 
-### Colab https://colab.research.google.com
+### Run for free on goole's Colab
 Instant Nerf needs an **NVIDIA graphics card** with 8 GB memory but it is also possible to run on **goolge's free colab** offering.
 https://colab.research.google.com/drive/10TgQ4gyVejlHiinrmm5XOvQQmgVziK3i?usp=sharing
 https://github.com/NVlabs/instant-ngp/discussions/147
@@ -37,13 +37,19 @@ Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 ![image](https://user-images.githubusercontent.com/74843139/170633660-c46573b0-d881-4589-85f5-1378e818a295.png)
 
 ### Step by step
+
 I am adding step by step instructions in the next days:
+
+#### Prepare your data
 * Sign up or log into **google drive**.
 * Upload the **notebook** file from https://github.com/3a1b2c3/seeingSpace/blob/main/instantNerf/instant_ngp.ipynb to your drive
 ![image](https://user-images.githubusercontent.com/74843139/170639658-ac1c9848-48af-4bb9-b5ae-78254ddd5fa0.png)
 *If you use your **own data** follow the instants nerfs instructions for colmap to create the camera transforms as a transforms.json file. 
 You may want to adjust aabb_scale in the transforms.json file
 * Upload your images and transforms.json file to a folder in google drive
+
+#### Run the training in Colab
+* You can open a notebook in goole drive and you are able to ru
 
 * We are using the **python wrapper script run.py** since it gives you more options than the testbed.exe to run without gui
 * The notebook connects to your google drive and will prompt for your login, for alternatives see link below in Colab resources
