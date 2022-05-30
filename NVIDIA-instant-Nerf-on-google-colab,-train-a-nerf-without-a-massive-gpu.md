@@ -54,11 +54,12 @@ You may want to adjust aabb_scale in the transforms.json file
 * Your notebook will first **install and build instant Nerf** from github, that can take a few minutes
 
 
-* We are using the **python wrapper script run.py** since it gives you more options than the testbed.exe to run without gui
+* We are using the **python wrapper script run.py** since it gives you more options than the testbed.exe to run without gui.
 * The notebook connects to your google drive and will prompt for your login, for alternatives see link below in Colab resources
 ![image](https://user-images.githubusercontent.com/74843139/171066795-d1ffa85a-7034-4b2a-bc63-30bd3bd4cd82.png)
 
-![image](https://user-images.githubusercontent.com/74843139/170639658-ac1c9848-48af-4bb9-b5ae-78254ddd5fa0.png)
+![image](https://user-images.githubusercontent.com/74843139/170639658-ac1c9848-48af-4bb9-b5ae-78254ddd5fa0.png) ![image](https://user-images.githubusercontent.com/74843139/171066923-eb6b450a-521f-40c8-8469-d8753d561e78.png)
+
 
 #### Download the result
 * from google drive
