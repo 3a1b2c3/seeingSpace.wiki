@@ -50,7 +50,8 @@ You may want to adjust aabb_scale in the transforms.json file
 #### Run the training in Colab
 
 * You can open a notebook in google drive and you are able to run in colab
-* Make sure your runtime has a gpu by choosing
+* Make sure your runtime has a gpu by choosing the connect option: 
+* Your notebook will first **install and build instant Nerf** from github, that can take a few minutes
 
 ![image](https://user-images.githubusercontent.com/74843139/170639658-ac1c9848-48af-4bb9-b5ae-78254ddd5fa0.png)
 * We are using the **python wrapper script run.py** since it gives you more options than the testbed.exe to run without gui
