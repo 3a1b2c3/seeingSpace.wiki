@@ -52,7 +52,7 @@ You may want to adjust aabb_scale in the transforms.json file
 
 * You can open a notebook in google drive and you are able to run in colab
 * Make sure your runtime has a gpu by choosing the connect option: 
-<img src="https://user-images.githubusercontent.com/74843139/171074610-c4919e98-3c3e-4fc4-8412-722d791888fe.png" width=200>
+<img src="https://user-images.githubusercontent.com/74843139/171074610-c4919e98-3c3e-4fc4-8412-722d791888fe.png" width=250>
 
 * Your notebook will first **install and build instant Nerf** from NVIDIA's github, that can take a few minutes
 
@@ -61,12 +61,12 @@ You can run a cell with
 !python ./scripts/run.py -h
 command to see all script options
 * I am using something like !python ./scripts/run.py --mode nerf --scene /content/drive/MyDrive/ColabNERF/table/images --screenshot_frames 1  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/snap --save_snapshot 1 --screenshot_frames *
-<img src="https://user-images.githubusercontent.com/74843139/171077811-d56dd365-5bef-40db-a926-525986f9e1ee.png" width=200>
+<img src="https://user-images.githubusercontent.com/74843139/171077811-d56dd365-5bef-40db-a926-525986f9e1ee.png" width=250>
 
 * The notebook connects to your google drive and will prompt for your login, for alternatives see link below in Colab resources
-<img src="https://user-images.githubusercontent.com/74843139/171066795-d1ffa85a-7034-4b2a-bc63-30bd3bd4cd82.png" width=200>
+<img src="https://user-images.githubusercontent.com/74843139/171066795-d1ffa85a-7034-4b2a-bc63-30bd3bd4cd82.png" width=250>
 
-<img src="https://user-images.githubusercontent.com/74843139/170639658-ac1c9848-48af-4bb9-b5ae-78254ddd5fa0.png" width=200> ![image](https://user-images.githubusercontent.com/74843139/171066923-eb6b450a-521f-40c8-8469-d8753d561e78.png" width=200>
+<img src="https://user-images.githubusercontent.com/74843139/170639658-ac1c9848-48af-4bb9-b5ae-78254ddd5fa0.png" width=250><img src="https://user-images.githubusercontent.com/74843139/171066923-eb6b450a-521f-40c8-8469-d8753d561e78.png" width=250>
 
 
 <img src="https://user-images.githubusercontent.com/74843139/171081766-740aa561-e22b-4ad9-9e1e-8466446b5dd1.png" width=200>
@@ -74,7 +74,7 @@ command to see all script options
 #### Download the result
 * from google drive
 
-please feel free to contribute or call out any errors 
+Please feel free to contribute or call out any errors 
 
 ### Colab resources
 *  https://towardsdatascience.com/an-informative-colab-guide-to-load-image-datasets-from-github-kaggle-and-local-machine-75cae89ffa1e
