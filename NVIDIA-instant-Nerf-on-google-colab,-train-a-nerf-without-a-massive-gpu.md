@@ -1,4 +1,4 @@
-Because my graphics card is a bit too old to train locally I am working on a google colab setup for NVIDIA Instant Nerf, so you can try before buying a new one...
+Because my ** gtx graphics card is a bit too old** to train instant Nerf locally I am working on a google colab setup for NVIDIA Instant Nerf, so you can try before buying a new one...
 
 ###  NVIDIA Instant Nerf for the rest of us
 https://github.com/NVlabs/instant-ngp
@@ -29,7 +29,7 @@ https://colab.research.google.com/drive/10TgQ4gyVejlHiinrmm5XOvQQmgVziK3i?usp=sh
 We can do all the steps but the network training and rendering on our **local machine**.
 
 * **Download the juniper notebook from:** https://github.com/3a1b2c3/seeingSpace/blob/main/instantNerf/instant_ngp.ipynb
-Inspired by and modified from [here].(https://github.com/NVlabs/instant-ngp/discussions/147)
+Inspired by and modified from [here](https://github.com/NVlabs/instant-ngp/discussions/147).
 
 https://research.google.com/colaboratory/local-runtimes.html
 
@@ -45,15 +45,15 @@ I am adding step by step instructions in the next days:
 #### Prepare your data
 * Sign up or log into **google drive**.
 * Upload the **notebook** file from https://github.com/3a1b2c3/seeingSpace/blob/main/instantNerf/instant_ngp.ipynb to your drive
-* If you use your **own data** follow the instants nerfs instructions for **colmap to create the camera transforms as a transforms.json file. 
-You may want to adjust aabb_scale in the transforms.json file
+* If you use your **own data** follow the instants nerfs instructions for **colmap** to create the camera transforms as a transforms.json file. 
+You may want to adjust aabb_scale in the transforms.json file, [details](https://github.com/NVlabs/instant-ngp/blob/master/docs/nerf_dataset_tips.md)s
 * Upload your images and transforms.json file to a **folder in google drive** 
 
 #### Run the training in Google Colab
 
 * You can open a notebook in google drive and you are able to run in colab
-* Make sure your runtime has a gpu by choosing the connect option: 
-<img src="https://user-images.githubusercontent.com/74843139/171074610-c4919e98-3c3e-4fc4-8412-722d791888fe.png" width=250>
+* Make sure your **Colab runtime has a gpu** by choosing the connect option: 
+<img src="https://user-images.githubusercontent.com/74843139/171074610-c4919e98-3c3e-4fc4-8412-722d791888fe.png" width=350>
 
 * Your notebook will first **install and build instant Nerf** from NVIDIA's github, that can take a few minutes
 
@@ -64,7 +64,7 @@ command to see all script options
 * I am using something like !python ./scripts/run.py --mode nerf --scene /content/drive/MyDrive/ColabNERF/table/images --screenshot_frames 1  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/snap --save_snapshot 1 --screenshot_frames *
 <img src="https://user-images.githubusercontent.com/74843139/171077811-d56dd365-5bef-40db-a926-525986f9e1ee.png" width=250>
 
-* The notebook connects to your google drive and will prompt for your login, for alternatives see link below in Colab resources
+* The notebook connects to your **google drive and will prompt for your login**, for alternatives see link below in Colab resources
 <img src="https://user-images.githubusercontent.com/74843139/171066795-d1ffa85a-7034-4b2a-bc63-30bd3bd4cd82.png" width=250>
 
 <img src="https://user-images.githubusercontent.com/74843139/170639658-ac1c9848-48af-4bb9-b5ae-78254ddd5fa0.png" width=250><img src="https://user-images.githubusercontent.com/74843139/171066923-eb6b450a-521f-40c8-8469-d8753d561e78.png" width=250>
