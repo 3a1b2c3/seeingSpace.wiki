@@ -93,3 +93,4 @@ Please feel free to contribute or call out any errors
 ### Colab resources
 *  https://towardsdatascience.com/an-informative-colab-guide-to-load-image-datasets-from-github-kaggle-and-local-machine-75cae89ffa1e
 * https://research.google.com/colaboratory/local-runtimes.html
+* Local build on windows https://github.com/bycloudai/instant-ngp-Windows
