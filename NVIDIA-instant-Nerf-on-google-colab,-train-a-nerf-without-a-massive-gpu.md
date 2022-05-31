@@ -43,7 +43,7 @@ Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 * There is some example data included with the code or you can download standard nerf data 
 * If you use your **own data** follow the instants nerfs instructions for **colmap** to create the camera transforms as a transforms.json file. 
 You may want to adjust aabb_scale in the transforms.json file, [details](https://github.com/NVlabs/instant-ngp/blob/master/docs/nerf_dataset_tips.md)
-* Upload your images and transforms.json file to a **folder in google drive** 
+* If you use your own data upload your images and transforms.json file to a **folder in google drive** 
 
 ### Run the training in Google Colab
 
@@ -61,6 +61,9 @@ Google Colab File tab
 * Your notebook will first **install and build instant Nerf** from NVIDIA's github, that can take a few minutes
 
 * We are using the **python wrapper script run.py** since it gives you more options than the testbed.exe to run without gui.
+![image](https://user-images.githubusercontent.com/74843139/171290326-d4d698a6-a9a5-4875-be5d-21e9697dfd92.png)
+Here are its options
+
 You can run a cell with just the help
 !python ./scripts/run.py -h
 command to see all script options
