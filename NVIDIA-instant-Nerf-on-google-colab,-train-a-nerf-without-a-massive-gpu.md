@@ -14,7 +14,7 @@ new input encoding that permits the use of a smaller network without sacrificing
 quality, thus significantly reducing the number of floating point
 and memory access operations: a small neural network is augmented by a
 multiresolution hash table of trainable feature vectors whose values are optimized
-through stochastic gradient descent.
+through stochastic gradient descent. [Video](https://nvlabs.github.io/instant-ngp/assets/mueller2022instant.mp4)
 
 Read the paper [here](https://github.com/NVlabs/instant-ngp).
 
