@@ -74,7 +74,7 @@ Google Colab File tab
 Training Progress displayed in the notebook
 
 ### Save snapshots, images and models
-#### Snapshots
+#### Snapshots (.msgpack)
 * A **binary snapshot file** lets you re-run a Nerf without re-training or continue training, mine turned out some 90 MB
 * You can also download the snapshot and use it with gui on yor local machine if you have a local build of instant nerf
 * from google drive png
