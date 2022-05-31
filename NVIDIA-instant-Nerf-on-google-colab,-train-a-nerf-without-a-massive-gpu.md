@@ -83,6 +83,8 @@ Training Progress displayed in the notebook
 * A **binary snapshot file** lets you re-run a Nerf without re-training or continue training, mine turned out some 90 MB
 * You can also download the snapshot and use it with gui on yor local machine if you have a local build of instant nerf
 * from google drive png
+width and screenshot_dir parameter have to be specified for this to work
+
 obj model raymarching
 
 !python /content/instant-ngp/scripts/run.py  --save_mesh /content/drive/MyDrive/ColabNERF/table/render/m.obj --mode nerf --scene /content/drive/MyDrive/ColabNERF/table/images --screenshot_frames [1,10,20]  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/snap --load_snapshot /content/drive/MyDrive/ColabNERF/table/snap/s1.msgpack --screenshot_frames [1,10,20]  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/render/a
