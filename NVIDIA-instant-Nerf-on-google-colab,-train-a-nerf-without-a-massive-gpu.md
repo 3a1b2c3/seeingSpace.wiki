@@ -80,7 +80,10 @@ Training Progress displayed in the notebook
 
 !python /content/instant-ngp/scripts/run.py  --save_mesh /content/drive/MyDrive/ColabNERF/table/render/m.obj --mode nerf --scene /content/drive/MyDrive/ColabNERF/table/images --screenshot_frames [1,10,20]  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/snap --load_snapshot /content/drive/MyDrive/ColabNERF/table/snap/s1.msgpack --screenshot_frames [1,10,20]  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/render/a
 
+A very first result obj model vs photo
+![image](https://user-images.githubusercontent.com/74843139/171180055-4100d15c-f0bf-4b09-9c3b-e4ecc6100f53.png)
 
+ 
 Please feel free to contribute or call out any errors 
 
 ### Colab resources
