@@ -59,7 +59,7 @@ You may want to adjust aabb_scale in the transforms.json file, [details](https:/
 You can run a cell with
 !python ./scripts/run.py -h
 command to see all script options
-* I am using something like !python ./scripts/run.py --mode nerf --scene /content/drive/MyDrive/ColabNERF/table/images --screenshot_frames 1  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/snap --save_snapshot 1 --screenshot_frames *
+* I am using something like !python ./scripts/run.py --mode nerf --scene /content/drive/MyDrive/ColabNERF/table/images --screenshot_frames 1  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/snap --save_snapshot  --screenshot_frames *
 
 <img src="https://user-images.githubusercontent.com/74843139/171077811-d56dd365-5bef-40db-a926-525986f9e1ee.png" width=250>
 
@@ -74,8 +74,12 @@ Google Colab File tab
 
 Training Progress displayed in the notebook
 
-#### Download the resulting images and models
+#### Save snapshots, images and models
+* The snapshot file 90 MB
 * from google drive png
+
+!python /content/instant-ngp/scripts/run.py  --save_mesh /content/drive/MyDrive/ColabNERF/table/render/m.obj --mode nerf --scene /content/drive/MyDrive/ColabNERF/table/images --screenshot_frames [1,10,20]  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/snap --load_snapshot /content/drive/MyDrive/ColabNERF/table/snap/s1.msgpack --screenshot_frames [1,10,20]  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/render/a
+
 
 Please feel free to contribute or call out any errors 
 
