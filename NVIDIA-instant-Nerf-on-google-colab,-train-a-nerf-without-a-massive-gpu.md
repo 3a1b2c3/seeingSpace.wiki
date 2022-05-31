@@ -30,9 +30,7 @@ We can do all the steps but the network training and rendering on our **local ma
 * **Download the juniper notebook from:** https://github.com/3a1b2c3/seeingSpace/blob/main/instantNerf/instant_ngp.ipynb
 Inspired by and modified from [here](https://github.com/NVlabs/instant-ngp/discussions/147).
 
-https://research.google.com/colaboratory/local-runtimes.html
-
-The provided **Fox example** trained in a bit over half an hour on Colab for me, so you will loose some "instant":
+The included **Fox example** trained in a bit over **half an hour to train on Colab** for me, so you will loose some "instant":
 Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 
 ![image](https://user-images.githubusercontent.com/74843139/170633660-c46573b0-d881-4589-85f5-1378e818a295.png)
@@ -41,7 +39,7 @@ Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 
 I am adding step by step instructions in the next days:
 
-#### Prepare your data
+#### Prepare your data (on Goolge drive)
 * Sign up or log into **google drive**.
 * Upload the **notebook** file from https://github.com/3a1b2c3/seeingSpace/blob/main/instantNerf/instant_ngp.ipynb to your drive
 * There is some example data included with the code or you can download standard nerf data 
@@ -62,12 +60,14 @@ You can run a cell with
 !python ./scripts/run.py -h
 command to see all script options
 * I am using something like !python ./scripts/run.py --mode nerf --scene /content/drive/MyDrive/ColabNERF/table/images --screenshot_frames 1  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/snap --save_snapshot 1 --screenshot_frames *
+
 <img src="https://user-images.githubusercontent.com/74843139/171077811-d56dd365-5bef-40db-a926-525986f9e1ee.png" width=250>
 
 * Run the notebook 
 
 * The code connects to your **google drive and will prompt for your login**, for alternatives see link below in Colab resources.
-<img src="https://user-images.githubusercontent.com/74843139/171066795-d1ffa85a-7034-4b2a-bc63-30bd3bd4cd82.png" width=450><img src="https://user-images.githubusercontent.com/74843139/171066923-eb6b450a-521f-40c8-8469-d8753d561e78.png" width=350>
+<img src="https://user-images.githubusercontent.com/74843139/171066923-eb6b450a-521f-40c8-8469-d8753d561e78.png" width=350><img src="https://user-images.githubusercontent.com/74843139/171066795-d1ffa85a-7034-4b2a-bc63-30bd3bd4cd82.png" width=450>
+
 Google Colab File tab
 
 <img src="https://user-images.githubusercontent.com/74843139/171081766-740aa561-e22b-4ad9-9e1e-8466446b5dd1.png" width=650>
@@ -81,3 +81,4 @@ Please feel free to contribute or call out any errors
 
 ### Colab resources
 *  https://towardsdatascience.com/an-informative-colab-guide-to-load-image-datasets-from-github-kaggle-and-local-machine-75cae89ffa1e
+* https://research.google.com/colaboratory/local-runtimes.html
