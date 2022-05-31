@@ -47,11 +47,16 @@ You may want to adjust aabb_scale in the transforms.json file, [details](https:/
 
 ### Run the training in Google Colab
 
-* You can open a notebook in google drive and you are able to run in colab
+* You can open a notebook in google drive and you are able to run it in in Colab
 * Make sure your **Colab runtime has a gpu** by choosing the connect option: 
 <img src="https://user-images.githubusercontent.com/74843139/171074610-c4919e98-3c3e-4fc4-8412-722d791888fe.png" width=350>
 
 * Run all cells in the notebook 
+* The code connects to your **google drive and will prompt for your login**, for alternatives see link below in Colab resources.
+This will mount the drive to a file path so can access it like any other folder
+<img src="https://user-images.githubusercontent.com/74843139/171066923-eb6b450a-521f-40c8-8469-d8753d561e78.png" width=350><img src="https://user-images.githubusercontent.com/74843139/171066795-d1ffa85a-7034-4b2a-bc63-30bd3bd4cd82.png" width=450>
+
+Google Colab File tab
 
 * Your notebook will first **install and build instant Nerf** from NVIDIA's github, that can take a few minutes
 
@@ -64,10 +69,7 @@ command to see all script options
 
 <img src="https://user-images.githubusercontent.com/74843139/171077811-d56dd365-5bef-40db-a926-525986f9e1ee.png" width=250>
 
-* The code connects to your **google drive and will prompt for your login**, for alternatives see link below in Colab resources.
-<img src="https://user-images.githubusercontent.com/74843139/171066923-eb6b450a-521f-40c8-8469-d8753d561e78.png" width=350><img src="https://user-images.githubusercontent.com/74843139/171066795-d1ffa85a-7034-4b2a-bc63-30bd3bd4cd82.png" width=450>
 
-Google Colab File tab
 
 <img src="https://user-images.githubusercontent.com/74843139/171081766-740aa561-e22b-4ad9-9e1e-8466446b5dd1.png" width=650>
 
