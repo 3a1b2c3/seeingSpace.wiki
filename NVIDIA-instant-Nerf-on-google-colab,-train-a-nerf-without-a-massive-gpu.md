@@ -31,6 +31,7 @@ We can do all the steps but the network training and rendering on our **local ma
 * **Download the juniper notebook from:** https://github.com/3a1b2c3/seeingSpace/blob/main/instantNerf/instant_ngp.ipynb
 Inspired by and modified from [here].(https://github.com/NVlabs/instant-ngp/discussions/147)
 
+https://research.google.com/colaboratory/local-runtimes.html
 
 The provided **Fox example** trained in a bit over half an hour on Colab for me, so you will loose some "instant":
 Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
