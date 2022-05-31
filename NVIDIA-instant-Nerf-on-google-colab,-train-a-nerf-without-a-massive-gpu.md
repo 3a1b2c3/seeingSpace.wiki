@@ -52,6 +52,8 @@ You may want to adjust aabb_scale in the transforms.json file
 
 * You can open a notebook in google drive and you are able to run in colab
 * Make sure your runtime has a gpu by choosing the connect option: 
+![image](https://user-images.githubusercontent.com/74843139/171074610-c4919e98-3c3e-4fc4-8412-722d791888fe.png)
+
 * Your notebook will first **install and build instant Nerf** from github, that can take a few minutes
 
 * We are using the **python wrapper script run.py** since it gives you more options than the testbed.exe to run without gui.
