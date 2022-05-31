@@ -61,6 +61,7 @@ You can run a cell with
 !python ./scripts/run.py -h
 command to see all script options
 * I am using something like !python ./scripts/run.py --mode nerf --scene /content/drive/MyDrive/ColabNERF/table/images --screenshot_frames 1  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/snap --save_snapshot 1 --screenshot_frames *
+![image](https://user-images.githubusercontent.com/74843139/171077811-d56dd365-5bef-40db-a926-525986f9e1ee.png)
 
 * The notebook connects to your google drive and will prompt for your login, for alternatives see link below in Colab resources
 ![image](https://user-images.githubusercontent.com/74843139/171066795-d1ffa85a-7034-4b2a-bc63-30bd3bd4cd82.png)
