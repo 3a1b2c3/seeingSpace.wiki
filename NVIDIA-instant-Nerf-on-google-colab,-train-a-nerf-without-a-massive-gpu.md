@@ -38,7 +38,7 @@ Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 
 I am adding step by step instructions in the next days:
 
-#### Prepare your data (on Goolge drive)
+#### Prepare and upload your source data (on Goolge drive)
 
 * Sign up or log into **google drive**.
 * Upload the **notebook** file from https://github.com/3a1b2c3/seeingSpace/blob/main/instantNerf/instant_ngp.ipynb to your drive
@@ -53,17 +53,18 @@ You may want to adjust aabb_scale in the transforms.json file, [details](https:/
 * Make sure your **Colab runtime has a gpu** by choosing the connect option: 
 <img src="https://user-images.githubusercontent.com/74843139/171074610-c4919e98-3c3e-4fc4-8412-722d791888fe.png" width=350>
 
+* Run all cells in the notebook 
+
 * Your notebook will first **install and build instant Nerf** from NVIDIA's github, that can take a few minutes
 
 * We are using the **python wrapper script run.py** since it gives you more options than the testbed.exe to run without gui.
-You can run a cell with
+You can run a cell with just the help
 !python ./scripts/run.py -h
 command to see all script options
-* I am using something like !python ./scripts/run.py --mode nerf --scene /content/drive/MyDrive/ColabNERF/table/images --screenshot_frames 1  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/snap --save_snapshot  --screenshot_frames *
+* I am initially using something like 
+!python ./scripts/run.py --mode nerf --scene /content/drive/MyDrive/ColabNERF/table/images --save_snapshot /content/drive/MyDrive/ColabNERF/table/snap/mySnap.ms
 
 <img src="https://user-images.githubusercontent.com/74843139/171077811-d56dd365-5bef-40db-a926-525986f9e1ee.png" width=250>
-
-* Run the notebook 
 
 * The code connects to your **google drive and will prompt for your login**, for alternatives see link below in Colab resources.
 <img src="https://user-images.githubusercontent.com/74843139/171066923-eb6b450a-521f-40c8-8469-d8753d561e78.png" width=350><img src="https://user-images.githubusercontent.com/74843139/171066795-d1ffa85a-7034-4b2a-bc63-30bd3bd4cd82.png" width=450>
@@ -74,8 +75,10 @@ Google Colab File tab
 
 Training Progress displayed in the notebook
 
-#### Save snapshots, images and models
-* A **binary snapshot file** lets you re-run a Nerf without retraining, mine turned out some 90 MB
+### Save snapshots, images and models
+#### Snapshots
+* A **binary snapshot file** lets you re-run a Nerf without re-training or continue training, mine turned out some 90 MB
+* You can also download the snapshot and use it with gui on yor local machine if you have a local build of instant nerf
 * from google drive png
 obj model raymarching
 
