@@ -1,8 +1,7 @@
 Because my **gtx graphics card is a bit too old** to train instant Nerf locally I am working on a **google colab** setup for NVIDIA Instant Nerf, so you can try before buying a new one...
 
 ###  NVIDIA Instant Nerf for the rest of us
-https://github.com/NVlabs/instant-ngp
-is probably the first commercial Nerf application out there
+https://github.com/NVlabs/instant-ngp is probably the first commercial Nerf application out there. Let's get started.
 
 **Note:** NVIDIA instant Nerf uses a **commercial license**, please check it [here](https://github.com/NVlabs/instant-ngp)
 
@@ -40,6 +39,7 @@ Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 I am adding step by step instructions in the next days:
 
 #### Prepare your data (on Goolge drive)
+
 * Sign up or log into **google drive**.
 * Upload the **notebook** file from https://github.com/3a1b2c3/seeingSpace/blob/main/instantNerf/instant_ngp.ipynb to your drive
 * There is some example data included with the code or you can download standard nerf data 
@@ -75,12 +75,13 @@ Google Colab File tab
 Training Progress displayed in the notebook
 
 #### Save snapshots, images and models
-* The snapshot file 90 MB
+* A **binary snapshot file** lets you re-run a Nerf without retraining, mine turned out some 90 MB
 * from google drive png
+obj model raymarching
 
 !python /content/instant-ngp/scripts/run.py  --save_mesh /content/drive/MyDrive/ColabNERF/table/render/m.obj --mode nerf --scene /content/drive/MyDrive/ColabNERF/table/images --screenshot_frames [1,10,20]  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/snap --load_snapshot /content/drive/MyDrive/ColabNERF/table/snap/s1.msgpack --screenshot_frames [1,10,20]  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/render/a
 
-A very first result obj model vs photo
+A very first result .obj model vs photo
 ![image](https://user-images.githubusercontent.com/74843139/171180055-4100d15c-f0bf-4b09-9c3b-e4ecc6100f53.png)
 
  
