@@ -21,10 +21,10 @@ Read the paper [here](https://github.com/NVlabs/instant-ngp).
 The long version and more theory about neural rendering is [here](https://github.com/3a1b2c3/seeingSpace/wiki/Sehender-Raum-:-Seeing-Space)
 
 ## Train your Nerf for free on Goole's Colab
-Instant Nerf needs an **NVIDIA graphics card** with 8 GB memory but it is also possible to run on **Goolge's free colab** offering. My smaller gtx 1090 card is theoretically supported but i had CUDA memory errors all the time.
+Instant Nerf needs an **NVIDIA graphics card** with 8 GB memory but it is also possible to run on **Goolge's free colab** offering. My smaller gtx 1090 card is theoretically supported but i had CUDA memory errors all the time. so i found this [discussion](https://github.com/NVlabs/instant-ngp/discussions/147).
 
 https://colab.research.google.com/drive/10TgQ4gyVejlHiinrmm5XOvQQmgVziK3i?usp=sharing
-https://github.com/NVlabs/instant-ngp/discussions/147
+
 
 We can do all the steps but the network training and rendering on our **local machine**.
 
@@ -52,9 +52,9 @@ You may want to adjust aabb_scale in the transforms.json file
 
 * You can open a notebook in google drive and you are able to run in colab
 * Make sure your runtime has a gpu by choosing the connect option: 
-![image](https://user-images.githubusercontent.com/74843139/171074610-c4919e98-3c3e-4fc4-8412-722d791888fe.png)
+<img src="https://user-images.githubusercontent.com/74843139/171074610-c4919e98-3c3e-4fc4-8412-722d791888fe.png" width=200>
 
-* Your notebook will first **install and build instant Nerf** from github, that can take a few minutes
+* Your notebook will first **install and build instant Nerf** from NVIDIA's github, that can take a few minutes
 
 * We are using the **python wrapper script run.py** since it gives you more options than the testbed.exe to run without gui.
 You can run a cell with
