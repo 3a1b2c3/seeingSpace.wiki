@@ -34,20 +34,18 @@ Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 
 ![image](https://user-images.githubusercontent.com/74843139/170633660-c46573b0-d881-4589-85f5-1378e818a295.png)
 
-### Step by step
+## Step by step
 
-I am adding step by step instructions in the next days:
-
-#### Prepare and upload your source data (on Goolge drive)
+### Prepare and upload your source data (on Goolge drive)
 
 * Sign up or log into **google drive**.
 * Upload the **notebook** file from https://github.com/3a1b2c3/seeingSpace/blob/main/instantNerf/instant_ngp.ipynb to your drive
 * There is some example data included with the code or you can download standard nerf data 
 * If you use your **own data** follow the instants nerfs instructions for **colmap** to create the camera transforms as a transforms.json file. 
-You may want to adjust aabb_scale in the transforms.json file, [details](https://github.com/NVlabs/instant-ngp/blob/master/docs/nerf_dataset_tips.md)s
+You may want to adjust aabb_scale in the transforms.json file, [details](https://github.com/NVlabs/instant-ngp/blob/master/docs/nerf_dataset_tips.md)
 * Upload your images and transforms.json file to a **folder in google drive** 
 
-#### Run the training in Google Colab
+### Run the training in Google Colab
 
 * You can open a notebook in google drive and you are able to run in colab
 * Make sure your **Colab runtime has a gpu** by choosing the connect option: 
