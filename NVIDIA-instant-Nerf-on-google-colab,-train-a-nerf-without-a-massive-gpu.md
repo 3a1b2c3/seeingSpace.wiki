@@ -48,7 +48,7 @@ You may want to adjust aabb_scale in the transforms.json file, [details](https:/
 ### Run the training in Google Colab
 
 * You can open a notebook in google drive and you are able to run it in in Colab
-* Make sure your **Colab runtime has a gpu** by choosing the connect option: 
+* Make sure your **Colab runtime has a gpu** by choosing the connect option (under Runtime menu): 
 <img src="https://user-images.githubusercontent.com/74843139/171074610-c4919e98-3c3e-4fc4-8412-722d791888fe.png" width=350>
 
 * Run all cells in the notebook 
