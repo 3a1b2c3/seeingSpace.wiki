@@ -97,7 +97,11 @@ width=1080
 !python ./scripts/run.py --mode nerf --scene {scene} --width {width} --screenshot_dir {screenshot_dir}  --save_snapshot {snap1}
 # --load_snapshot {snap1} 
 ```
-###  Meshes (obj)
+###  Meshes (obj/ply)
+Add this flag
+```python
+ --save_mesh /content/drive/MyDrive/ColabNERF/table/render/m.obj 
+```
 * obj model raymarching
 
 A very first result .obj model vs photo
