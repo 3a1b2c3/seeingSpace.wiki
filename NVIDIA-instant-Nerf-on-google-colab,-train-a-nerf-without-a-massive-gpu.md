@@ -20,7 +20,7 @@ Read the paper [here](https://github.com/NVlabs/instant-ngp).
 The long version and more theory about neural rendering is [here](https://github.com/3a1b2c3/seeingSpace/wiki/Sehender-Raum-:-Seeing-Space)
 
 ## Train your Nerf for free on Goole's Colab
-Instant Nerf needs an **NVIDIA graphics card** with 8 GB memory but it is also possible to run on **Goolge's free colab** offering. My smaller gtx 1090 card is theoretically supported but i had CUDA memory errors all the time. so i found this [discussion](https://github.com/NVlabs/instant-ngp/discussions/147).
+Instant Nerf needs an **NVIDIA graphics card** with 8 GB memory but it is also possible to run on **Goolge's free colab** offering. My smaller gtx 1090 card is theoretically supported but i had CUDA memory errors all the time. So i found this [discussion](https://github.com/NVlabs/instant-ngp/discussions/147).
 
 https://colab.research.google.com/drive/10TgQ4gyVejlHiinrmm5XOvQQmgVziK3i?usp=sharing
 
