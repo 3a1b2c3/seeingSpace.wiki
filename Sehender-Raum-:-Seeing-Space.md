@@ -195,6 +195,10 @@ While **special cameras and cameras arrangements** have been build to capture li
 
  <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
  
+![image](https://user-images.githubusercontent.com/74843139/171330509-9bd51295-76ab-47b1-b0fd-826697081557.png)
+
+Comparison of Encodings (from instant nerf paper)
+
  
 #####  Input format: Local Light Field Fusion (LLFF)<a name="llff">, 2019
 Used in original [Nerf paper](#nerf) for still images, can get light-fields to the nyquist frequency limit.. 
