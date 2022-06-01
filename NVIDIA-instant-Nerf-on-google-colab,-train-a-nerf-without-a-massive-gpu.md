@@ -61,7 +61,7 @@ Google Colab File tab
 * Your notebook will first **install and build instant Nerf** from NVIDIA's github, that can take a few minutes
 
 * We are using the **python wrapper script run.py** since it gives you more options than the testbed.exe to run without gui.
-![image](https://user-images.githubusercontent.com/74843139/171290326-d4d698a6-a9a5-4875-be5d-21e9697dfd92.png)
+<img src="https://user-images.githubusercontent.com/74843139/171290326-d4d698a6-a9a5-4875-be5d-21e9697dfd92.png" width=650>
 Here are its options
 
 You can run a cell with just the help
@@ -88,11 +88,13 @@ width and screenshot_dir parameter have to be specified for this to work
 
 The syntax to train, save and render a model is somewhat like
 ```python
+# some variables
 scene="/content/sample_data"
 snap="/content/sample_data/snap/chair_abb8.msgpack"
 width=1080
 
-!python ./scripts/run.py  --mode nerf --scene {scene} --width {width} --screenshot_dir {screenshot_dir}  --save_snapshot {snap2}
+!python ./scripts/run.py --mode nerf --scene {scene} --width {width} --screenshot_dir {screenshot_dir}  --save_snapshot {snap1}
+# --load_snapshot {snap1} 
 ```
 ###  Meshes (obj)
 * obj model raymarching
