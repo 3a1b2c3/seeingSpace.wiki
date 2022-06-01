@@ -85,9 +85,6 @@ Training Progress displayed in the notebook
 * from google drive png
 width and screenshot_dir parameter have to be specified for this to work
 
-obj model raymarching
-
-!python /content/instant-ngp/scripts/run.py  --save_mesh /content/drive/MyDrive/ColabNERF/table/render/m.obj --mode nerf --scene /content/drive/MyDrive/ColabNERF/table/images --screenshot_frames [1,10,20]  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/snap --load_snapshot /content/drive/MyDrive/ColabNERF/table/snap/s1.msgpack --screenshot_frames [1,10,20]  --screenshot_dir /content/drive/MyDrive/ColabNERF/table/render/a
 
 The syntax to train, save and render a model is somewhat like
 ```python
@@ -96,10 +93,9 @@ snap="/content/sample_data/snap/chair_abb8.msgpack"
 width=1080
 
 !python ./scripts/run.py  --mode nerf --scene {scene} --width {width} --screenshot_dir {screenshot_dir}  --save_snapshot {snap2}
-
-print s
 ```
-
+###  Meshes (obj)
+* obj model raymarching
 
 A very first result .obj model vs photo
 ![image](https://user-images.githubusercontent.com/74843139/171180055-4100d15c-f0bf-4b09-9c3b-e4ecc6100f53.png)
