@@ -89,7 +89,7 @@ width and screenshot_dir parameter have to be specified for this to work
 The syntax to train, save and render a model is somewhat like
 ```python
 # some variables
-scene="/content/sample_data"
+scene="/content/sample_data/transforms.json"
 snap="/content/sample_data/snap/chair_abb8.msgpack"
 width=1080
 
