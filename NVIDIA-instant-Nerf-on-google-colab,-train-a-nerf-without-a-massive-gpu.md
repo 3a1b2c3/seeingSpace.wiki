@@ -73,6 +73,9 @@ command to see all script options
 <img src="https://user-images.githubusercontent.com/74843139/171077811-d56dd365-5bef-40db-a926-525986f9e1ee.png" width=250>
 
 
+You must restart the runtime in order to use newly installed versions.
+
+
 
 <img src="https://user-images.githubusercontent.com/74843139/171081766-740aa561-e22b-4ad9-9e1e-8466446b5dd1.png" width=650>
 
