@@ -46,7 +46,8 @@ You may want to adjust aabb_scale in the transforms.json file, [details](https:/
 * If you use your own data upload your images and transforms.json file to a **folder in google drive** 
 
 ![image](https://user-images.githubusercontent.com/74843139/171987712-b8b0b9f7-99dc-437e-8a0b-56fe3c316c36.png)
-https://www.pexels.com/video/close-up-video-of-flowers-5235130/
+
+I am using https://www.pexels.com/video/close-up-video-of-flowers-5235130/
 
 ### Run the training in Google Colab
 
