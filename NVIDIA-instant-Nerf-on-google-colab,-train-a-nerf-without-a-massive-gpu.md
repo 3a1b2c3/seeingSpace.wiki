@@ -82,7 +82,7 @@ command to see all script options
 Training Progress displayed in the notebook
 
 ### Save snapshots, images and models
-#### Snapshots (.msgpack)
+#### Training/Snapshots (.msgpack)
 * A **binary snapshot file** lets you re-run a Nerf without re-training or continue training, mine turned out some 90 MB
 I just keep the snap shot on google drive.
 
@@ -112,6 +112,7 @@ Add this flag
 ```
 * obj model raymarching
 
+### Rendering (--screenshot_transforms)
 
  
 Please feel free to contribute or call out any errors 
