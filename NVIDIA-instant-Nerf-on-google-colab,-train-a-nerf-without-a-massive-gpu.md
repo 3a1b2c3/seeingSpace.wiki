@@ -45,6 +45,9 @@ Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 You may want to adjust aabb_scale in the transforms.json file, [details](https://github.com/NVlabs/instant-ngp/blob/master/docs/nerf_dataset_tips.md)
 * If you use your own data upload your images and transforms.json file to a **folder in google drive** 
 
+![image](https://user-images.githubusercontent.com/74843139/171987712-b8b0b9f7-99dc-437e-8a0b-56fe3c316c36.png)
+https://www.pexels.com/video/close-up-video-of-flowers-5235130/
+
 ### Run the training in Google Colab
 
 * You can open a notebook in google drive and you are able to run it in in Colab
