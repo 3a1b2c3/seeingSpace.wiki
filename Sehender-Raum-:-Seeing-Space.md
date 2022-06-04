@@ -54,6 +54,7 @@ I am very interested in "neural rendering" and love to hear from anybody in the 
       - [Pose Estimation](#pose-estimation)
     + [Nerf methods in comparison](#nerf-methods-in-comparison)
           + [Combining LIDAR and radiance fields](#combining-lidar-and-radiance-fields)
+        * [[Deformable](#deformable)/Animation](#-deformable---deformable--animation)
         * [Open problems / research topics](#open-problems---research-topics)
 - [Conclusion](#conclusion)
 
