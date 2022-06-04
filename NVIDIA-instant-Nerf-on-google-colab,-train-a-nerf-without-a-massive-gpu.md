@@ -115,7 +115,9 @@ Add this flag
 
 ### Rendering (--screenshot_transforms)
 
- 
+Download files or drive
+![image](https://user-images.githubusercontent.com/74843139/171990828-0baaa248-9cac-49f2-bcce-3dac2c777ff2.png)
+
 Please feel free to contribute or call out any errors 
 
 ### Colab resources
