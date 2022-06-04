@@ -72,14 +72,10 @@ You can run a cell with just the help
 !python ./scripts/run.py -h
 command to see all script options
 * I am initially using something like 
-!python ./scripts/run.py --mode nerf --scene /content/drive/MyDrive/ColabNERF/table/images --save_snapshot /content/drive/MyDrive/ColabNERF/table/snap/mySnap.ms
+!python ./scripts/run.py --mode nerf --scene /content/drive/MyDrive/ColabNERF/table/images --save_snapshot /content/drive/MyDrive/ColabNERF/table/snap/mySnap.mgspack
+
 
 <img src="https://user-images.githubusercontent.com/74843139/171077811-d56dd365-5bef-40db-a926-525986f9e1ee.png" width=250>
-
-
-You must restart the runtime in order to use newly installed versions.
-
-
 
 <img src="https://user-images.githubusercontent.com/74843139/171081766-740aa561-e22b-4ad9-9e1e-8466446b5dd1.png" width=650>
 
@@ -88,6 +84,8 @@ Training Progress displayed in the notebook
 ### Save snapshots, images and models
 #### Snapshots (.msgpack)
 * A **binary snapshot file** lets you re-run a Nerf without re-training or continue training, mine turned out some 90 MB
+I just keep the snap shot on google drive.
+
 * You can also download the snapshot and use it with gui on yor local machine if you have a local build of instant nerf
 * from google drive png
 width and screenshot_dir parameter have to be specified for this to work
