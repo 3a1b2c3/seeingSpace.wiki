@@ -48,6 +48,7 @@ You may want to adjust aabb_scale in the transforms.json file, [details](https:/
 ![image](https://user-images.githubusercontent.com/74843139/171987712-b8b0b9f7-99dc-437e-8a0b-56fe3c316c36.png)
 
 I am using https://www.pexels.com/video/close-up-video-of-flowers-5235130/
+You can download it here https://github.com/3a1b2c3/seeingSpace/tree/main/instantNerf/data/macro
 
 ### Run the training in Google Colab
 
