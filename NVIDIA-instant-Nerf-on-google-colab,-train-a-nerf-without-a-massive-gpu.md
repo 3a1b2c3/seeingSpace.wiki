@@ -90,7 +90,7 @@ I just keep the snap shot on google drive.
 * You can also download the snapshot and use it with gui on yor local machine if you have a local build of instant nerf
 * from google drive png
 width and screenshot_dir parameter have to be specified for this to work
-
+Crop aabb
 
 The syntax to train, save and render a model is somewhat like
 ```python
