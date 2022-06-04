@@ -96,9 +96,12 @@ scene="/content/sample_data" # the folder containing transform.json
 screenshot_dir="/content/sample_data/renders" 
 snap="/content/sample_data/snap/chair_abb8.msgpack"
 width=1080
-
-!python ./scripts/run.py --mode nerf --scene {scene} --width {width} --screenshot_dir {screenshot_dir}  --save_snapshot {snap1}
+height=1080
+!python ./scripts/run.py --mode nerf --scene {scene} --width {width}  --height {height}   --screenshot_dir {screenshot_dir}  --save_snapshot {snap1}
 # --load_snapshot {snap1} 
+
+![image](https://user-images.githubusercontent.com/74843139/171987438-f71de8c6-e76b-4fc2-a662-410107b35673.png)
+
 ```
 ###  Meshes (obj/ply)
 Add this flag
@@ -107,8 +110,6 @@ Add this flag
 ```
 * obj model raymarching
 
-A very first result .obj model vs photo
-![image](https://user-images.githubusercontent.com/74843139/171180055-4100d15c-f0bf-4b09-9c3b-e4ecc6100f53.png)
 
  
 Please feel free to contribute or call out any errors 
