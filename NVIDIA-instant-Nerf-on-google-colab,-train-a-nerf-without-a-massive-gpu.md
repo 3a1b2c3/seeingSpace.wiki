@@ -9,13 +9,13 @@ https://github.com/NVlabs/instant-ngp is probably the first commercial Nerf appl
 ## TLDR: the theory
 
 Instant nerf reduces this cost with a versatile
-new input encoding that permits the use of a smaller network without sacrificing
-quality, thus significantly reducing the number of floating point
+new **input encoding that permits the use of a smaller network without sacrificing
+quality**, thus significantly reducing the number of floating point
 and memory access operations: a small neural network is augmented by a
 multiresolution hash table of trainable feature vectors whose values are optimized
 through stochastic gradient descent. [Video](https://nvlabs.github.io/instant-ngp/assets/mueller2022instant.mp4)
 
-Read the paper [here](https://github.com/NVlabs/instant-ngp).
+Read the **paper**: [here](https://github.com/NVlabs/instant-ngp).
 
 The long version and more theory about neural rendering is [here](https://github.com/3a1b2c3/seeingSpace/wiki/Sehender-Raum-:-Seeing-Space)
 
@@ -112,20 +112,21 @@ height=1080
 ![image](https://user-images.githubusercontent.com/74843139/171987438-f71de8c6-e76b-4fc2-a662-410107b35673.png)
 
 ```
-###  Meshes (obj/ply)
-Add this flag
+### Exporting Meshes (obj/ply)
+Meshes are generated using *[marching cubes](https://en.wikipedia.org/wiki/Marching_cubes)*.
+To export one add this flag to your run.py:
 ```python
  --save_mesh /content/drive/MyDrive/ColabNERF/table/render/m.obj 
 ```
 * obj model raymarching
 
 ### Rendering (--screenshot_transforms)
-camera.json
+To animate a camera you need a json file with per frame camera settings similar to transforms.json from colmap, i included my as camera.json.
+
 ![image](https://user-images.githubusercontent.com/74843139/172029672-16ecbb87-b291-45a6-ab56-6210412a2ff4.png)
 
 Download files or drive
 
-Please feel free to contribute or call out any errors 
 
 #### Missing script but nice in gui
 * Camera editor
@@ -133,6 +134,10 @@ Please feel free to contribute or call out any errors
 
 ### Inspiration
 * Sunk ship reconstruction https://vimeo.com/716255237
+
+
+
+Please feel free to contribute or call out any errors 
 
 ### Colab resources
 *  https://towardsdatascience.com/an-informative-colab-guide-to-load-image-datasets-from-github-kaggle-and-local-machine-75cae89ffa1e
