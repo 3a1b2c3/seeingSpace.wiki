@@ -115,6 +115,7 @@ Add this flag
 
 ### Rendering (--screenshot_transforms)
 camera.json
+![image](https://user-images.githubusercontent.com/74843139/172029672-16ecbb87-b291-45a6-ab56-6210412a2ff4.png)
 
 Download files or drive
 
