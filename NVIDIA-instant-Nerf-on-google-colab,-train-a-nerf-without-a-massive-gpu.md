@@ -35,6 +35,10 @@ Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 ![image](https://user-images.githubusercontent.com/74843139/170633660-c46573b0-d881-4589-85f5-1378e818a295.png)
 
 ## Step by step
+### Overview
+1. Find camera positions with Colmap
+2. Train the network from images, optional save a snapshot
+3. Export a mesh or render from a new camera
 
 ### Prepare and upload your source data (on Goolge drive)
 
@@ -122,6 +126,9 @@ camera.json
 Download files or drive
 
 Please feel free to contribute or call out any errors 
+
+### Inspiration
+* Sunk ship reconstruction https://vimeo.com/716255237
 
 ### Colab resources
 *  https://towardsdatascience.com/an-informative-colab-guide-to-load-image-datasets-from-github-kaggle-and-local-machine-75cae89ffa1e
