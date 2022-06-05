@@ -49,11 +49,11 @@ Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 You may want to adjust aabb_scale in the transforms.json file, [details](https://github.com/NVlabs/instant-ngp/blob/master/docs/nerf_dataset_tips.md)
 * If you use your own data upload your images and transforms.json file to a **folder in google drive** 
 
-![image](https://user-images.githubusercontent.com/74843139/171987712-b8b0b9f7-99dc-437e-8a0b-56fe3c316c36.png)
+<img src="https://user-images.githubusercontent.com/74843139/172032036-f33a63f2-6a88-4ae5-b8df-fbbb72463592.png" width=450>
 
-I am using https://www.pexels.com/video/close-up-video-of-flowers-5235130/
+I am using footage from https://www.pexels.com/video/close-up-video-of-flowers-5235130/
 
-You can download the data here if you dont want to build it and run Colmap yourself https://github.com/3a1b2c3/seeingSpace/tree/main/instantNerf/data/macro
+You can download the data here if you do not want to build it and run Colmap yourself https://github.com/3a1b2c3/seeingSpace/tree/main/instantNerf/data/macro
 I also uploaded the zipped .obj mesh result.
 
 ### Run the training in Google Colab
