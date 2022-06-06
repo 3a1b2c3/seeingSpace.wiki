@@ -34,6 +34,7 @@ Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 
 ![image](https://user-images.githubusercontent.com/74843139/170633660-c46573b0-d881-4589-85f5-1378e818a295.png)
 
+
 ## Step by step
 ### Overview
 1. Find camera positions in your images with [Colmap](https://colmap.github.io/), i did that on my local computer but nothing wrong with running that python script on the cloud
@@ -52,6 +53,8 @@ You may want to adjust aabb_scale in the transforms.json file, [details](https:/
 <img src="https://user-images.githubusercontent.com/74843139/172032036-f33a63f2-6a88-4ae5-b8df-fbbb72463592.png" width=450>
 
 I am using footage from https://www.pexels.com/video/close-up-video-of-flowers-5235130/
+Here is the result:![](tilt.gif)
+
 
 You can download the data here if you do not want to build it and run Colmap yourself https://github.com/3a1b2c3/seeingSpace/tree/main/instantNerf/data/macro
 I also uploaded the zipped .obj mesh result.
