@@ -55,11 +55,11 @@ You may want to adjust **aabb_scale** in the transforms.json file to save memory
 I am using footage from https://www.pexels.com/video/close-up-video-of-flowers-5235130/
 
 Here is the result:
+
 ![tilt](https://user-images.githubusercontent.com/74843139/172166701-4a54bf1f-134a-46ac-986a-9479b7592b21.gif)
 
 
-You can download the data here if you do not want to build it and run Colmap yourself https://github.com/3a1b2c3/seeingSpace/tree/main/instantNerf/data/macro
-I also uploaded the zipped .obj mesh result.
+You can download the data [here](https://github.com/3a1b2c3/seeingSpace/tree/main/instantNerf/data/macro) if you do not want to build it and run Colmap yourself. I also uploaded the zipped .obj mesh result.
 
 ### Run the training in Google Colab
 
