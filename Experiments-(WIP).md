@@ -4,12 +4,12 @@
 
 The code is largely based on NeRF implementation (see master or dev branch), the main difference is the model structure and the rendering process, which can be found in the two files under models/.
 
-http://assimp.sourceforge.net/lib_html/index.html
-http://www.fullofstars.de/importing-ply-files.html
+* http://assimp.sourceforge.net/lib_html/index.html
+* http://www.fullofstars.de/importing-ply-files.html
 
-https://github.com/irajsb/UE4_Assimp/wiki/How-To-Build#step-3--build-assimp
+* https://github.com/irajsb/UE4_Assimp/wiki/How-To-Build#step-3--build-assimp
 to Unreal
-https://github.com/yashbhalgat/HashNeRF-pytorch
+* https://github.com/yashbhalgat/HashNeRF-pytorch
 enum class GridType {
 	Hash,
 	Dense,
@@ -22,4 +22,5 @@ https://www.unrealengine.com/marketplace/en-US/product/point-cloud-kit
 
 ### [TiNeuVox in Colab](https://github.com/3a1b2c3/seeingSpace/tree/main/TiNeuVox)
 https://github.com/hustvl/TiNeuVox
+![image](https://user-images.githubusercontent.com/74843139/172493841-a760ebdb-51da-4dbc-befb-f6e866fafb56.png)
 
