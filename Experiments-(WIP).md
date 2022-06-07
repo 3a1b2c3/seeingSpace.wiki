@@ -9,12 +9,6 @@ http://www.fullofstars.de/importing-ply-files.html
 
 https://github.com/irajsb/UE4_Assimp/wiki/How-To-Build#step-3--build-assimp
 to Unreal
-
-
-https://www.unrealengine.com/marketplace/en-US/product/point-cloud-kit
-
-## [TiNeuVox in Colab](https://github.com/3a1b2c3/seeingSpace/tree/main/TiNeuVox)
-
 https://github.com/yashbhalgat/HashNeRF-pytorch
 enum class GridType {
 	Hash,
@@ -24,4 +18,8 @@ enum class GridType {
 
 https://github.com/3a1b2c3/torch-ngp
 
-https://github.com/kwea123/MINER_pl
+https://www.unrealengine.com/marketplace/en-US/product/point-cloud-kit
+
+### [TiNeuVox in Colab](https://github.com/3a1b2c3/seeingSpace/tree/main/TiNeuVox)
+
+
