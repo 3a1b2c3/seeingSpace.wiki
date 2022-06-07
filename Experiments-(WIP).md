@@ -1,6 +1,6 @@
 ## Experiments
 
-### nerf_pl pytorch implementation (https://github.com/kwea123/nerf_pl)
+### Nerf_pl pytorch implementation (https://github.com/kwea123/nerf_pl)
 
 The code is largely based on NeRF implementation (see master or dev branch), the main difference is the model structure and the rendering process, which can be found in the two files under models/.
 
@@ -21,5 +21,5 @@ https://github.com/3a1b2c3/torch-ngp
 https://www.unrealengine.com/marketplace/en-US/product/point-cloud-kit
 
 ### [TiNeuVox in Colab](https://github.com/3a1b2c3/seeingSpace/tree/main/TiNeuVox)
-
+https://github.com/hustvl/TiNeuVox
 
