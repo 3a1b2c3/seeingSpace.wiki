@@ -304,6 +304,7 @@ https://arxiv.org/abs/2201.08845
 Source: https://arxiv.org/pdf/2103.01954.pdf
 
  ###### Instant Neural Graphics Primitives
+See also https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu
 
 Implementation of four neural graphics primitives, being neural radiance fields (NeRF), signed distance functions (SDFs), neural images, and neural volumes. In each case, we train and render a MLP with multiresolution hash input encoding using the tiny-cuda-nn framework.
 
