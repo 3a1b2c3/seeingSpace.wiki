@@ -47,12 +47,12 @@ Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 * Upload the **notebook** file from https://github.com/3a1b2c3/seeingSpace/blob/main/instantNerf/instant_ngp.ipynb to your drive
 * There is some example data included with the code or you can download standard nerf data 
 * If you use your **own data** follow the instants nerfs instructions for **colmap** to create the camera transforms as a transforms.json file. 
-You may want to adjust **aabb_scale** in the transforms.json file to save memory, [details](https://github.com/NVlabs/instant-ngp/blob/master/docs/nerf_dataset_tips.md)
+You may want to adjust **aabb_scale** (the bounding box) in the transforms.json file to save memory, [details](https://github.com/NVlabs/instant-ngp/blob/master/docs/nerf_dataset_tips.md)
 * If you use your own data upload your images and transforms.json file to a **folder in google drive** 
 
 <img src="https://user-images.githubusercontent.com/74843139/172032036-f33a63f2-6a88-4ae5-b8df-fbbb72463592.png" width=450>
 
-I am using footage from https://www.pexels.com/video/close-up-video-of-flowers-5235130/
+I am using this CC licensed [footage](https://www.pexels.com/video/close-up-video-of-flowers-5235130/).
 
 Here is the result:
 
