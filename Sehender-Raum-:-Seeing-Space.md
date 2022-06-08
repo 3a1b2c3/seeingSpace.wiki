@@ -198,6 +198,8 @@ While **special cameras and cameras arrangements** have been build to capture li
  
 ![image](https://user-images.githubusercontent.com/74843139/171330509-9bd51295-76ab-47b1-b0fd-826697081557.png)
 
+* If you read code a tiny nerf https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code/tree/main/NeRF_Representing_Scenes_as_Neural_Radiance_Fields_for_View_Synthesis
+
 Comparison of Encodings (from instant nerf paper)
 
  
