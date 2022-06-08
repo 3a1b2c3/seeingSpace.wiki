@@ -83,6 +83,7 @@ CSE 274 Topics in Computer Graphics, Fall 2021, Prof. Ravi Ramamoorthi https://c
  * https://www.synthesia.io/ Avatars
  * https://techcrunch.com/2021/10/29/luma-seed-round/ Startup called Luma ai
  * https://embodyme.com 
+ * https://www.rest-ar.com acquired by Unity
  
 
  ## Hardware
