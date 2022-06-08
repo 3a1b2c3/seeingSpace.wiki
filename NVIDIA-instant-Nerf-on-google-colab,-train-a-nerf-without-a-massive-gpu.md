@@ -37,9 +37,9 @@ Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 
 ## Step by step
 ### Overview
-1. Find camera positions in your images with [Colmap](https://colmap.github.io/), i did that on my local computer but nothing wrong with running that python script on the cloud
-2. Train the network (via a notebook) from images, optional save a snapshot (in Colab on the cloud)
-3. Export a mesh or render from a new camera (in Colab on the cloud)
+1. Find camera positions in your images with [Colmap](https://colmap.github.io/), i did that on my local computer but nothing wrong with running that python script on the cloud. Most existing data already has a transforms.json files with that data
+2. Train the network (via a notebook) from images, optional save a snapshot .mgspack file (in Colab on the cloud)
+3. Export a mesh or render from a new camera (in Colab on the cloud) using the snapshot file is fast
 
 ### Prepare and upload your source data (on Goolge drive)
 
