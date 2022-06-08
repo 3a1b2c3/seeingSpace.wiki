@@ -7,6 +7,7 @@ The code is largely based on NeRF implementation (see master or dev branch), the
 * http://assimp.sourceforge.net/lib_html/index.html
 * http://www.fullofstars.de/importing-ply-files.html
 
+### More Hashnerf
 * https://github.com/irajsb/UE4_Assimp/wiki/How-To-Build#step-3--build-assimp
 to Unreal
 * https://github.com/yashbhalgat/HashNeRF-pytorch
