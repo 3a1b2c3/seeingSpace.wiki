@@ -628,7 +628,7 @@ https://urban-radiance-fields.github.io/
 
 
   ##### Open problems / research topics
-* Faster Inference
+* Faster Inference and Rendering
 * Faster Training
 * View Synthesis for Dynamic Scenes/ Video
 * [Deformable](#deformable)/Animation 
@@ -644,7 +644,6 @@ https://urban-radiance-fields.github.io/
 
   
 
- 
  
 <img src="https://user-images.githubusercontent.com/74843139/137584064-9dc8bd13-8c82-48b2-9733-bc72f8cf11cc.png" width=500><img src="https://user-images.githubusercontent.com/74843139/137584284-dd443eb8-82c3-4628-a518-ab133c5d8a69.png" width=500>
  
