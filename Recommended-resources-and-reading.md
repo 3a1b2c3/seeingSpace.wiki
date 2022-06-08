@@ -6,6 +6,7 @@ for the latest research
 * https://github.com/natowi/3D-Reconstruction-with-Deep-Learning-Methods
  
 ## Nerf and Neural Implicit Surfaces
+* Many nerf repros https://github.sre.pub/topics/nerf
 * https://github.com/kwea123/nerf_pl Neural Scene Flow Fields using pytorch-lightning
   https://github.com/kwea123/nsff_pl.git and flow fields
 *  https://github.com/krrish94/nerf-pytorch  A PyTorch re-implementation of Neural Radiance Fields
