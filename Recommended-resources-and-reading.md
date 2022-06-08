@@ -81,8 +81,9 @@ CSE 274 Topics in Computer Graphics, Fall 2021, Prof. Ravi Ramamoorthi https://c
  * Synthesia https://www.fxguide.com/quicktakes/deep-neural-rendering-comes-of-age/
  * https://www.fxguide.com/fxfeatured/pinscreens-advanced-face-ai-neural-rendering/ Pinscreen Avatars
  * https://www.synthesia.io/ Avatars
- * https://techcrunch.com/2021/10/29/luma-seed-round/ Startup called Luma ai
+ * https://techcrunch.com/2021/10/29/luma-seed-round Luma ai
  * https://embodyme.com 
+ * http://fyusion.com
  * https://www.rest-ar.com acquired by Unity
  
 
