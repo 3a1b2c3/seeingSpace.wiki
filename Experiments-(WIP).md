@@ -9,6 +9,8 @@ The code is largely based on NeRF implementation (see master or dev branch), the
 
 ### https://github.com/google/mipnerf
 The regularizer coalesces distributed density (along each ray) to a minimal spaced discrete sample where possible. Basically it squeezes soft data to a solid surface. This is what's responsible for eliminating all the floaters.
+![image](https://user-images.githubusercontent.com/74843139/172794887-173e1dbe-3995-4d4e-9ed9-f0cddd459751.png)
+
 
 ### More Hashnerf
 * https://github.com/irajsb/UE4_Assimp/wiki/How-To-Build#step-3--build-assimp
