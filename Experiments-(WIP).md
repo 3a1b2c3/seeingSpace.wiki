@@ -30,6 +30,7 @@ https://github.com/3a1b2c3/torch-ngp
 ### Rendering
 https://www.unrealengine.com/marketplace/en-US/product/point-cloud-kit
 engine
+https://phog.github.io/snerg/ https://microsoft.github.io/FastNeRF/
 
 Original nerf
 We synthesize views by querying 5D coordinates along camera rays and use classic volume rendering techniques to project the output colors and densities into an image. Because volume rendering is naturally differentiable, the only input required to optimize our representation is a set of images with known camera poses https://github.com/bmild/nerf/blob/20a91e764a28816ee2234fcadb73bd59a613a44c/run_nerf.py#L60
