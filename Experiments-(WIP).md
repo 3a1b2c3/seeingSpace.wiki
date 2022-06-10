@@ -31,6 +31,7 @@ https://github.com/3a1b2c3/torch-ngp
 https://www.unrealengine.com/marketplace/en-US/product/point-cloud-kit
 engine
 
+https://github.com/NVlabs/instant-ngp/blob/66a965d2816809d0ba645dcf10b2006025543c62/src/testbed_image.cu#L284
 
 **Original nerf**
 
