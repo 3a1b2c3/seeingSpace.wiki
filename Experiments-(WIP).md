@@ -31,6 +31,9 @@ https://github.com/3a1b2c3/torch-ngp
 https://www.unrealengine.com/marketplace/en-US/product/point-cloud-kit
 engine
 
+Original nerf
+We synthesize views by querying 5D coordinates along camera rays and use classic volume rendering techniques to project the output colors and densities into an image. Because volume rendering is naturally differentiable, the only input required to optimize our representation is a set of images with known camera poses
+
 #### Web
 
 #### ReLU Fields
