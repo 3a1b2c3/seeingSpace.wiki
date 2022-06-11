@@ -8,7 +8,7 @@ If you can't explain it simply, you don't understand it well enough.
 
    * https://towardsdatascience.com/nerf-representing-scenes-as-neural-radiance-fields-for-view-synthesis-ef1e8cebace4
 Figure 1. the overall architecture of NeRF, which uses positional encoding rather than naive input.
-* Dnerf
+* D-nerf https://github.com/albertpumarola/D-NeRF
 
 ### Nerf_pl pytorch implementation (https://github.com/kwea123/nerf_pl)
 
