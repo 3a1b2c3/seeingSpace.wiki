@@ -4,6 +4,7 @@
 If you can't explain it simply, you don't understand it well enough. 
 * https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code
 ![image](https://user-images.githubusercontent.com/74843139/173186385-fe8032f4-6220-485d-9c93-fb996d54fcf1.png)
+![image](https://user-images.githubusercontent.com/74843139/173186428-88e44f77-dd0d-42f0-869e-92016e9477cd.png)
 
    * https://towardsdatascience.com/nerf-representing-scenes-as-neural-radiance-fields-for-view-synthesis-ef1e8cebace4
 Figure 1. the overall architecture of NeRF, which uses positional encoding rather than naive input.
