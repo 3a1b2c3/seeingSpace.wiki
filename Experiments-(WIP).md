@@ -54,7 +54,7 @@ def get_nerf_model(num_layers, num_pos):
     return keras.Model(inputs=inputs, outputs=outputs)
 ```
 ```python
-class DirectTemporalNeRF(nn.Module):
+class DirectTemporalNeRF(nn.Module): #TiNeuVox
     def __init__(self, D=8, W=256, input_ch=3, input_ch_views=3, input_ch_time=1, output_ch=4, skips=[4],
                  use_viewdirs=False, memory=[], embed_fn=None, zero_canonical=True):
         super(DirectTemporalNeRF, self).__init__()
