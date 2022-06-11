@@ -188,6 +188,7 @@ While **special cameras and cameras arrangements** have been build to capture li
  
 
 #### Neural Scene representations
+
  <img src="https://user-images.githubusercontent.com/74843139/137575482-6c542c8d-e4d0-43f9-8638-9bcf58b58ee8.png" width=600>
 
 <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
@@ -201,6 +202,7 @@ While **special cameras and cameras arrangements** have been build to capture li
 * If you read code a tiny nerf https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code/tree/main/NeRF_Representing_Scenes_as_Neural_Radiance_Fields_for_View_Synthesis
 
 Comparison of Encodings (from instant nerf paper)
+A practical inntroduction https://keras.io/examples/vision/nerf/#setup
 
  
 #####  Input format: Local Light Field Fusion (LLFF)<a name="llff">, 2019
