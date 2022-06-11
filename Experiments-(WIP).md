@@ -56,6 +56,8 @@ We synthesize views by querying 5D coordinates along camera rays and use classic
 * https://github.com/3a1b2c3/HashNeRF-pytorch/blob/main/run_nerf.py#L76
 * https://github.com/NVlabs/instant-ngp/blob/66a965d2816809d0ba645dcf10b2006025543c62/src/testbed_image.cu#L284
 
+TiNeuVox
+![image](https://user-images.githubusercontent.com/74843139/173188678-f944f98c-6596-49da-80e5-2cdf706fce54.png)
 
 #### Web
 * https://phog.github.io/snerg/
