@@ -204,6 +204,7 @@ enum class GridType {
 	Dense,
 	Tiled,
 };
+![image](https://user-images.githubusercontent.com/74843139/173207824-25d02930-ea61-47d7-a7c7-adac74842ba2.png)
 
 https://github.com/3a1b2c3/torch-ngp
 
