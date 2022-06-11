@@ -48,6 +48,8 @@ Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 * There is some example data included with the code or you can download standard nerf data 
 * If you use your **own data** follow the instants nerfs instructions for **colmap** to create the camera transforms as a transforms.json file. 
 You may want to adjust **aabb_scale** (the bounding box) in the transforms.json file to save memory, [details](https://github.com/NVlabs/instant-ngp/blob/master/docs/nerf_dataset_tips.md)
+The COLMAP frame is [right, down, forwards] or [x, -y, -z]. 
+
 * If you use your own data upload your images and transforms.json file to a **folder in google drive** 
 Some tips on [shooting for nerf](https://www.linkedin.com/video/event/urn:li:ugcPost:6937545698653446145/)
 
