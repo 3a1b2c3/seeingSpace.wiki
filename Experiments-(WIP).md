@@ -34,8 +34,144 @@ class NerfModel(nn.Module): # pytorch
         self.embedding_dim_pos = embedding_dim_pos
         self.embedding_dim_direction = embedding_dim_direction
         self.relu = nn.ReLU()
+```python
+def get_nerf_model(num_layers, num_pos):
+    """Generates the NeRF neural network.
+    Args:
+        num_layers: The number of MLP layers.
+        num_pos: The number of dimensions of positional encoding.
+    Returns:         The `tf.keras` model.
+    """
+    inputs = keras.Input(shape=(num_pos, 2 * 3 * POS_ENCODE_DIMS + 3))
+    x = inputs
+    for i in range(num_layers):
+        x = layers.Dense(units=64, activation="relu")(x)
+        if i % 4 == 0 and i > 0:
+            # Inject residual connection.
+            x = layers.concatenate([x, inputs], axis=-1)
+    outputs = layers.Dense(units=4)(x)
+    return keras.Model(inputs=inputs, outputs=outputs)
 ```
+```
+class DirectTemporalNeRF(nn.Module):
+    def __init__(self, D=8, W=256, input_ch=3, input_ch_views=3, input_ch_time=1, output_ch=4, skips=[4],
+                 use_viewdirs=False, memory=[], embed_fn=None, zero_canonical=True):
+        super(DirectTemporalNeRF, self).__init__()
+        self.D = D
+        self.W = W
+        self.input_ch = input_ch
+        self.input_ch_views = input_ch_views
+        self.input_ch_time = input_ch_time
+        self.skips = skips
+        self.use_viewdirs = use_viewdirs
+        self.memory = memory
+        self.embed_fn = embed_fn
+        self.zero_canonical = zero_canonical
 
+        self._occ = NeRFOriginal(D=D, W=W, input_ch=input_ch, input_ch_views=input_ch_views,
+                                 input_ch_time=input_ch_time, output_ch=output_ch, skips=skips,
+                                 use_viewdirs=use_viewdirs, memory=memory, embed_fn=embed_fn, output_color_ch=3)
+        self._time, self._time_out = self.create_time_net()
+
+    def create_time_net(self):
+        layers = [nn.Linear(self.input_ch + self.input_ch_time, self.W)]
+        for i in range(self.D - 1):
+            if i in self.memory:
+                raise NotImplementedError
+            else:
+                layer = nn.Linear
+
+            in_channels = self.W
+            if i in self.skips:
+                in_channels += self.input_ch
+
+            layers += [layer(in_channels, self.W)]
+        return nn.ModuleList(layers), nn.Linear(self.W, 3)
+
+    def forward(self, x, ts):
+        input_pts, input_views = torch.split(x, [self.input_ch, self.input_ch_views], dim=-1)
+        t = ts[0]
+
+        assert len(torch.unique(t[:, :1])) == 1, "Only accepts all points from same time"
+        cur_time = t[0, 0]
+        if cur_time == 0. and self.zero_canonical:
+            dx = torch.zeros_like(input_pts[:, :3])
+        else:
+            dx = self.query_time(input_pts, t, self._time, self._time_out)
+            input_pts_orig = input_pts[:, :3]
+            input_pts = self.embed_fn(input_pts_orig + dx)
+        out, _ = self._occ(torch.cat([input_pts, input_views], dim=-1), t)
+        return out, dx
+
+class NeRFOriginal(nn.Module):
+    def __init__(self, D=8, W=256, input_ch=3, input_ch_views=3, input_ch_time=1, output_ch=4, skips=[4],
+                 use_viewdirs=False, memory=[], embed_fn=None, output_color_ch=3, zero_canonical=True):
+        super(NeRFOriginal, self).__init__()
+        self.D = D
+        self.W = W
+        self.input_ch = input_ch
+        self.input_ch_views = input_ch_views
+        self.skips = skips
+        self.use_viewdirs = use_viewdirs
+
+        # self.pts_linears = nn.ModuleList(
+        #     [nn.Linear(input_ch, W)] +
+        #     [nn.Linear(W, W) if i not in self.skips else nn.Linear(W + input_ch, W) for i in range(D-1)])
+
+        layers = [nn.Linear(input_ch, W)]
+        for i in range(D - 1):
+            if i in memory:
+                raise NotImplementedError
+            else:
+                layer = nn.Linear
+
+            in_channels = W
+            if i in self.skips:
+                in_channels += input_ch
+
+            layers += [layer(in_channels, W)]
+
+        self.pts_linears = nn.ModuleList(layers)
+
+        ### Implementation according to the official code release (https://github.com/bmild/nerf/blob/master/run_nerf_helpers.py#L104-L105)
+        self.views_linears = nn.ModuleList([nn.Linear(input_ch_views + W, W//2)])
+
+        ### Implementation according to the paper
+        # self.views_linears = nn.ModuleList(
+        #     [nn.Linear(input_ch_views + W, W//2)] + [nn.Linear(W//2, W//2) for i in range(D//2)])
+
+        if use_viewdirs:
+            self.feature_linear = nn.Linear(W, W)
+            self.alpha_linear = nn.Linear(W, 1)
+            self.rgb_linear = nn.Linear(W//2, output_color_ch)
+        else:
+            self.output_linear = nn.Linear(W, output_ch)
+
+    def forward(self, x, ts):
+        input_pts, input_views = torch.split(x, [self.input_ch, self.input_ch_views], dim=-1)
+        h = input_pts
+        for i, l in enumerate(self.pts_linears):
+            h = self.pts_linears[i](h)
+            h = F.relu(h)
+            if i in self.skips:
+                h = torch.cat([input_pts, h], -1)
+
+        if self.use_viewdirs:
+            alpha = self.alpha_linear(h)
+            feature = self.feature_linear(h)
+            h = torch.cat([feature, input_views], -1)
+
+            for i, l in enumerate(self.views_linears):
+                h = self.views_linears[i](h)
+                h = F.relu(h)
+
+            rgb = self.rgb_linear(h)
+            outputs = torch.cat([rgb, alpha], -1)
+        else:
+            outputs = self.output_linear(h)
+
+        return outputs, torch.zeros_like(input_pts[:, :3])
+```
 Shoot a ray through each pixel and sample some points on the ray. A ray is commonly parameterized by the equation r(t) = o + td where t is the parameter, o is the origin and d is the unit directional vector 
 
    * https://towardsdatascience.com/nerf-representing-scenes-as-neural-radiance-fields-for-view-synthesis-ef1e8cebace4
