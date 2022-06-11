@@ -5,7 +5,8 @@ If you can't explain it simply, you don't understand it well enough.
 * https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code
 
 https://keras.io/examples/vision/nerf/
-<img src="https://user-images.githubusercontent.com/74843139/173186428-88e44f77-dd0d-42f0-869e-92016e9477cd.png" width=250>
+<img src="https://user-images.githubusercontent.com/74843139/173186428-88e44f77-dd0d-42f0-869e-92016e9477cd.png" width=450>
+
 NeRF proposes a hierarchical structure. The overall network architecture is composed of two networks: the coarse network and the fine network.
 
 The model is a multi-layer perceptron (MLP), with ReLU as its non-linearity.
