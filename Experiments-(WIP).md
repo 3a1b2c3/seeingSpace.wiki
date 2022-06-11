@@ -13,7 +13,8 @@ NeRF proposes a hierarchical structure. The overall network architecture is comp
 
 The model is a multi-layer perceptron (MLP), with ReLU as its non-linearity.
 <img src="https://user-images.githubusercontent.com/74843139/173189059-e4282e87-ca21-423d-924b-030ab51c3f7c.png" width=450><img src="https://user-images.githubusercontent.com/74843139/173189095-8dea65e4-58e0-459f-ba6e-6632bb17d52b.png" width=250>
- MLP first processes the input 3D coordinate x with 8 fully-connected layers (using ReLU activations and 256 channels per layer), and outputs sigma and a 256-dimensional feature vector. This feature vector is then concatenated with the camera ray's viewing direction and passed to one additional fully-connected layer (using a ReLU activation and 128 channels) that output the view-dependent RGB color."*
+
+MLP first processes the input 3D coordinate x with **8 fully-connected layers** (using ReLU activations and 256 channels per layer), and outputs sigma and a 256-dimensional feature vector. This feature vector is then concatenated with the camera ray's viewing direction and passed to one additional fully-connected layer (using a ReLU activation and 128 channels) that output the view-dependent RGB color."*
 
 ```python
 class NerfModel(nn.Module): # pytorch
