@@ -5,6 +5,7 @@ If you can't explain it simply, you don't understand it well enough.
 * https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code
 
 https://keras.io/examples/vision/nerf/
+https://colab.research.google.com/github/keras-team/keras-io/blob/master/examples/vision/ipynb/nerf.ipynb#scrollTo=bPIeu6Dh1lDL https://keras.io/api/callbacks/tensorboard/
 
 <img src="https://user-images.githubusercontent.com/74843139/173186428-88e44f77-dd0d-42f0-869e-92016e9477cd.png" width=450>
 
