@@ -34,6 +34,7 @@ class NerfModel(nn.Module): # pytorch
         self.embedding_dim_pos = embedding_dim_pos
         self.embedding_dim_direction = embedding_dim_direction
         self.relu = nn.ReLU()
+```
 ```python
 def get_nerf_model(num_layers, num_pos):
     """Generates the NeRF neural network.
@@ -52,7 +53,7 @@ def get_nerf_model(num_layers, num_pos):
     outputs = layers.Dense(units=4)(x)
     return keras.Model(inputs=inputs, outputs=outputs)
 ```
-```
+```python
 class DirectTemporalNeRF(nn.Module):
     def __init__(self, D=8, W=256, input_ch=3, input_ch_views=3, input_ch_time=1, output_ch=4, skips=[4],
                  use_viewdirs=False, memory=[], embed_fn=None, zero_canonical=True):
@@ -124,13 +125,10 @@ class NeRFOriginal(nn.Module):
                 raise NotImplementedError
             else:
                 layer = nn.Linear
-
             in_channels = W
             if i in self.skips:
                 in_channels += input_ch
-
             layers += [layer(in_channels, W)]
-
         self.pts_linears = nn.ModuleList(layers)
 
         ### Implementation according to the official code release (https://github.com/bmild/nerf/blob/master/run_nerf_helpers.py#L104-L105)
