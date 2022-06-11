@@ -8,6 +8,8 @@ https://keras.io/examples/vision/nerf/
 ![image](https://user-images.githubusercontent.com/74843139/173186428-88e44f77-dd0d-42f0-869e-92016e9477cd.png)
 NeRF proposes a hierarchical structure. The overall network architecture is composed of two networks: the coarse network and the fine network.
 The model is a multi-layer perceptron (MLP), with ReLU as its non-linearity.
+![image](https://user-images.githubusercontent.com/74843139/173188995-24dd420c-7737-4df3-8e74-3cfb39f17155.png)
+
 
    * https://towardsdatascience.com/nerf-representing-scenes-as-neural-radiance-fields-for-view-synthesis-ef1e8cebace4
 Figure 1. the overall architecture of NeRF, which uses positional encoding rather than naive input.
