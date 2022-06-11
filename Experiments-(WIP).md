@@ -27,18 +27,18 @@ enum class GridType {
 
 https://github.com/3a1b2c3/torch-ngp
 
-### Rendering
+### Rendering in different implementations
 https://www.unrealengine.com/marketplace/en-US/product/point-cloud-kit
 engine
-
-https://github.com/NVlabs/instant-ngp/blob/66a965d2816809d0ba645dcf10b2006025543c62/src/testbed_image.cu#L284
 
 **Original nerf**
 
 We synthesize views by querying 5D coordinates along camera rays and use classic volume rendering techniques to project the output colors and densities into an image. Because volume rendering is naturally differentiable, the only input required to optimize our representation is a set of images with known camera poses https://github.com/bmild/nerf/blob/20a91e764a28816ee2234fcadb73bd59a613a44c/run_nerf.py#L60
 **Hash_nerf**
 
-https://github.com/3a1b2c3/HashNeRF-pytorch/blob/main/run_nerf.py#L76
+* https://github.com/3a1b2c3/HashNeRF-pytorch/blob/main/run_nerf.py#L76
+* https://github.com/NVlabs/instant-ngp/blob/66a965d2816809d0ba645dcf10b2006025543c62/src/testbed_image.cu#L284
+
 
 #### Web
 https://phog.github.io/snerg/
