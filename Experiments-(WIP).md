@@ -41,8 +41,9 @@ We synthesize views by querying 5D coordinates along camera rays and use classic
 
 
 #### Web
-https://phog.github.io/snerg/
-https://microsoft.github.io/FastNeRF/
+* https://phog.github.io/snerg/
+* https://microsoft.github.io/FastNeRF/
+* https://github.com/3a1b2c3/vixel web gl voxel
 * https://github.com/NVlabs/instant-ngp/discussions/494
 Short of baking the NeRF into a data structure more amenable to webgl rendering (such as [PlenOctrees](https://alexyu.net/plenoctrees/)), you'd have to re-implement the entire inference pipeline of [tiny-cuda-nn](https://github.com/nvlabs/tiny-cuda-nn) in glsl, express the trained weights of the hash encoding + neural network in terms of textures, and then run that.
 
