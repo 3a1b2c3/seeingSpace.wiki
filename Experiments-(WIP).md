@@ -43,6 +43,8 @@ https://github.com/3a1b2c3/HashNeRF-pytorch/blob/main/run_nerf.py#L76
 #### Web
 https://phog.github.io/snerg/
 https://microsoft.github.io/FastNeRF/
+* https://github.com/NVlabs/instant-ngp/discussions/494
+I'm afraid this is quite complicated and would require much engineering effort. Short of baking the NeRF into a data structure more amenable to webgl rendering (such as [PlenOctrees](https://alexyu.net/plenoctrees/)), you'd have to re-implement the entire inference pipeline of [tiny-cuda-nn](https://github.com/nvlabs/tiny-cuda-nn) in glsl, express the trained weights of the hash encoding + neural network in terms of textures, and then run that.
 
 #### ReLU Fields
 https://geometry.cs.ucl.ac.uk/group_website/projects/2022/relu_fields
