@@ -13,6 +13,11 @@ The code is largely based on NeRF implementation (see master or dev branch), the
 * http://www.fullofstars.de/importing-ply-files.html
 
 ### https://github.com/google/mipnerf
+Local Light Field Fusion (LLFF) [28] LLFF is designed for producing photorealistic novel views for well-sampled forward facing scenes. It uses a trained 3D
+convolutional network to directly predict a discretized frustum-sampled RGBα
+grid (multiplane image or MPI [52]) for each input view, then renders novel
+views by alpha compositing and blending nearby MPIs into the novel viewport
+
 The regularizer coalesces distributed density (along each ray) to a minimal spaced discrete sample where possible. Basically it squeezes soft data to a solid surface. This is what's responsible for eliminating all the floaters.
 ![image](https://user-images.githubusercontent.com/74843139/172794887-173e1dbe-3995-4d4e-9ed9-f0cddd459751.png)
 
