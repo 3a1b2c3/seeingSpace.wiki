@@ -5,11 +5,13 @@ If you can't explain it simply, you don't understand it well enough.
 * https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code
 
 https://keras.io/examples/vision/nerf/
-![image](https://user-images.githubusercontent.com/74843139/173186428-88e44f77-dd0d-42f0-869e-92016e9477cd.png)
+<img src="https://user-images.githubusercontent.com/74843139/173186428-88e44f77-dd0d-42f0-869e-92016e9477cd.png" width=250>
 NeRF proposes a hierarchical structure. The overall network architecture is composed of two networks: the coarse network and the fine network.
 
 The model is a multi-layer perceptron (MLP), with ReLU as its non-linearity.
 <img src="https://user-images.githubusercontent.com/74843139/173189059-e4282e87-ca21-423d-924b-030ab51c3f7c.png" width=450><img src="https://user-images.githubusercontent.com/74843139/173189095-8dea65e4-58e0-459f-ba6e-6632bb17d52b.png" width=250>
+ MLP first processes the input 3D coordinate x with 8 fully-connected layers (using ReLU activations and 256 channels per layer), and outputs sigma and a 256-dimensional feature vector. This feature vector is then concatenated with the camera ray's viewing direction and passed to one additional fully-connected layer (using a ReLU activation and 128 channels) that output the view-dependent RGB color."*
+
 
 Shoot a ray through each pixel and sample some points on the ray. A ray is commonly parameterized by the equation r(t) = o + td where t is the parameter, o is the origin and d is the unit directional vector 
 
