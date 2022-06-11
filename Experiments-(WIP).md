@@ -1,7 +1,9 @@
 ## Experiments
 
 ### Visualize nerf in less than 100 line of code with pytorch
+If you can't explain it simply, you don't understand it well enough. 
 * https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code
+* Dnerf
 
 ### Nerf_pl pytorch implementation (https://github.com/kwea123/nerf_pl)
 
