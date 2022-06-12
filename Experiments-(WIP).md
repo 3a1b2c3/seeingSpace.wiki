@@ -321,9 +321,6 @@ Short of baking the NeRF into a data structure more amenable to webgl rendering 
 [Real time demo](https://alexyu.net/plenoctrees/demo/?load=https://people.eecs.berkeley.edu/~kanazawa/cachedir/plenoctree_data/chair_cams.draw.npz;https://people.eecs.berkeley.edu/~kanazawa/cachedir/plenoctree_data/chair.npz&hide_layers=1)
 <img src="https://user-images.githubusercontent.com/74843139/173166358-e171ed04-0bec-4bdd-a8fe-8b15fcad54ac.png" width=450>
 
-#### ReLU Fields
-https://geometry.cs.ucl.ac.uk/group_website/projects/2022/relu_fields
-
 
 ### Photogrammetry vs Nerf meshes
 
@@ -332,4 +329,7 @@ https://github.com/hustvl/TiNeuVox
 
 
 <img src="https://user-images.githubusercontent.com/74843139/172493841-a760ebdb-51da-4dbc-befb-f6e866fafb56.png" width=450>
+
+#### ReLU Fields
+https://geometry.cs.ucl.ac.uk/group_website/projects/2022/relu_fields
 
