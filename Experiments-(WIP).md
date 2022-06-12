@@ -175,8 +175,8 @@ Shoot a ray through each pixel and sample some points on the ray. A ray is commo
    * https://towardsdatascience.com/nerf-representing-scenes-as-neural-radiance-fields-for-view-synthesis-ef1e8cebace4
 Figure 1. the overall architecture of NeRF, which uses positional encoding rather than naive input.
 * D-nerf https://github.com/albertpumarola/D-NeRF 
-![image](https://user-images.githubusercontent.com/74843139/173187574-2f29393b-24af-4998-9c3f-3a9b17104d0b.png)
 
+<img src="https://user-images.githubusercontent.com/74843139/173187574-2f29393b-24af-4998-9c3f-3a9b17104d0b.png" width=450>
 
 ### Nerf_pl pytorch implementation (https://github.com/kwea123/nerf_pl)
 
@@ -199,12 +199,14 @@ The regularizer coalesces distributed density (along each ray) to a minimal spac
 * https://github.com/irajsb/UE4_Assimp/wiki/How-To-Build#step-3--build-assimp
 to Unreal
 * https://github.com/yashbhalgat/HashNeRF-pytorch
-enum class GridType {
+```enum class GridType {
 	Hash,
 	Dense,
 	Tiled,
 };
-![image](https://user-images.githubusercontent.com/74843139/173207824-25d02930-ea61-47d7-a7c7-adac74842ba2.png)
+```
+
+<img src="https://user-images.githubusercontent.com/74843139/173207824-25d02930-ea61-47d7-a7c7-adac74842ba2.png" width=450>
 
 https://github.com/3a1b2c3/torch-ngp
 
@@ -222,7 +224,8 @@ We synthesize views by querying 5D coordinates along camera rays and use classic
 * https://github.com/NVlabs/instant-ngp/blob/66a965d2816809d0ba645dcf10b2006025543c62/src/testbed_image.cu#L284
 
 TiNeuVox
-![image](https://user-images.githubusercontent.com/74843139/173188678-f944f98c-6596-49da-80e5-2cdf706fce54.png)
+
+<img src="https://user-images.githubusercontent.com/74843139/173188678-f944f98c-6596-49da-80e5-2cdf706fce54.png" width=450>
 
 #### Web
 * https://phog.github.io/snerg/
