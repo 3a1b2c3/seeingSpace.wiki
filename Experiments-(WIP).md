@@ -4,7 +4,7 @@
 If you can't explain it simply, you don't understand it well enough. 
 * https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code
 
-https://keras.io/examples/vision/nerf/
+* https://keras.io/examples/vision/nerf/
 https://colab.research.google.com/github/keras-team/keras-io/blob/master/examples/vision/ipynb/nerf.ipynb#scrollTo=bPIeu6Dh1lDL https://keras.io/api/callbacks/tensorboard/
 
 <img src="https://user-images.githubusercontent.com/74843139/173186428-88e44f77-dd0d-42f0-869e-92016e9477cd.png" width=450>
@@ -192,7 +192,8 @@ grid (multiplane image or MPI [52]) for each input view, then renders novel
 views by alpha compositing and blending nearby MPIs into the novel viewport
 
 The regularizer coalesces distributed density (along each ray) to a minimal spaced discrete sample where possible. Basically it squeezes soft data to a solid surface. This is what's responsible for eliminating all the floaters.
-![image](https://user-images.githubusercontent.com/74843139/172794887-173e1dbe-3995-4d4e-9ed9-f0cddd459751.png)
+
+<img src="https://user-images.githubusercontent.com/74843139/172794887-173e1dbe-3995-4d4e-9ed9-f0cddd459751.png" width=450>
 
 
 ### More Hashnerf (pytorch)
