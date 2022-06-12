@@ -34,6 +34,7 @@ class NerfModel(nn.Module): # pytorch
         self.embedding_dim_pos = embedding_dim_pos
         self.embedding_dim_direction = embedding_dim_direction
         self.relu = nn.ReLU()
+ model = NerfModel(hidden_dim=256).to(device)
 ```
 ```python
 def get_nerf_model(num_layers, num_pos):
