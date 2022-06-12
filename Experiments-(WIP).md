@@ -218,86 +218,58 @@ https://github.com/3a1b2c3/torch-ngp
 engine
 
 ```
-def get_translation_t(t):
-    """Get the translation matrix for movement in t."""
-    matrix = [
-        [1, 0, 0, 0],
-        [0, 1, 0, 0],
-        [0, 0, 1, t],
-        [0, 0, 0, 1],
-    ]
-    return tf.convert_to_tensor(matrix, dtype=tf.float32)
+def render_rgb_depth(model, rays_flat, t_vals, rand=True, train=True):
+    """Generates the RGB image and depth map from model prediction.
 
+    Args:
+        model: The MLP model that is trained to predict the rgb and
+            volume density of the volumetric scene.
+        rays_flat: The flattened rays that serve as the input to
+            the NeRF model.
+        t_vals: The sample points for the rays.
+        rand: Choice to randomise the sampling strategy.
+        train: Whether the model is in the training or testing phase.
 
-def get_rotation_phi(phi):
-    """Get the rotation matrix for movement in phi."""
-    matrix = [
-        [1, 0, 0, 0],
-        [0, tf.cos(phi), -tf.sin(phi), 0],
-        [0, tf.sin(phi), tf.cos(phi), 0],
-        [0, 0, 0, 1],
-    ]
-    return tf.convert_to_tensor(matrix, dtype=tf.float32)
-
-
-def get_rotation_theta(theta):
-    """Get the rotation matrix for movement in theta."""
-    matrix = [
-        [tf.cos(theta), 0, -tf.sin(theta), 0],
-        [0, 1, 0, 0],
-        [tf.sin(theta), 0, tf.cos(theta), 0],
-        [0, 0, 0, 1],
-    ]
-    return tf.convert_to_tensor(matrix, dtype=tf.float32)
-
-
-def pose_spherical(theta, phi, t):
+    Returns:
+        Tuple of rgb image and depth map.
     """
-    Get the camera to world matrix for the corresponding theta, phi
-    and t.
-    """
-    c2w = get_translation_t(t)
-    c2w = get_rotation_phi(phi / 180.0 * np.pi) @ c2w
-    c2w = get_rotation_theta(theta / 180.0 * np.pi) @ c2w
-    c2w = np.array([[-1, 0, 0, 0], [0, 0, 1, 0], [0, 1, 0, 0], [0, 0, 0, 1]]) @ c2w
-    return c2w
-
-
-rgb_frames = []
-batch_flat = []
-batch_t = []
-
-# Iterate over different theta value and generate scenes.
-for index, theta in tqdm(enumerate(np.linspace(0.0, 360.0, 120, endpoint=False))):
-    # Get the camera to world matrix.
-    c2w = pose_spherical(theta, -30.0, 4.0)
-
-    #
-    ray_oris, ray_dirs = get_rays(H, W, focal, c2w)
-    rays_flat, t_vals = render_flat_rays(
-        ray_oris, ray_dirs, near=2.0, far=6.0, num_samples=NUM_SAMPLES, rand=False
-    )
-
-    if index % BATCH_SIZE == 0 and index > 0:
-        batched_flat = tf.stack(batch_flat, axis=0)
-        batch_flat = [rays_flat]
-
-        batched_t = tf.stack(batch_t, axis=0)
-        batch_t = [t_vals]
-
-        rgb, _ = render_rgb_depth(
-            nerf_model, batched_flat, batched_t, rand=False, train=False
-        )
-
-        temp_rgb = [np.clip(255 * img, 0.0, 255.0).astype(np.uint8) for img in rgb]
-
-        rgb_frames = rgb_frames + temp_rgb
+    # Get the predictions from the nerf model and reshape it.
+    if train:
+        predictions = model(rays_flat)
     else:
-        batch_flat.append(rays_flat)
-        batch_t.append(t_vals)
+        predictions = model.predict(rays_flat)
+    predictions = tf.reshape(predictions, shape=(BATCH_SIZE, H, W, NUM_SAMPLES, 4))
 
-rgb_video = "rgb_video.mp4"
-imageio.mimwrite(rgb_video, rgb_frames, fps=30, quality=7, macro_block_size=None)
+    # Slice the predictions into rgb and sigma.
+    rgb = tf.sigmoid(predictions[..., :-1])
+    sigma_a = tf.nn.relu(predictions[..., -1])
+
+    # Get the distance of adjacent intervals.
+    delta = t_vals[..., 1:] - t_vals[..., :-1]
+    # delta shape = (num_samples)
+    if rand:
+        delta = tf.concat(
+            [delta, tf.broadcast_to([1e10], shape=(BATCH_SIZE, H, W, 1))], axis=-1
+        )
+        alpha = 1.0 - tf.exp(-sigma_a * delta)
+    else:
+        delta = tf.concat(
+            [delta, tf.broadcast_to([1e10], shape=(BATCH_SIZE, 1))], axis=-1
+        )
+        alpha = 1.0 - tf.exp(-sigma_a * delta[:, None, None, :])
+
+    # Get transmittance.
+    exp_term = 1.0 - alpha
+    epsilon = 1e-10
+    transmittance = tf.math.cumprod(exp_term + epsilon, axis=-1, exclusive=True)
+    weights = alpha * transmittance
+    rgb = tf.reduce_sum(weights[..., None] * rgb, axis=-2)
+
+    if rand:
+        depth_map = tf.reduce_sum(weights * t_vals, axis=-1)
+    else:
+        depth_map = tf.reduce_sum(weights * t_vals[:, None, None], axis=-1)
+    return (rgb, depth_map)
 ```
 **Original nerf**
 
