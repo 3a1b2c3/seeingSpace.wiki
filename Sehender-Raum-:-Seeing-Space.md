@@ -5,7 +5,6 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
 
 I am very interested in "neural rendering" and love to hear from anybody in the field https://www.linkedin.com/in/katrinschmid/
 
-
   * [Notes about capturing, rendering and digitally reconstruction the world](#notes-about-capturing--rendering-and-digitally-reconstruction-the-world)
 - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
@@ -54,9 +53,11 @@ I am very interested in "neural rendering" and love to hear from anybody in the 
       - [Pose Estimation](#pose-estimation)
     + [Nerf methods in comparison](#nerf-methods-in-comparison)
           + [Combining LIDAR and radiance fields](#combining-lidar-and-radiance-fields)
-        * [[Deformable](#deformable)/Animation](#-deformable---deformable--animation)
+        * [Deformable/Animation](#deformable-animation)
         * [Open problems / research topics](#open-problems---research-topics)
 - [Conclusion](#conclusion)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
