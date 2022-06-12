@@ -4,8 +4,8 @@
 If you can't explain it simply, you don't understand it well enough. 
 * https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code
 
-* https://keras.io/examples/vision/nerf (tf)
-* Here 
+* https://keras.io/examples/vision/nerf (tf), [here](https://github.com/3a1b2c3/seeingSpace/blob/main/Experiments/Keras/KerasNerf.ipynb)
+
 
 <img src="https://user-images.githubusercontent.com/74843139/173186428-88e44f77-dd0d-42f0-869e-92016e9477cd.png" width=450>
 
