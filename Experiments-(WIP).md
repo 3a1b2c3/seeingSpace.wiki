@@ -4,8 +4,8 @@
 If you can't explain it simply, you don't understand it well enough. 
 * https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code
 
-* https://keras.io/examples/vision/nerf/
-https://colab.research.google.com/github/keras-team/keras-io/blob/master/examples/vision/ipynb/nerf.ipynb#scrollTo=bPIeu6Dh1lDL https://keras.io/api/callbacks/tensorboard/
+* https://keras.io/examples/vision/nerf (tf)
+* Here 
 
 <img src="https://user-images.githubusercontent.com/74843139/173186428-88e44f77-dd0d-42f0-869e-92016e9477cd.png" width=450>
 
@@ -237,7 +237,7 @@ TiNeuVox
 Short of baking the NeRF into a data structure more amenable to webgl rendering (such as [PlenOctrees](https://alexyu.net/plenoctrees/)), you'd have to re-implement the entire inference pipeline of [tiny-cuda-nn](https://github.com/nvlabs/tiny-cuda-nn) in glsl, express the trained weights of the hash encoding + neural network in terms of textures, and then run that.
 
 [Real time demo](https://alexyu.net/plenoctrees/demo/?load=https://people.eecs.berkeley.edu/~kanazawa/cachedir/plenoctree_data/chair_cams.draw.npz;https://people.eecs.berkeley.edu/~kanazawa/cachedir/plenoctree_data/chair.npz&hide_layers=1)
-![image](https://user-images.githubusercontent.com/74843139/173166358-e171ed04-0bec-4bdd-a8fe-8b15fcad54ac.png)
+<img src="https://user-images.githubusercontent.com/74843139/173166358-e171ed04-0bec-4bdd-a8fe-8b15fcad54ac.png" width=450>
 
 #### ReLU Fields
 https://geometry.cs.ucl.ac.uk/group_website/projects/2022/relu_fields
@@ -247,5 +247,5 @@ https://geometry.cs.ucl.ac.uk/group_website/projects/2022/relu_fields
 
 ### Dynamic [TiNeuVox in Colab](https://github.com/3a1b2c3/seeingSpace/tree/main/TiNeuVox)
 https://github.com/hustvl/TiNeuVox
-![image](https://user-images.githubusercontent.com/74843139/172493841-a760ebdb-51da-4dbc-befb-f6e866fafb56.png)
+<img src="https://user-images.githubusercontent.com/74843139/172493841-a760ebdb-51da-4dbc-befb-f6e866fafb56.png" width=450>
 
