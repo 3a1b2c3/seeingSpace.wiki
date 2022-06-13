@@ -202,6 +202,8 @@ The regularizer coalesces distributed density (along each ray) to a minimal spac
 * https://github.com/irajsb/UE4_Assimp/wiki/How-To-Build#step-3--build-assimp
 to Unreal
 * https://github.com/yashbhalgat/HashNeRF-pytorch
+* https://github.com/ashawkey/torch-ngp
+
 ```
 enum class GridType {
 	Hash,
