@@ -8,7 +8,7 @@ https://github.com/NVlabs/instant-ngp is probably the first commercial Nerf appl
 
 ## TLDR: the theory
 
-Instant nerf reduces this cost with a versatile
+Instant nerf reduces the computational cost with a versatile
 new **input encoding that permits the use of a smaller network without sacrificing
 quality**, thus significantly reducing the number of floating point
 and memory access operations: a small neural network is augmented by a
@@ -19,17 +19,14 @@ Read the **paper**: [here](https://github.com/NVlabs/instant-ngp).
 
 The long version and more theory about neural rendering is [here](https://github.com/3a1b2c3/seeingSpace/wiki/Sehender-Raum-:-Seeing-Space)
 
-## Train your Nerf for free on Goole's Colab
+## Train your Nerf (for free) on Google's Colab
 Instant Nerf needs an **NVIDIA graphics card** with 8 GB memory but it is also possible to run on **Goolge's free colab** offering. My smaller gtx 1090 card is theoretically supported but i had CUDA memory errors all the time. So i found this [discussion](https://github.com/NVlabs/instant-ngp/discussions/147).
 
 https://colab.research.google.com/drive/10TgQ4gyVejlHiinrmm5XOvQQmgVziK3i?usp=sharing
 
 We can do all the steps but the network training and rendering on our **local machine**.
 
-* **Download the juniper notebook from:** https://github.com/3a1b2c3/seeingSpace/blob/main/Experiments/instantNerf/instant_ngp.ipynb
-
-Inspired by and modified from [here](https://github.com/NVlabs/instant-ngp/discussions/147).
-
+* **Download the [juniper notebook](https://github.com/3a1b2c3/seeingSpace/blob/main/Experiments/instantNerf/instant_ngp.ipynb)
 The included **Fox example** trained in a bit over **half an hour to train on Colab** for me, so you will loose some "instant":
 Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 
