@@ -196,10 +196,18 @@ While **special cameras and cameras arrangements** have been build to capture li
  <img src="https://user-images.githubusercontent.com/74843139/141668497-c958ab89-63fe-4289-b49f-7f1984914986.png" width=600>
 
  <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
- 
+ * If you read code a tiny nerf https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code/tree/main/NeRF_Representing_Scenes_as_Neural_Radiance_Fields_for_View_Synthesis
+
+##### Encodings comparison
 ![image](https://user-images.githubusercontent.com/74843139/171330509-9bd51295-76ab-47b1-b0fd-826697081557.png)
 
-* If you read code a tiny nerf https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code/tree/main/NeRF_Representing_Scenes_as_Neural_Radiance_Fields_for_View_Synthesis
+From Instant Neural Graphics Primitives with a Multiresolution Hash Encoding
+
+A demonstration of the reconstruction quality of different encodings and parametric data structures for storing trainable feature embeddings. Each
+configuration was trained for 11 000 steps using our fast NeRF implementation (Section 5.4), varying only the input encoding and MLP size. The number of
+trainable parameters (MLP weights + encoding parameters), training time and reconstruction accuracy (PSNR) are shown below each image. Our encoding (e)
+with a similar total number of trainable parameters as the frequency encoding configuration (b) trains over 8× faster, due to the sparsity of updates to the parameters and smaller MLP. Increasing the number of parameters (f) further improves reconstruction accuracy without significantly increasing training time.
+
 
 Comparison of Encodings (from instant nerf paper)
 A practical inntroduction https://keras.io/examples/vision/nerf/#setup
@@ -431,9 +439,6 @@ especially if only limited training data is available.
 Can handle inages with variable illumination (not photometrically static) cars and people may move, construction
 may begin or end, seasons and weather may change,
  
- <img src="https://user-images.githubusercontent.com/74843139/148044100-8da1c23b-8b8d-4f6b-9686-2d4520de094f.pngg" width=400>
-
- <small><i>Source: NeRF in the Wild:</i></small>
 
 ###### Crowdsampling the Plenoptic Function with NeRF, published 2020
 Given a large number of **tourist photos taken at different times of day**, this machine learning based approach learns to construct a continuous set of light fields and to synthesize novel views capturing all-times-of-day scene appearance. achieve convincing changes across a variety of times of day and lighting conditions.
