@@ -2,7 +2,7 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
 
 
 Why does it matter? **We can now render lightfields**, the holy grail of graphics.
-We know about lightfields since 1936 but until 2.5 years ago it was just to expensive and impractical.
+We know about lightfields since 1936 but until 2.5 years ago they just too expensive and impractical.
 You needed the camera on the picture at least, now you need 30 frames of compressed mp4 from youtube ...
 
 ![image](https://user-images.githubusercontent.com/74843139/173516914-cc56b3d4-8fff-49d3-968a-2ea47e259de9.png)
