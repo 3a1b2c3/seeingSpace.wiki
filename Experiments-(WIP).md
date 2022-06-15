@@ -169,6 +169,60 @@ class NeRFOriginal(nn.Module):
             outputs = self.output_linear(h)
         return outputs, torch.zeros_like(input_pts[:, :3])
 ```
+https://github.com/3a1b2c3/Minimal-NeRF/blob/main/nerf_helpers.py#L162
+```
+def view_reconstruction(model, all_o_rays, all_d_rays, N=4096):
+    """Queries the model at every ray direction to generate an image from a view.
+    
+    Args:
+        model: a nerf_model.ImageNeRFModel object 
+        all_o_rays: [H x W x 3] vector of 3D origins. (should all be identical)
+        all_d_rays: [H x W x 3] vector of directions.
+        N: batch size to pass through model.
+    Returns:
+        an [im_h x im_w x 3] numpy array representing an image.
+    """
+    H, W, C = all_o_rays.shape
+    all_o_rays = all_o_rays.view((H*W, C))
+    all_d_rays = all_d_rays.view((H*W, C))
+    im = []
+    for i in range(0, H*W, N): 
+        recon_preds = model.forward(all_o_rays[i:min(H*W,i+N),:], all_d_rays[i:min(H*W,i+N),:])
+        im.append(recon_preds['fine_rgb_rays'].cpu().clone().detach().numpy())
+    im = np.concatenate(im, axis=0).reshape((H, W, C))
+    im *= 255
+    im = np.clip(im, 0, 255)
+    return im.astype(np.uint8)
+
+def photo_nerf_to_image(model, im_h, im_w): 
+    """Queries the model at every idx to generate an image 
+    
+    Args:
+        model: a nerf_model.ImageNeRFModel object 
+        im_h: the height of the image 
+        im_w: the width of the image 
+    Returns:
+        an [im_h x im_w x 3] tensor representing an image.
+    """
+    if type(im_h) != int:
+        im_h = int(im_h[0])
+        im_w = int(im_w[0])
+    idxs = [(i,j) for i,j in itertools.product(np.arange(0,im_h), np.arange(0,im_w))]
+    idxs = torch.FloatTensor(idxs).to(model.device)
+    idxs[:,0] /= (im_h-1)
+    idxs[:,1] /= (im_w-1)
+    N, _ = idxs.shape
+    recon = []
+    step = 4096
+    for i in range(0, N, step):
+        # break up whole tensor into sizeable chunks
+        batch = idxs[i:i+step,:]
+        rgb = model(batch)
+        recon.append(rgb)
+    recon = torch.cat(recon, axis=0).reshape((im_h, im_w, 3))
+    return recon
+```
+
 Shoot **a ray through each pixel** and sample some points on the ray.
 A ray is parameterized by the equation r(t) = o + td where t is the parameter, o is the origin and d is the unit directional vector.
 The ray has a viewing angle (theta, phi).
