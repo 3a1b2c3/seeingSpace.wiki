@@ -271,6 +271,7 @@ enum class GridType {
 https://github.com/3a1b2c3/torch-ngp
 
 ### Rendering in different implementations
+* https://github.com/XRFoundation/XREngine
 * https://keras.io/examples/vision/nerf/
 * https://www.unrealengine.com/marketplace/en-US/product/point-cloud-kit
 engine
