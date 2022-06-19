@@ -136,7 +136,10 @@ Download files or drive
 
 #### Missing script but nice in gui
 * Camera editor
-* Crop aabb
+* Crop aabb, there is a bug https://github.com/NVlabs/instant-ngp/issues/683
+testbed.render_aabb = ngp.BoundingBox([0.25, -1.5, -1.5], [1.5, 2.5, 2.5])
+to presumably set the initial rendering confines, and
+testbed.compute_and_save_marching_cubes_mesh(args.save_mesh, [res, res, res], ngp.BoundingBox([0.25, -1.5, -1.5], [1.5, 2.5, 2.5])
 
 ### Inspiration
 * Sunk ship reconstruction https://vimeo.com/716255237
