@@ -7,6 +7,7 @@ for the latest research
  
 ## Nerf and Neural Implicit Surfaces
 * Many nerf repros https://github.sre.pub/topics/nerf
+* CVPR 2022 Conference Nerf papers https://dellaert.github.io/NeRF22/
 * https://github.com/kwea123/nerf_pl Neural Scene Flow Fields using pytorch-lightning
   https://github.com/kwea123/nsff_pl.git and flow fields
 *  https://github.com/krrish94/nerf-pytorch  A PyTorch re-implementation of Neural Radiance Fields
