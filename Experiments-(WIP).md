@@ -1,9 +1,11 @@
 ## Experiments
 
 ### Visualize nerf in less than 100 line of code with pytorch
+
 https://towardsdatascience.com/its-nerf-from-nothing-build-a-vanilla-nerf-with-pytorch-7846e4c45666
 
-4-10 layers, positional encoding
+4-10 layers, Positional encoding (frequencies)
+
 <img src="https://user-images.githubusercontent.com/74843139/175021851-f873f643-c963-4820-a73c-415b382d2924.png" width=450>
 
 Hierarchical sampling
