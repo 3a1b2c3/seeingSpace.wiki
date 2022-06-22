@@ -376,6 +376,9 @@ Short of baking the NeRF into a data structure more amenable to webgl rendering 
 [Real time demo](https://alexyu.net/plenoctrees/demo/?load=https://people.eecs.berkeley.edu/~kanazawa/cachedir/plenoctree_data/chair_cams.draw.npz;https://people.eecs.berkeley.edu/~kanazawa/cachedir/plenoctree_data/chair.npz&hide_layers=1)
 <img src="https://user-images.githubusercontent.com/74843139/173166358-e171ed04-0bec-4bdd-a8fe-8b15fcad54ac.png" width=450>
 
+https://www.youtube.com/watch?v=-eJHNvGQYmY
+
+* https://phog.github.io/snerg/ Baking Neural Radiance Fields for Real-Time View Synthesis
 
 ### Photogrammetry vs Nerf meshes
 
