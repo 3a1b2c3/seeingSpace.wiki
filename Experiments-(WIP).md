@@ -379,6 +379,14 @@ Short of baking the NeRF into a data structure more amenable to webgl rendering 
 https://www.youtube.com/watch?v=-eJHNvGQYmY
 
 * https://phog.github.io/snerg/ Baking Neural Radiance Fields for Real-Time View Synthesis
+![image](https://user-images.githubusercontent.com/74843139/175001828-50a93463-5016-4d13-8b2d-158a32d8cb0f.png)
+ Our method precomputes and stores ("bakes") a NeRF into a Sparse Neural Radiance Grid (SNeRG) data structure. In order to render our SNeRG data structure in real time, we:
+
+    Use a sparse voxel grid to skip empty space along rays
+    Look up a diffuse color for each point sampled along a ray in occupied space, and composite these along the ray
+    Look up a feature vector (4-dimensional) for each point, and composite these along the ray
+    Decode the composited features into a single specular color per pixel using a tiny (2 layers, 16 channels) MLP
+    Add the diffuse and specular color components to compute the final RGB color
 
 ### Photogrammetry vs Nerf meshes
 
