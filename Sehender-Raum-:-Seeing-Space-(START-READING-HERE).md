@@ -199,6 +199,13 @@ While **special cameras and cameras arrangements** have been build to capture li
  * If you read code a tiny nerf https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code/tree/main/NeRF_Representing_Scenes_as_Neural_Radiance_Fields_for_View_Synthesis
 
 ##### Encodings comparison
+Whereas discrete signal
+representations like pixel images or voxels approximate continuous
+signals with regularly spaced samples of the signal, these neural
+fields approximate the continuous signal directly with a continuous,
+parametric function, i.e., a MLP which takes in coordinates as input
+and outputs a vector (such as color or occupancy).
+
 ![image](https://user-images.githubusercontent.com/74843139/171330509-9bd51295-76ab-47b1-b0fd-826697081557.png)
 Neural approximations of scalar- and vector fields, such as signed distance
 functions and radiance fields, have emerged as accurate, high-quality representations.
