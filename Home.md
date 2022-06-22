@@ -7,7 +7,7 @@ Why does it matter? This is likely the biggest change to **graphics since the mi
 
 
 ## Reading
-* <a href="https://github.com/3a1b2c3/seeingSpace/wiki/Sehender-Raum-:-Seeing-Space">Sehender Raum : Seeing Space. Understanding Neural rendering (START HERE)</a>
+* <a href="https://github.com/3a1b2c3/seeingSpace/wiki/Sehender-Raum-:-Seeing-Space-(START-READING-HERE)">Sehender Raum : Seeing Space. Understanding Neural rendering (START HERE)</a>
 * <a href="https://github.com/3a1b2c3/seeingSpace/wiki/Related-fields-(Photogrametry,-LIDAR,-SLAM-etc">Related fields (Photogrametry, LIDAR, SLAM etc)</a>
 
 * <a href="https://github.com/3a1b2c3/seeingSpace/wiki/Important-concepts">Important concepts</a>
