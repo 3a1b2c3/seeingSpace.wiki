@@ -200,6 +200,10 @@ While **special cameras and cameras arrangements** have been build to capture li
 
 ##### Encodings comparison
 ![image](https://user-images.githubusercontent.com/74843139/171330509-9bd51295-76ab-47b1-b0fd-826697081557.png)
+Neural approximations of scalar- and vector fields, such as signed distance
+functions and radiance fields, have emerged as accurate, high-quality representations.
+State-of-the-art results are obtained by conditioning a neural
+approximation with a lookup from trainable feature grids
 
 From Instant Neural Graphics Primitives with a Multiresolution Hash Encoding
 
