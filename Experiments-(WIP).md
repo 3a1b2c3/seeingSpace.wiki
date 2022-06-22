@@ -1,6 +1,8 @@
 ## Experiments
 
 ### Visualize nerf in less than 100 line of code with pytorch
+https://towardsdatascience.com/its-nerf-from-nothing-build-a-vanilla-nerf-with-pytorch-7846e4c45666
+
 If you can't explain it simply, you don't understand it well enough. 
 * https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code
 
@@ -377,6 +379,7 @@ Short of baking the NeRF into a data structure more amenable to webgl rendering 
 <img src="https://user-images.githubusercontent.com/74843139/173166358-e171ed04-0bec-4bdd-a8fe-8b15fcad54ac.png" width=450>
 
 https://www.youtube.com/watch?v=-eJHNvGQYmY
+https://www.pexels.com/video/drone-shot-of-forest-856478/
 
 * https://phog.github.io/snerg/ Baking Neural Radiance Fields for Real-Time View Synthesis
 ![image](https://user-images.githubusercontent.com/74843139/175001828-50a93463-5016-4d13-8b2d-158a32d8cb0f.png)
