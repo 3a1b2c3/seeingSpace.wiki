@@ -11,6 +11,7 @@ https://towardsdatascience.com/its-nerf-from-nothing-build-a-vanilla-nerf-with-p
 4-10 layers, Positional encoding (frequencies)
 
 <img src="https://user-images.githubusercontent.com/74843139/175021851-f873f643-c963-4820-a73c-415b382d2924.png" width=450>
+. The NeRF, inspired by this representation, attempts to approximate a function that maps from this space into a 4D space consisting of color c=(R,G,B) and a density σ, which you can think of as the likelihood that the light ray at this 5D coordinate space is terminated (e.g. by occlusion). The standard NeRF is thus a function of the form F : (x,d) -> (c,σ)
 
 Hierarchical sampling
 Coarser and fine
