@@ -707,3 +707,4 @@ Many of such closed-form contain infinite integral that are impossible to solve.
  
 <small><i>Source: https://medium.com/@hurmh92/autonomous-driving-slam-and-3d-mapping-robot-e3cca3c52e95</i></small>
 
+https://arxiv.org/pdf/2203.01414.pdf ICARUS: A Specialized Architecture for Neural Radiance FieldRendering
