@@ -625,6 +625,7 @@ For differentiable marching tetrahedons, we have adapted code from NVIDIA's [Kao
  ### Nerf for computer vision task : Scene Labeling<a name="labeling"> and Understanding with Implicit Scene Representation, 2021
 * Decomposing 3D Scenes into Objects via Unsupervised Volume Segmentation
 * https://github.com/3a1b2c3/semantic_nerf
+* https://nesf3d.github.io/
 
 The intrinsic multi-view consistency and smoothness of NeRF benefit semantics by enabling sparse labels to efficiently propagate.
 <img src="https://user-images.githubusercontent.com/74843139/147872350-0553ba7c-5700-4a74-bfc3-22f140b31eeb.pngg" width=400>
