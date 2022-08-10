@@ -1,7 +1,9 @@
-## Kaolin wisp library on windows\
+## Kaolin wisp library on windows
 
 Kaolin Wisp: A PyTorch Library and Engine for Neural Fields Research. 
 
 https://github.com/NVIDIAGameWorks/kaolin-wisp/commit/ec5ef7b0088899326b368ed49cc61f391fa06f60 i only had to change like 5 lines to make it run on windows.
 
 ![image](https://user-images.githubusercontent.com/74843139/184026110-c4b4363f-8a97-439f-b3f6-ecb48ed12592.png)
+
+![image](https://user-images.githubusercontent.com/74843139/184026317-d393f453-634d-4098-a6d2-225233c25cbe.png)
