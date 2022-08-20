@@ -146,8 +146,10 @@ Light has the properties of waves. Like ocean waves, light waves have crests and
 * **Polarization** and **Bounce** are often omitted for simplicity
 * The full equation is also **time dependent**.
 
-    
-## Static 5D and 4D Lightfields: capture and rendering (Andrey Gershun, 1936)
+
+
+## Static 5D and 4D Lightfields: capture and rendering (Gabriel Lippmann, 1908)
+Light-field capture was first proposed in 1908 by Nobel laureate physicist [Gabriel Lippmann](https://en.wikipedia.org/wiki/Gabriel_Lippmann) (who also contributed to early color photography).
 If Vx, Vy, Vz are fixed, the plenoptic function describes a **panorama** at fixed viewpoint (Vx, Vy, Vz). A regular image with a limited field of view can be regarded as an incomplete plenoptic sample at a fixed viewpoint. As long as we stay outside the convex hull of an object or a scene, if we fix the location of the camera on a plane, we can use two parallel planes (u,v) and (s,t) to simplify the complete 5D plenoptic function to a 4D lightfield plenoptic function.
  
 A **Light field** is a mathematical function of one or more variables whose range is a set of multidimensional vectors that describe the **amount of light flowing in every direction through every point in space***. It restricts the information to light outside the **convex hull** of the objects of interest. The 7D plenoptic function can under certain assumptions and relaxations simplify o a **4D light field**, which is easier to sample and operate on.
