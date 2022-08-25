@@ -26,7 +26,7 @@ https://colab.research.google.com/drive/10TgQ4gyVejlHiinrmm5XOvQQmgVziK3i?usp=sh
 
 We can do all the steps but the network training and rendering on our **local machine**.
 
-* **Download the [juniper notebook](https://github.com/3a1b2c3/seeingSpace/blob/main/Experiments/instantNerf/instant_ngp.ipynb)
+* **Download the [juniper notebook](https://github.com/3a1b2c3/seeingSpace/blob/main/Experiments/Hashing/instantNerfCUDA/instant_ngp.ipynb)
 The included **Fox example** trained in a bit over **half an hour to train on Colab** for me, so you will loose some "instant":
 Training: 100% 99995/100000 [37:44<00:00, 44.16step/s, loss=0.000291]
 
