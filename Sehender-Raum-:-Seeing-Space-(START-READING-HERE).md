@@ -6,6 +6,7 @@ into image-based, learning-based, and geometry-based methods
 
 I am very interested in "neural rendering" and love to hear from anybody in the field https://www.linkedin.com/in/katrinschmid/
 
+  * [Notes about capturing, rendering and digitally reconstruction the world](#notes-about-capturing--rendering-and-digitally-reconstruction-the-world)
 - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
@@ -13,9 +14,10 @@ I am very interested in "neural rendering" and love to hear from anybody in the 
 - [Image-based rendering (IBR): Plenoptic function and capture](#image-based-rendering--ibr---plenoptic-function-and-capture)
   * [The Plenoptic function (Adelson and Bergen, 1991)](#the-plenoptic-function--adelson-and-bergen--1991-)
     + [The plenoptic function is also inspired by multi-faceted **insect eyes or lens arrays**.](#the-plenoptic-function-is-also-inspired-by-multi-faceted---insect-eyes-or-lens-arrays--)
-  * [Static 5D and 4D Lightfields: capture and rendering (Andrey Gershun, 1936)](#static-5d-and-4d-lightfields--capture-and-rendering--andrey-gershun--1936-)
+  * [Static 5D and 4D Lightfields: capture and rendering (Gabriel Lippmann, 1908)](#static-5d-and-4d-lightfields--capture-and-rendering--gabriel-lippmann--1908-)
     + [Capturing, storing and compressing static and dynamic light fields](#capturing--storing-and-compressing-static-and-dynamic-light-fields)
       - [Neural Scene representations](#neural-scene-representations)
+        * [Encodings comparison](#encodings-comparison)
         * [Input format: Local Light Field Fusion (LLFF)<a name="llff">, 2019](#input-format--local-light-field-fusion--llff--a-name--llff----2019)
         * [Multi Sphere Image, Multi-plane image (MPI)<a name="mpi">, local layered representation format and DeepMPI representation (2.5 D), 2020](#multi-sphere-image--multi-plane-image--mpi--a-name--mpi----local-layered-representation-format-and-deepmpi-representation--25-d---2020)
         * [Parametric Encoding: Acorn: Adaptive coordinate networks for neural scene representation, 2021](#parametric-encoding--acorn--adaptive-coordinate-networks-for-neural-scene-representation--2021)
@@ -41,15 +43,14 @@ I am very interested in "neural rendering" and love to hear from anybody in the 
       - [Neural Residual Flow Fields for Efficient Video Representations](#neural-residual-flow-fields-for-efficient-video-representations)
     + [Multi-resolution Nerfs<a name="multiscale">](#multi-resolution-nerfs-a-name--multiscale--)
       - [MipNerf supersampling, 2021](#mipnerf-supersampling--2021)
-      - [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
-      - [Block-NeRF, 2022](#block-nerf--2022)
       - [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs)
       - [Semantic-Aware Implicit Neural Audio-Driven Video Portrait Generation,(NeRF), 2022](#semantic-aware-implicit-neural-audio-driven-video-portrait-generation--nerf---2022)
     + [Relighting with 4D Incident Light Fields](#relighting-with-4d-incident-light-fields)
       - [Relighting with NeRF](#relighting-with-nerf)
         * [Learning to Factorize and Relight a City](#learning-to-factorize-and-relight-a-city)
         * [NeRD: Neural Reflectance Decomposition from Image Collections](#nerd--neural-reflectance-decomposition-from-image-collections)
-    + [Nerf for computer vision task : Scene Labelling<a name="labelling"> and Understanding with Implicit Scene Representation, 2021](#nerf-for-computer-vision-task---scene-labelling-a-name--labelling---and-understanding-with-implicit-scene-representation--2021)
+    + [nvdiffrec](#nvdiffrec)
+    + [Nerf for computer vision task : Scene Labeling<a name="labeling"> and Understanding with Implicit Scene Representation, 2021](#nerf-for-computer-vision-task---scene-labeling-a-name--labeling---and-understanding-with-implicit-scene-representation--2021)
       - [Pose Estimation](#pose-estimation)
     + [Nerf methods in comparison](#nerf-methods-in-comparison)
           + [Combining LIDAR and radiance fields](#combining-lidar-and-radiance-fields)
@@ -59,7 +60,6 @@ I am very interested in "neural rendering" and love to hear from anybody in the 
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 # "Classic rendering" in computer graphics
 Classical computer graphics methods approximate the physical process of image formation in the real world: light sources emit photons that interact with the objects in the scene, as a function of their geometry and material properties, before being recorded by a camera. This process is known as **light transport**.
@@ -518,46 +518,8 @@ Implicit neural representation (INR) has emerged as a powerful paradigm for repr
 The rendering procedure used by neural radiance fields (NeRF) samples a scene with a single ray per pixel and may therefore produce renderings that are excessively blurred or aliased when training or testing images observe scene content at different resolutions. The straightforward solution of **supersampling** by rendering with multiple rays per pixel is impractical for NeRF, because rendering each ray requires querying a multilayer perceptron hundreds of times. 
 https://github.com/google/mipnerf
 
-#### Building NeRF at City Scale, 2021
-Instead of having different pictures a few centimeters apart this approach can handle have pictures from **thousands of kilometers** apart, ranging from satellites to pictures taken on the road. As you can see, NeRF alone fails to use such drastically different pictures to reconstruct the scenes. 
-CityNeRF is capable of packing city-scale 3D scenes into a unified model, which preserves high-quality details across scales
-varying from satellite-level to ground-level.
- 
-<img src="https://user-images.githubusercontent.com/74843139/147981762-5fb3f861-0876-4823-badd-1fe0d9197667.png" width=400>
- <small><i>Source:</i></small>
- 
-First trains the neural network successively from distant viewpoints to close-up viewpoints -- and to train the neural network on transitions in between these "levels". This was inspired by "level of detail" systems currently in use by traditional 3D computer rendering systems. "Joint training on all scales results in blurry texture in close views and incomplete geometry in remote views. Separate training on each scale yields inconsistent geometries and textures between successive scales." So the system starts at the most distant level and incorporates more and more information from the next closer level as it progresses from level to level.
+* https://github.com/3a1b2c3/seeingSpace/wiki/Nerf-for-3d-mapping:-aka-Google-live-view-and-Apple-Fly-around
 
-Modifies the neural network itself at each level by adding what they call a **"block"**. A block has two separate information flows, one for the more distant and one for the more close up level being trained at that moment. It's designed in such a way that a set of information called "base" information is determined for the more distant level, and then "residual" information (in the form of colors and densities) that modifies the "base" and adds detail is calculated from there.
-
-As current CityNeRF is
-built upon static scenes, it **cannot handle inconsistency in
-the training data**. We observed that, in Google Earth Studio
-[1], objects with slender geometry, such as a lightning
-rod, flicker as the camera pulls away. Artifacts like flickering
-moir patterns in the windows of skyscrapers, and differences
-in detail manifested as distinct square regions on the
-globe are also observed in the rendered images served as
-the ground truths2. Such defects lead to unstable rendering
-results around certain regions and bring about inconsistencies.
-A potential remedy is to treat it as a dynamic scene and
-associate each view with an appearance code that is jointly
-optimized as suggested in [6, 10]. Another potential limitation
-is on computation. The progressive strategy naturally
-takes longer training time, hence requires more computational
-resources.
-  
- https://city-super.github.io/citynerf/img/video3.mp4
- https://city-super.github.io/citynerf/ 
-
-#### Block-NeRF, 2022
-is a method that enables large-scale scene reconstruction by representing the environment using multiple compact
-NeRFs that each fit into memory. At inference time, Block-NeRF seamlessly combines renderings of the relevant NeRFs for the given area.
-In this example, we reconstruct the Alamo Square neighborhood in San Francisco using data collected over 3 months. Block-NeRF can
-update individual blocks of the environment without retraining on the entire scene, as demonstrated by the construction on the right. 
-
-Video
-results can be found on the project website waymo.com/research/block-nerf.
 
 #### Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs
 We explore how to leverage neural radiance fields (NeRFs) to build interactive 3D environments from large-scale visual captures spanning buildings or even multiple city blocks collected primarily from drone data. In contrast to the single object scenes against which NeRFs have been traditionally evaluated, this setting poses multiple challenges including (1) the need to incorporate thousands of images with varying lighting conditions, all of which capture only a small subset of the scene, (2) prohibitively high model capacity and ray sampling requirements beyond what can be naively trained on a single GPU, and (3) an arbitrarily large number of possible viewpoints that make it unfeasible to precompute all relevant information beforehand (as real-time NeRF renderers typically do).
