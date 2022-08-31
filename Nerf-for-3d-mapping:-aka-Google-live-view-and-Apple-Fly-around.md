@@ -1,6 +1,6 @@
 ## Nerf for 3d mapping: aka Google live view and Apple Fly around
 
-###Building NeRF at City Scale, 2021
+### Building NeRF at City Scale, 2021
 
 Instead of having different pictures a few centimeters apart this approach can handle have pictures from thousands of kilometers apart, ranging from satellites to pictures taken on the road. As you can see, NeRF alone fails to use such drastically different pictures to reconstruct the scenes. CityNeRF is capable of packing city-scale 3D scenes into a unified model, which preserves high-quality details across scales varying from satellite-level to ground-level.
 
