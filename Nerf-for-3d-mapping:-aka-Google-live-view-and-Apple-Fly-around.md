@@ -1,5 +1,7 @@
 ## Nerf for 3d mapping: aka Google live view and Apple Fly around
-Building NeRF at City Scale, 2021
+
+###Building NeRF at City Scale, 2021
+
 Instead of having different pictures a few centimeters apart this approach can handle have pictures from thousands of kilometers apart, ranging from satellites to pictures taken on the road. As you can see, NeRF alone fails to use such drastically different pictures to reconstruct the scenes. CityNeRF is capable of packing city-scale 3D scenes into a unified model, which preserves high-quality details across scales varying from satellite-level to ground-level.
 
  Source:
@@ -9,14 +11,15 @@ Modifies the neural network itself at each level by adding what they call a "blo
 
 As current CityNeRF is built upon static scenes, it cannot handle inconsistency in the training data. We observed that, in Google Earth Studio [1], objects with slender geometry, such as a lightning rod, flicker as the camera pulls away. Artifacts like flickering moir patterns in the windows of skyscrapers, and differences in detail manifested as distinct square regions on the globe are also observed in the rendered images served as the ground truths2. Such defects lead to unstable rendering results around certain regions and bring about inconsistencies. A potential remedy is to treat it as a dynamic scene and associate each view with an appearance code that is jointly optimized as suggested in [6, 10]. Another potential limitation is on computation. The progressive strategy naturally takes longer training time, hence requires more computational resources.
 
-https://city-super.github.io/citynerf/img/video3.mp4 https://city-super.github.io/citynerf/
+* https://city-super.github.io/citynerf/img/video3.mp4 https://city-super.github.io/citynerf/
 
 Block-NeRF, 2022
 is a method that enables large-scale scene reconstruction by representing the environment using multiple compact NeRFs that each fit into memory. At inference time, Block-NeRF seamlessly combines renderings of the relevant NeRFs for the given area. In this example, we reconstruct the Alamo Square neighborhood in San Francisco using data collected over 3 months. Block-NeRF can update individual blocks of the environment without retraining on the entire scene, as demonstrated by the construction on the right.
 
 Video results can be found on the project website waymo.com/research/block-nerf.
 
-Unofficial implementation https://github.com/dvlab-research/BlockNeRFPytorch
+* Unofficial implementation https://github.com/dvlab-research/BlockNeRFPytorch
 
 ### Google live view
+
 ### Apple fly around 
