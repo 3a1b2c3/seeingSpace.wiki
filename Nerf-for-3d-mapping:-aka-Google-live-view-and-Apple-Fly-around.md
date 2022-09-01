@@ -1,10 +1,10 @@
 ## Nerf for 3d mapping: aka Google live view and Apple Fly around
 
+    + [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs)
   * [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
   * [Block-NeRF, 2022](#block-nerf--2022)
-  * [Google live view](#google-live-view)
-  * [Apple fly around](#apple-fly-around)
-
+  * [Google live view 2022](#google-live-view-2022)
+  * [Apple fly around  2022](#apple-fly-around--2022)
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
