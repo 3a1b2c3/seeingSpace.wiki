@@ -1,6 +1,6 @@
 ## Nerf for 3d mapping: aka Google live view and Apple Fly around
 
-    + [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs)
+  *  [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs)
   * [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
   * [Block-NeRF, 2022](#block-nerf--2022)
   * [Google live view 2022](#google-live-view-2022)
@@ -9,6 +9,13 @@
 
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
+#### Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs
+We explore how to leverage neural radiance fields (NeRFs) to build interactive 3D environments from large-scale visual captures spanning buildings or even multiple city blocks collected primarily from drone data. In contrast to the single object scenes against which NeRFs have been traditionally evaluated, this setting poses multiple challenges including (1) the need to incorporate thousands of images with varying lighting conditions, all of which capture only a small subset of the scene, (2) prohibitively high model capacity and ray sampling requirements beyond what can be naively trained on a single GPU, and (3) an arbitrarily large number of possible viewpoints that make it unfeasible to precompute all relevant information beforehand (as real-time NeRF renderers typically do).
+https://arxiv.org/abs/2112.10703 
+![image](https://user-images.githubusercontent.com/74843139/152052076-e6dd606a-ad0a-4ef9-88b0-a13eccb6a7a1.png)
+
 
 ### Building NeRF at City Scale, 2021
 
@@ -30,6 +37,6 @@ Video results can be found on the project website waymo.com/research/block-nerf.
 
 * Unofficial implementation https://github.com/dvlab-research/BlockNeRFPytorch
 
-### Google live view
+### Google live view 2022
 
-### Apple fly around 
+### Apple fly around  2022
