@@ -1,8 +1,12 @@
 ## Nerf for 3d mapping: aka Google live view and Apple Fly around
-- [Nerf for 3d mapping: aka Google live view and Apple Fly around](#nerf-for-3d-mapping--aka-google-live-view-and-apple-fly-around)
+
   * [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
+  * [Block-NeRF, 2022](#block-nerf--2022)
   * [Google live view](#google-live-view)
   * [Apple fly around](#apple-fly-around)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -19,7 +23,7 @@ As current CityNeRF is built upon static scenes, it cannot handle inconsistency 
 
 * https://city-super.github.io/citynerf/img/video3.mp4 https://city-super.github.io/citynerf/
 
-Block-NeRF, 2022
+### Block-NeRF, 2022
 is a method that enables large-scale scene reconstruction by representing the environment using multiple compact NeRFs that each fit into memory. At inference time, Block-NeRF seamlessly combines renderings of the relevant NeRFs for the given area. In this example, we reconstruct the Alamo Square neighborhood in San Francisco using data collected over 3 months. Block-NeRF can update individual blocks of the environment without retraining on the entire scene, as demonstrated by the construction on the right.
 
 Video results can be found on the project website waymo.com/research/block-nerf.
