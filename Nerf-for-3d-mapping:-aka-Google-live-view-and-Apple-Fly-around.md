@@ -4,7 +4,7 @@
   * [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
   * [Block-NeRF, 2022](#block-nerf--2022)
   * [Google live view 2022](#google-live-view-2022)
-  * [Apple fly around  2022](#apple-fly-around--2022)
+  * [Apple fly around 2022](#apple-fly-around--2022)
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
@@ -37,6 +37,9 @@ Video results can be found on the project website waymo.com/research/block-nerf.
 
 * Unofficial implementation https://github.com/dvlab-research/BlockNeRFPytorch
 
-### Google live view 2022
+### Google live view, 2022
+Pixelstreaming
+https://www.theverge.com/2022/7/27/23279880/google-maps-aerial-views-immersive-cycling-directions-location-sharing-notifications
 
-### Apple fly around  2022
+### Apple fly around,2022
+![image](https://user-images.githubusercontent.com/74843139/188246245-493b40bf-1d5b-48f2-b79c-dbc8600433a4.png)
