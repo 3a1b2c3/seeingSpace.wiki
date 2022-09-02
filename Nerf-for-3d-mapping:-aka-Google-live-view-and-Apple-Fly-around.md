@@ -38,10 +38,10 @@ Video results can be found on the project website waymo.com/research/block-nerf.
 * Unofficial implementation https://github.com/dvlab-research/BlockNeRFPytorch
 
 ### Google live view, 2022
-Pixelstreaming
-![](https://www.theverge.com/2022/7/27/23279880/google-maps-aerial-views-immersive-cycling-directions-location-sharing-notifications)
+Uses Pixelstreaming
+[Demo][ezgif_3_dfaea12729.gif]
 
-### Apple fly around,2022
+### Apple fly around, 2022
 https://support.apple.com/en-au/guide/iphone/iph81a3f978/ios
 
 ![image](https://user-images.githubusercontent.com/74843139/188246245-493b40bf-1d5b-48f2-b79c-dbc8600433a4.png)
