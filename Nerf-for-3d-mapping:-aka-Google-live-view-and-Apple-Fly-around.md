@@ -1,4 +1,4 @@
-## Nerf for 3d mapping: aka Google live view and Apple Fly around
+## Nerf for 3d mapping: Combining multiple Nerfs
 
   *  [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs)
   * [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
@@ -37,14 +37,18 @@ Video results can be found on the project website waymo.com/research/block-nerf.
 
 * Unofficial implementation https://github.com/dvlab-research/BlockNeRFPytorch
 
+###  Combining multiple Nerfs
+
 ### Google live view, 2022
 Uses Pixelstreaming
-![tilt](https://user-images.githubusercontent.com/74843139/172166701-4a54bf1f-134a-46ac-986a-9479b7592b21.gif)
 
-![Demo][ezgif_3_dfaea12729.gif]
-https://www.tomsguide.com/news/google-maps-getting-immersive-view-to-explore-cities-in-breath-taking-3d
+![Demo](https://github.com/3a1b2c3/seeingSpace/blob/main/ezgif_3_dfaea12729.gif)
+
+* https://www.tomsguide.com/news/google-maps-getting-immersive-view-to-explore-cities-in-breath-taking-3d
 
 ### Apple fly around, 2022
+
+Instructions:
 https://support.apple.com/en-au/guide/iphone/iph81a3f978/ios
 
 ![image](https://user-images.githubusercontent.com/74843139/188246245-493b40bf-1d5b-48f2-b79c-dbc8600433a4.png)
