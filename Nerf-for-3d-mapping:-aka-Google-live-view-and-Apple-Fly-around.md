@@ -1,4 +1,4 @@
-## Nerf for 3d mapping: Combining multiple Nerfs
+## Nerf for 3d mapping: Large scale Nerfs
 
   *  [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs)
   * [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
@@ -16,6 +16,7 @@ We explore how to leverage neural radiance fields (NeRFs) to build interactive 3
 https://arxiv.org/abs/2112.10703 
 ![image](https://user-images.githubusercontent.com/74843139/152052076-e6dd606a-ad0a-4ef9-88b0-a13eccb6a7a1.png)
 
+###  Combining multiple Nerfs to a map
 
 ### Building NeRF at City Scale, 2021
 
@@ -30,14 +31,15 @@ As current CityNeRF is built upon static scenes, it cannot handle inconsistency 
 
 * https://city-super.github.io/citynerf/img/video3.mp4 https://city-super.github.io/citynerf/
 
-### Block-NeRF, 2022
-A method that enables large-scale scene reconstruction by representing the environment using multiple compact NeRFs that each fit into memory. At inference time, Block-NeRF seamlessly combines renderings of the relevant NeRFs for the given area. In this example, we reconstruct the Alamo Square neighborhood in San Francisco using data collected over 3 months. Block-NeRF can update individual blocks of the environment without retraining on the entire scene, as demonstrated by the construction on the right.
 
-Video results can be found on the project website waymo.com/research/block-nerf.
+#### Block-NeRF, 2022
+A method that enables large-scale scene reconstruction by representing the environment using multiple compact NeRFs that each fit into memory. At inference time, Block-NeRF seamlessly combines renderings of the relevant NeRFs for the given area. In this example, we reconstruct the Alamo Square neighborhood in San Francisco using data collected over 3 months. Block-NeRF can update individual blocks of the environment without retraining on the entire scene, as demonstrated by the construction on the right.
+![image](https://user-images.githubusercontent.com/74843139/188249310-bc85e5bf-d999-4849-ae5c-a01b31c59f8a.png)
+
+Video results can be found on the project website [waymo.com/research/block-nerf](https://waymo.com/research/block-nerf/).
 
 * Unofficial implementation https://github.com/dvlab-research/BlockNeRFPytorch
 
-###  Combining multiple Nerfs to a map
 
 #### Google live view, 2022
 Uses Pixelstreaming
