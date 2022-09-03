@@ -1,11 +1,12 @@
 ## Nerf for 3d mapping: Large scale Nerfs
-
- + [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs)
+ + [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs 2022](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs-2022)
   * [Combining multiple Nerfs to a map](#combining-multiple-nerfs-to-a-map)
-  * [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
+    + [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
     + [Block-NeRF, 2022](#block-nerf--2022)
     + [Google live view, 2022](#google-live-view--2022)
     + [Apple fly around, 2022](#apple-fly-around--2022)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -23,7 +24,7 @@ https://github.com/cmusatyalab/mega-nerf
 
 ###  Combining multiple Nerfs to a map
 
-### Building NeRF at City Scale, 2021
+#### Building NeRF at City Scale, 2021
 
 Instead of having different pictures a few centimeters apart this approach can handle have pictures from thousands of kilometers apart, ranging from satellites to pictures taken on the road. As you can see, NeRF alone fails to use such drastically different pictures to reconstruct the scenes. CityNeRF is capable of packing city-scale 3D scenes into a unified model, which preserves high-quality details across scales varying from satellite-level to ground-level.
 
