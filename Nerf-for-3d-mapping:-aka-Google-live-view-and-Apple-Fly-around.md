@@ -31,22 +31,22 @@ As current CityNeRF is built upon static scenes, it cannot handle inconsistency 
 * https://city-super.github.io/citynerf/img/video3.mp4 https://city-super.github.io/citynerf/
 
 ### Block-NeRF, 2022
-is a method that enables large-scale scene reconstruction by representing the environment using multiple compact NeRFs that each fit into memory. At inference time, Block-NeRF seamlessly combines renderings of the relevant NeRFs for the given area. In this example, we reconstruct the Alamo Square neighborhood in San Francisco using data collected over 3 months. Block-NeRF can update individual blocks of the environment without retraining on the entire scene, as demonstrated by the construction on the right.
+A method that enables large-scale scene reconstruction by representing the environment using multiple compact NeRFs that each fit into memory. At inference time, Block-NeRF seamlessly combines renderings of the relevant NeRFs for the given area. In this example, we reconstruct the Alamo Square neighborhood in San Francisco using data collected over 3 months. Block-NeRF can update individual blocks of the environment without retraining on the entire scene, as demonstrated by the construction on the right.
 
 Video results can be found on the project website waymo.com/research/block-nerf.
 
 * Unofficial implementation https://github.com/dvlab-research/BlockNeRFPytorch
 
-###  Combining multiple Nerfs
+###  Combining multiple Nerfs to a map
 
-### Google live view, 2022
+#### Google live view, 2022
 Uses Pixelstreaming
 
 ![Demo](https://github.com/3a1b2c3/seeingSpace/blob/main/ezgif_3_dfaea12729.gif)
 
 * https://www.tomsguide.com/news/google-maps-getting-immersive-view-to-explore-cities-in-breath-taking-3d
 
-### Apple fly around, 2022
+#### Apple fly around, 2022
 
 Instructions:
 https://support.apple.com/en-au/guide/iphone/iph81a3f978/ios
