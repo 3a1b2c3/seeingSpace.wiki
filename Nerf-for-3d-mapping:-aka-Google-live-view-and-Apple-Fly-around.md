@@ -39,7 +39,10 @@ Video results can be found on the project website waymo.com/research/block-nerf.
 
 ### Google live view, 2022
 Uses Pixelstreaming
-[Demo][ezgif_3_dfaea12729.gif]
+![tilt](https://user-images.githubusercontent.com/74843139/172166701-4a54bf1f-134a-46ac-986a-9479b7592b21.gif)
+
+![Demo][ezgif_3_dfaea12729.gif]
+https://www.tomsguide.com/news/google-maps-getting-immersive-view-to-explore-cities-in-breath-taking-3d
 
 ### Apple fly around, 2022
 https://support.apple.com/en-au/guide/iphone/iph81a3f978/ios
