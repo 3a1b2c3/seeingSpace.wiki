@@ -50,6 +50,9 @@ The COLMAP frame is [right, down, forwards] or [x, -y, -z].
 
 * If you use your own data upload your images and transforms.json file to a **folder in google drive** 
 Some tips on [shooting for nerf](https://www.linkedin.com/video/event/urn:li:ugcPost:6937545698653446145/)
+* If you run out of memory you can use fewer images, scale them down 
+* or limit the number of threads in the script by adding a flag --SiftExtraction.num_threads arg=1 to this lien (https://www.linkedin.com/in/katrinschmid/) 9:01 PM
+https://github.com/NVlabs/instant-ngp/blob/57a6f0946428f1385833a927d4be5e2017849762/scripts/colmap2nerf.py#L88
 
 <img src="https://user-images.githubusercontent.com/74843139/172032036-f33a63f2-6a88-4ae5-b8df-fbbb72463592.png" width=450>
 
