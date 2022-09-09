@@ -131,6 +131,7 @@ To export one add this flag to your run.py:
 
 ### Rendering (--screenshot_transforms)
 To animate a camera you need a json file with per frame camera settings similar to transforms.json from colmap, i included my as camera.json.
+Somebody made a tool that makes this easier here https://nerf-pathtools.netlify.app/
 
 ![image](https://user-images.githubusercontent.com/74843139/172029672-16ecbb87-b291-45a6-ab56-6210412a2ff4.png)
 
