@@ -12,7 +12,7 @@ Lets see if it can run on colab
 ![image](https://user-images.githubusercontent.com/74843139/184026317-d393f453-634d-4098-a6d2-225233c25cbe.png)
 
 
-## nvdiffrec: mesh and light from scenes
+## nvdiffrec: mesh and light reconstruction from images
 
 ![image](https://user-images.githubusercontent.com/74843139/176844599-fdc7e08f-e13d-4dc5-823f-f86521c07b61.png)
 
@@ -21,4 +21,4 @@ Joint optimization of topology, materials and lighting from multi-view image obs
 For differentiable marching tetrahedons, we have adapted code from NVIDIA's [Kaolin: A Pytorch Library for Accelerating 3D Deep Learning Research](https://github.com/NVIDIAGameWorks/kaolin).
 
 ### Recovering env maps from unmasked input
-![image](https://user-images.githubusercontent.com/74843139/189905680-10c2ae3d-ec4b-4212-b4dc-62a61ce46928.png)
+![image](https://user-images.githubusercontent.com/74843139/189911550-49cb767b-ddd2-4ba1-a558-665b6b021e20.png)
