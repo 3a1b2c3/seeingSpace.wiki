@@ -1,6 +1,7 @@
 ## Kaolin wisp library on windows
 
 Kaolin Wisp: A PyTorch Library and Engine for Neural Fields Research. 
+Nice gui, great speed, fast iterations
 
 https://github.com/NVIDIAGameWorks/kaolin-wisp/commit/ec5ef7b0088899326b368ed49cc61f391fa06f60 i only had to change like 5 lines to make it run on windows.
 Lets see if it can run on colab
