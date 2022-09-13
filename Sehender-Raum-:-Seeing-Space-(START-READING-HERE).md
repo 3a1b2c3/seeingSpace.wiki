@@ -122,7 +122,7 @@ In contrast to classical rendering, which projects 3D content to the 2D plane, i
 Its used in computer graphics and computer vision, and it is also widely used in virtual reality technology. 
 
 
-## Lightfields 8D, first proposed in 1908 by Swiss Nobel laureate physicist **Gabriel Lippmann**
+## The plenoptic function 8D
 The world as we see it using our eyes is a continuous three-dimensional function of the spatial coordinates. To generate photo-realistic views of a real-world scene from any viewpoint, it not only requires to understand the 3D scene geometry, but also to model complex **viewpoint-dependent appearance resulting of light transport phenomena**. A photograph is a two-dimensional map of the “number of photons” that map from the three-dimensional scene.
  
 While the rendering equation is a useful model for computer graphics some problems are easier to solve by a more generalized light model.
@@ -134,6 +134,7 @@ While the rendering equation is a useful model for computer graphics some proble
 
  
 The plenoptic function describes the **degrees of freedom of a light ray with the parameters**: Irradiance, position, wavelength, time, angle, phase, polarization, and bounce. 
+
 <img src="https://user-images.githubusercontent.com/74843139/189881855-5e21e426-e677-4e28-bf7d-92fa7ac187e6.png" width=350><img src="https://user-images.githubusercontent.com/74843139/135750276-9117a3c0-1736-44c2-85d5-697a02a38cbc.png" width=200><img src="https://user-images.githubusercontent.com/74843139/135749914-1c2b8ff7-7e18-4146-ab1a-b2accc62c4c2.png" width=200>
 
 <small><i>Source: Rendering for Data Driven Computational Imaging, Tristan Swedish, https://www.blitznotes.org/ib/physics/waves.html, https://courses.lumenlearning.com/boundless-chemistry/chapter/the-nature-of-light/</i></small>
