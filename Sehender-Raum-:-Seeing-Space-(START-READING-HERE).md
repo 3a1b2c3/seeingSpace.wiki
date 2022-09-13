@@ -1,9 +1,9 @@
 ## Notes about capturing, rendering and digitally reconstruction the world
 When I learned about **traditional computer graphics and photogrammetry** I missed the big picture about how all the pieces connect: with hardware, physics and machine learning aspects. It made it harder to understand recent research and its meaning for the field. Rendering 3D models from 2D images remains a challenging problem but incredible progress has been made since I first became interested in the topic 20 years ago (see below)
 
-* TLDR: Nerf in 10 slides https://docs.google.com/presentation/d/1hnLXteodgoYD5awQpj_6VCiGHh8c5EyJx5-ia629Chs/edit?usp=sharing
+*  TLDR: <a href="https://docs.google.com/presentation/d/1hnLXteodgoYD5awQpj_6VCiGHh8c5EyJx5-ia629Chs/edit?usp=sharing">Nerf in 10 slides</a>
 
-Catching up with newer research in image based rendering: A TLDR on how traditional **computer graphics fits with computer vision, machine learning and capture hardware**.
+Catching up with newer research in image based rendering: How traditional **computer graphics fits with computer vision, machine learning and capture hardware**.
 into image-based, learning-based, and geometry-based methods
 
 I am very interested in "neural rendering" and love to hear from anybody in the field https://www.linkedin.com/in/katrinschmid/
