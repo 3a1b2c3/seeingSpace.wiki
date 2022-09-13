@@ -1,4 +1,5 @@
-## Kaolin wisp library on windows
+## Instant ngp, nvdiffrec and Kaolin wisp library
+### Kaolin wisp library on windows
 
 Kaolin Wisp: A PyTorch Library and Engine for Neural Fields Research. 
 Nice gui, great speed, fast iterations
@@ -11,7 +12,7 @@ Lets see if it can run on colab
 ![image](https://user-images.githubusercontent.com/74843139/184026317-d393f453-634d-4098-a6d2-225233c25cbe.png)
 
 
-## nvdiffrec
+## nvdiffrec: mesh and light from scenes
 
 ![image](https://user-images.githubusercontent.com/74843139/176844599-fdc7e08f-e13d-4dc5-823f-f86521c07b61.png)
 
