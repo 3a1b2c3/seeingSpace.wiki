@@ -7,7 +7,7 @@ into image-based, learning-based, and geometry-based methods
 I am very interested in "neural rendering" and love to hear from anybody in the field https://www.linkedin.com/in/katrinschmid/
    
 
-- ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
+ - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
 - [Neural Rendering, ca 1990s](#neural-rendering--ca-1990s)
@@ -48,7 +48,6 @@ I am very interested in "neural rendering" and love to hear from anybody in the 
       - [Relighting with NeRF](#relighting-with-nerf)
         * [Learning to Factorize and Relight a City](#learning-to-factorize-and-relight-a-city)
         * [NeRD: Neural Reflectance Decomposition from Image Collections](#nerd--neural-reflectance-decomposition-from-image-collections)
-    + [nvdiffrec](#nvdiffrec)
     + [Nerf for computer vision task : Scene Labeling<a name="labeling"> and Understanding with Implicit Scene Representation, 2021](#nerf-for-computer-vision-task---scene-labeling-a-name--labeling---and-understanding-with-implicit-scene-representation--2021)
       - [Pose Estimation](#pose-estimation)
     + [Nerf methods in comparison](#nerf-methods-in-comparison)
@@ -58,6 +57,7 @@ I am very interested in "neural rendering" and love to hear from anybody in the 
 - [Conclusion](#conclusion)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 
 # "Classic rendering" in computer graphics
@@ -193,13 +193,17 @@ While **special cameras and cameras arrangements** have been build to capture li
 <small><i>Source: Stanford light field camera; Right: Adobe (large) lens array, source https://cs.brown.edu/courses/csci1290/labs/lab_lightfields, "Lytro Illum", a discontinued commercially available light field camera</i></small>
  
 
-#### Neural Scene representations
+#### Implicit neural scene representations
 
  <img src="https://user-images.githubusercontent.com/74843139/137575482-6c542c8d-e4d0-43f9-8638-9bcf58b58ee8.png" width=600>
 
 <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
 
  <img src="https://user-images.githubusercontent.com/74843139/141668497-c958ab89-63fe-4289-b49f-7f1984914986.png" width=600>
+* General purpose format, can store images, points, voxels, meshes, compression
+* Cloudy blurry artifacts when not enough data available
+* Can handle reflection and transparent objects, small details, fuzzy objects 
+* Not meant for survey/measuring, can generate low-res geometry via marching cubes
 
  <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
  * If you read code a tiny nerf https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code/tree/main/NeRF_Representing_Scenes_as_Neural_Radiance_Fields_for_View_Synthesis
@@ -227,7 +231,7 @@ with a similar total number of trainable parameters as the frequency encoding co
 
 
 Comparison of Encodings (from instant nerf paper)
-A practical inntroduction https://keras.io/examples/vision/nerf/#setup
+A practical introduction https://keras.io/examples/vision/nerf/#setup
 
  
 #####  Input format: Local Light Field Fusion (LLFF)<a name="llff">, 2019
