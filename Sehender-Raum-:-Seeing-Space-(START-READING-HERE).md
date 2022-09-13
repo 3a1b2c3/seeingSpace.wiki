@@ -5,13 +5,13 @@ Catching up with newer research in image based rendering: A TLDR on how traditio
 into image-based, learning-based, and geometry-based methods
 
 I am very interested in "neural rendering" and love to hear from anybody in the field https://www.linkedin.com/in/katrinschmid/
-  * [Notes about capturing, rendering and digitally reconstruction the world](#notes-about-capturing--rendering-and-digitally-reconstruction-the-world)
+   
 - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
 - [Neural Rendering, ca 1990s](#neural-rendering--ca-1990s)
 - [Image-based rendering (IBR): Plenoptic function and capture](#image-based-rendering--ibr---plenoptic-function-and-capture)
-  * [The Plenoptic function (Adelson and Bergen, 1991)](#the-plenoptic-function--adelson-and-bergen--1991-)
+  * [Lightfields 8D, first proposed in 1908 by Swiss Nobel laureate physicist **Gabriel Lippmann**](#lightfields-8d--first-proposed-in-1908-by-swiss-nobel-laureate-physicist---gabriel-lippmann--)
     + [The plenoptic function is also inspired by multi-faceted **insect eyes or lens arrays**.](#the-plenoptic-function-is-also-inspired-by-multi-faceted---insect-eyes-or-lens-arrays--)
   * [Static 5D and 4D Lightfields: capture and rendering (Gabriel Lippmann, 1908)](#static-5d-and-4d-lightfields--capture-and-rendering--gabriel-lippmann--1908-)
     + [Capturing, storing and compressing static and dynamic light fields](#capturing--storing-and-compressing-static-and-dynamic-light-fields)
@@ -55,6 +55,8 @@ I am very interested in "neural rendering" and love to hear from anybody in the 
         * [Deformable/Animation](#deformable-animation)
         * [Open problems / research topics](#open-problems---research-topics)
 - [Conclusion](#conclusion)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -126,14 +128,13 @@ The world as we see it using our eyes is a continuous three-dimensional function
 While the rendering equation is a useful model for computer graphics some problems are easier to solve by a more generalized light model.
 ### The plenoptic function is also inspired by multi-faceted **insect eyes or lens arrays**.
 
-<img src="https://user-images.githubusercontent.com/74843139/189872967-362bdc2d-fc3f-459b-8c1a-d6fbbeab163a.png" width=150><img src="https://user-images.githubusercontent.com/74843139/134789523-accc48f7-988b-472f-8fbb-2dc7524a295a.png" width=550>
+<img src="https://user-images.githubusercontent.com/74843139/134789523-accc48f7-988b-472f-8fbb-2dc7524a295a.png" width=550>
 
 <small><i>Source: https://en.wikipedia.org/wiki/Compound_eye, Rendering for Data Driven Computational Imaging, Tristan Swedish</i></small>
 
  
 The plenoptic function describes the **degrees of freedom of a light ray with the parameters**: Irradiance, position, wavelength, time, angle, phase, polarization, and bounce. 
-
-<img src="https://user-images.githubusercontent.com/74843139/135736699-8ecb616b-9550-435c-b552-9825c702e7ec.png" width=350><img src="https://user-images.githubusercontent.com/74843139/135750276-9117a3c0-1736-44c2-85d5-697a02a38cbc.png" width=200><img src="https://user-images.githubusercontent.com/74843139/135749914-1c2b8ff7-7e18-4146-ab1a-b2accc62c4c2.png" width=200>
+<img src="https://user-images.githubusercontent.com/74843139/189881855-5e21e426-e677-4e28-bf7d-92fa7ac187e6.png" width=350><img src="https://user-images.githubusercontent.com/74843139/135750276-9117a3c0-1736-44c2-85d5-697a02a38cbc.png" width=200><img src="https://user-images.githubusercontent.com/74843139/135749914-1c2b8ff7-7e18-4146-ab1a-b2accc62c4c2.png" width=200>
 
 <small><i>Source: Rendering for Data Driven Computational Imaging, Tristan Swedish, https://www.blitznotes.org/ib/physics/waves.html, https://courses.lumenlearning.com/boundless-chemistry/chapter/the-nature-of-light/</i></small>
 
