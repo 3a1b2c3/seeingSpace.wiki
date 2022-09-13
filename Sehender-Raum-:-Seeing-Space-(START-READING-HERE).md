@@ -6,13 +6,14 @@ into image-based, learning-based, and geometry-based methods
 
 I am very interested in "neural rendering" and love to hear from anybody in the field https://www.linkedin.com/in/katrinschmid/
    
+
 - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
 - [Neural Rendering, ca 1990s](#neural-rendering--ca-1990s)
 - [Image-based rendering (IBR): Plenoptic function and capture](#image-based-rendering--ibr---plenoptic-function-and-capture)
-  * [Lightfields 8D, first proposed in 1908 by Swiss Nobel laureate physicist **Gabriel Lippmann**](#lightfields-8d--first-proposed-in-1908-by-swiss-nobel-laureate-physicist---gabriel-lippmann--)
-    + [The plenoptic function is also inspired by multi-faceted **insect eyes or lens arrays**.](#the-plenoptic-function-is-also-inspired-by-multi-faceted---insect-eyes-or-lens-arrays--)
+  * [The plenoptic function 8D](#the-plenoptic-function-8d)
+    + [The plenoptic function is also inspired by multi-faceted **insect eyes or lens arrays**](#the-plenoptic-function-is-also-inspired-by-multi-faceted---insect-eyes-or-lens-arrays--)
   * [Static 5D and 4D Lightfields: capture and rendering (Gabriel Lippmann, 1908)](#static-5d-and-4d-lightfields--capture-and-rendering--gabriel-lippmann--1908-)
     + [Capturing, storing and compressing static and dynamic light fields](#capturing--storing-and-compressing-static-and-dynamic-light-fields)
       - [Neural Scene representations](#neural-scene-representations)
@@ -55,8 +56,6 @@ I am very interested in "neural rendering" and love to hear from anybody in the 
         * [Deformable/Animation](#deformable-animation)
         * [Open problems / research topics](#open-problems---research-topics)
 - [Conclusion](#conclusion)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -127,9 +126,7 @@ The world as we see it using our eyes is a continuous three-dimensional function
  
 While the rendering equation is a useful model for computer graphics some problems are easier to solve by a more generalized light model.
 ### The plenoptic function is also inspired by multi-faceted **insect eyes or lens arrays**
-
 <img src="https://user-images.githubusercontent.com/74843139/189884774-1e50024f-3ece-4f04-8260-ea6f89b8ba26.png" width=400><img src="https://user-images.githubusercontent.com/74843139/134789523-accc48f7-988b-472f-8fbb-2dc7524a295a.png" width=550>
-
 <small><i>Source: https://en.wikipedia.org/wiki/Compound_eye, Rendering for Data Driven Computational Imaging, Tristan Swedish</i></small>
 
  
