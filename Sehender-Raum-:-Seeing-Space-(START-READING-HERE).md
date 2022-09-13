@@ -126,16 +126,16 @@ Its used in computer graphics and computer vision, and it is also widely used in
 The world as we see it using our eyes is a continuous three-dimensional function of the spatial coordinates. To generate photo-realistic views of a real-world scene from any viewpoint, it not only requires to understand the 3D scene geometry, but also to model complex **viewpoint-dependent appearance resulting of light transport phenomena**. A photograph is a two-dimensional map of the “number of photons” that map from the three-dimensional scene.
  
 While the rendering equation is a useful model for computer graphics some problems are easier to solve by a more generalized light model.
-### The plenoptic function is also inspired by multi-faceted **insect eyes or lens arrays**.
+### The plenoptic function is also inspired by multi-faceted **insect eyes or lens arrays**
 
-<img src="https://user-images.githubusercontent.com/74843139/134789523-accc48f7-988b-472f-8fbb-2dc7524a295a.png" width=550>
+<img src="https://user-images.githubusercontent.com/74843139/189884774-1e50024f-3ece-4f04-8260-ea6f89b8ba26.png" width=400><img src="https://user-images.githubusercontent.com/74843139/134789523-accc48f7-988b-472f-8fbb-2dc7524a295a.png" width=550>
 
 <small><i>Source: https://en.wikipedia.org/wiki/Compound_eye, Rendering for Data Driven Computational Imaging, Tristan Swedish</i></small>
 
  
 The plenoptic function describes the **degrees of freedom of a light ray with the parameters**: Irradiance, position, wavelength, time, angle, phase, polarization, and bounce. 
 
-<img src="https://user-images.githubusercontent.com/74843139/189881855-5e21e426-e677-4e28-bf7d-92fa7ac187e6.png" width=350><img src="https://user-images.githubusercontent.com/74843139/135750276-9117a3c0-1736-44c2-85d5-697a02a38cbc.png" width=200><img src="https://user-images.githubusercontent.com/74843139/135749914-1c2b8ff7-7e18-4146-ab1a-b2accc62c4c2.png" width=200>
+<img src="https://user-images.githubusercontent.com/74843139/189881855-5e21e426-e677-4e28-bf7d-92fa7ac187e6.png" width=400><img src="https://user-images.githubusercontent.com/74843139/135750276-9117a3c0-1736-44c2-85d5-697a02a38cbc.png" width=200><img src="https://user-images.githubusercontent.com/74843139/135749914-1c2b8ff7-7e18-4146-ab1a-b2accc62c4c2.png" width=200>
 
 <small><i>Source: Rendering for Data Driven Computational Imaging, Tristan Swedish, https://www.blitznotes.org/ib/physics/waves.html, https://courses.lumenlearning.com/boundless-chemistry/chapter/the-nature-of-light/</i></small>
 
