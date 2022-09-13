@@ -120,13 +120,13 @@ In contrast to classical rendering, which projects 3D content to the 2D plane, i
 Its used in computer graphics and computer vision, and it is also widely used in virtual reality technology. 
 
 
-## The Plenoptic function (Adelson and Bergen, 1991)
+## Lightfields 8D, first proposed in 1908 by Swiss Nobel laureate physicist **Gabriel Lippmann**
 The world as we see it using our eyes is a continuous three-dimensional function of the spatial coordinates. To generate photo-realistic views of a real-world scene from any viewpoint, it not only requires to understand the 3D scene geometry, but also to model complex **viewpoint-dependent appearance resulting of light transport phenomena**. A photograph is a two-dimensional map of the “number of photons” that map from the three-dimensional scene.
  
 While the rendering equation is a useful model for computer graphics some problems are easier to solve by a more generalized light model.
 ### The plenoptic function is also inspired by multi-faceted **insect eyes or lens arrays**.
 
-<img src="https://user-images.githubusercontent.com/74843139/135706284-64636f81-b20d-429d-ba5c-2d55c5c6df02.png" width=150><img src="https://user-images.githubusercontent.com/74843139/134789523-accc48f7-988b-472f-8fbb-2dc7524a295a.png" width=550>
+<img src="https://user-images.githubusercontent.com/74843139/189872967-362bdc2d-fc3f-459b-8c1a-d6fbbeab163a.png" width=150><img src="https://user-images.githubusercontent.com/74843139/134789523-accc48f7-988b-472f-8fbb-2dc7524a295a.png" width=550>
 
 <small><i>Source: https://en.wikipedia.org/wiki/Compound_eye, Rendering for Data Driven Computational Imaging, Tristan Swedish</i></small>
 
