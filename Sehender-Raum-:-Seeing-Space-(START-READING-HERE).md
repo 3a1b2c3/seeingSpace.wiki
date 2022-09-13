@@ -121,7 +121,7 @@ In contrast to classical rendering, which projects 3D content to the 2D plane, i
 Its used in computer graphics and computer vision, and it is also widely used in virtual reality technology. 
 
 
-## The plenoptic function 8D
+## The plenoptic function 8D, Gabriel Lippmann, 1908
 The world as we see it using our eyes is a continuous three-dimensional function of the spatial coordinates. To generate photo-realistic views of a real-world scene from any viewpoint, it not only requires to understand the 3D scene geometry, but also to model complex **viewpoint-dependent appearance resulting of light transport phenomena**. A photograph is a two-dimensional map of the “number of photons” that map from the three-dimensional scene.
  
 While the rendering equation is a useful model for computer graphics some problems are easier to solve by a more generalized light model.
