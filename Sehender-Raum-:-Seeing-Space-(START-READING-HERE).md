@@ -577,14 +577,7 @@ captured repeatedly through time.
  
 <img src="hhttps://user-images.githubusercontent.com/74843139/137691538-a069ec6c-86f2-459d-b0e0-a53966399245.png" width=500>
 
-### nvdiffrec
 
-![image](https://user-images.githubusercontent.com/74843139/176844599-fdc7e08f-e13d-4dc5-823f-f86521c07b61.png)
-
-Joint optimization of topology, materials and lighting from multi-view image observations as described in the paper [Extracting Triangular 3D Models, Materials, and Lighting From Images](https://nvlabs.github.io/nvdiffrec/).
-
-For differentiable marching tetrahedons, we have adapted code from NVIDIA's [Kaolin: A Pytorch Library for Accelerating 3D Deep Learning Research](https://github.com/NVIDIAGameWorks/kaolin).
-  
  ### Nerf for computer vision task : Scene Labeling<a name="labeling"> and Understanding with Implicit Scene Representation, 2021
 * Decomposing 3D Scenes into Objects via Unsupervised Volume Segmentation
 * https://github.com/3a1b2c3/semantic_nerf
