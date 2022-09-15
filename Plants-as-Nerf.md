@@ -1,12 +1,19 @@
-## Data
+### Flowers
+Good fit for hash encoding
+Easy to capture
+
+### Tree and drones
+
 ### Tree capture challenges
 * Wind moves leaves
 * Dense leaves hide branches, LIDAR?
 https://github.com/3a1b2c3/DSNeRF
 * Shadows, High contracst, not easy to shot drone HDR
-<img src="https://user-images.githubusercontent.com/74843139/176126332-1fe91e69-94ff-4427-aada-61a0ca07fa30.png" width=350>
+<img src="https://user-images.githubusercontent.com/74843139/176126332-1fe91e69-94ff-4427-aada-61a0ca07fa30.png" width=450>
 
-* **Colmap tracking**: dont track flights seperately
+https://github.com/3a1b2c3/seeingSpace/blob/main/Animation.gif
+
+* **Colmap tracking**: dont track flights separately
   * After frame crop: Single camera specified, but images have different dimensions
   * Register different flighs globally : **Different orbit trackings dont align globally**  https://colmap.github.io/faq.html?highlight=model_merger#register-localize-new-images-into-an-existing-reconstruction
   
