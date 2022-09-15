@@ -1,7 +1,7 @@
 ### Flowers
 * Good fit for frequency based encoding
 * Easy to capture
-![image](https://user-images.githubusercontent.com/74843139/190413454-cf3715b8-5ea1-421e-92f5-605dd40afa7d.png)
+img src="https://user-images.githubusercontent.com/74843139/190413454-cf3715b8-5ea1-421e-92f5-605dd40afa7d.png" width=350>
 
 <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">See also</a>
 
@@ -10,10 +10,10 @@
 ### Tree capture challenges
 * Wind moves leaves
 * Dense leaves hide branches, leaves tend to look blurry
-https://github.com/3a1b2c3/DSNeRF
-* Shadows, High contracst, not easy to shot drone HDR
+![image](https://user-images.githubusercontent.com/74843139/190414855-ea1339b6-3d83-4967-aeee-aae8b11a128e.png)
+* Shadows, High contrast, not easy to shot drone HDR
 
-![image](https://github.com/3a1b2c3/seeingSpace/blob/main/Animation.gif)
+<img src="https://github.com/3a1b2c3/seeingSpace/blob/main/Animation.gif)
 
 * **Colmap tracking**: dont track flights separately
   * After frame crop: Single camera specified, but images have different dimensions
