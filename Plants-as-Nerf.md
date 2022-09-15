@@ -1,12 +1,13 @@
 ### Flowers
-Good fit for hash encoding
-Easy to capture
+*Good fit for frequency based encoding
+*Easy to capture
+![image](https://user-images.githubusercontent.com/74843139/190413454-cf3715b8-5ea1-421e-92f5-605dd40afa7d.png)
 
 ### Tree and drones
 
 ### Tree capture challenges
 * Wind moves leaves
-* Dense leaves hide branches, LIDAR?
+* Dense leaves hide branches, leaves tend to look blurry
 https://github.com/3a1b2c3/DSNeRF
 * Shadows, High contracst, not easy to shot drone HDR
 <img src="https://user-images.githubusercontent.com/74843139/176126332-1fe91e69-94ff-4427-aada-61a0ca07fa30.png" width=450>
