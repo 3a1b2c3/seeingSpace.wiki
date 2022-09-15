@@ -3,7 +3,7 @@ When I learned about **traditional computer graphics and photogrammetry** I miss
 
 *  TLDR: <a href="https://docs.google.com/presentation/d/1hnLXteodgoYD5awQpj_6VCiGHh8c5EyJx5-ia629Chs/edit?usp=sharing">Nerf in 10 slides</a>
 
-With neural rendering computer graphics and vision might be heading for its "Charles Darwin" moment where we can see and remove some limiting assumptions about what it can do. Some disjoint pieces may just fall into place: Computer graphics and vision now have a shared framework. Exciting times.
+With neural rendering computer graphics and vision might be heading for its "Charles Darwin" moment where we can see and remove some limiting assumptions form the field. Some disjoint pieces may just fall into place: Computer graphics and vision now have a shared framework. Exciting times.
 
 I love to hear from anybody in the field https://www.linkedin.com/in/katrinschmid/
    
