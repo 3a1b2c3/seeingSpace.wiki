@@ -1,21 +1,3 @@
-
-## References
-Which Nerf
-* https://github.com/NVlabs/instant-ng
-* https://github.com/NVlabs/nvdiffrec mesh reconstruction
-<img src="https://user-images.githubusercontent.com/74843139/179863471-0a90ed60-efa1-4523-9a61-7e4ce0142538.png" width=250>
-
-* https://towardsdatascience.com/its-nerf-from-nothing-build-a-vanilla-nerf-with-pytorch-7846e4c45666?gi=5223194de7c7
-<img src="https://user-images.githubusercontent.com/74843139/176894504-8edb0e1a-c442-4633-8c90-5fd0ff1d6855.png" width=450>
-
-<img src="https://user-images.githubusercontent.com/74843139/178102237-ba9ce52c-02a4-4396-9fdf-7d7fb0468bbd.png" width=350>
-
-## Goals
-https://docs.google.com/document/d/1tCs036ywp1dwMfMBuobNFDSenLl2ukSFF5Pms8o6m64/edit?usp=sharing
-
-
-
-
 ## Data
 ### Tree capture challenges
 * Wind moves leaves
@@ -122,3 +104,19 @@ Memory on colab doesnt allow more than "aabb_scale": 4,
 
 
 ![image](https://user-images.githubusercontent.com/74843139/177930420-ad04084c-ae8c-440a-9bda-c05b0048b682.png)
+
+## References
+Which Nerf
+* https://github.com/NVlabs/instant-ng
+* https://github.com/NVlabs/nvdiffrec mesh reconstruction
+<img src="https://user-images.githubusercontent.com/74843139/179863471-0a90ed60-efa1-4523-9a61-7e4ce0142538.png" width=250>
+
+* https://towardsdatascience.com/its-nerf-from-nothing-build-a-vanilla-nerf-with-pytorch-7846e4c45666?gi=5223194de7c7
+<img src="https://user-images.githubusercontent.com/74843139/176894504-8edb0e1a-c442-4633-8c90-5fd0ff1d6855.png" width=450>
+
+<img src="https://user-images.githubusercontent.com/74843139/178102237-ba9ce52c-02a4-4396-9fdf-7d7fb0468bbd.png" width=350>
+
+## Goals
+https://docs.google.com/document/d/1tCs036ywp1dwMfMBuobNFDSenLl2ukSFF5Pms8o6m64/edit?usp=sharing
+
+
