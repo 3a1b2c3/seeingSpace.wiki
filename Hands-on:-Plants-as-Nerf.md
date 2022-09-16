@@ -13,7 +13,7 @@
 ![image](https://user-images.githubusercontent.com/74843139/190414855-ea1339b6-3d83-4967-aeee-aae8b11a128e.png)
 * Shadows, High contrast, not easy to shot drone HDR
 
-<img src="https://github.com/3a1b2c3/seeingSpace/blob/main/Animation.gif)
+<img src="https://github.com/3a1b2c3/seeingSpace/blob/main/Animation.gif">
 
 * **Colmap tracking**: dont track flights separately
   * After frame crop: Single camera specified, but images have different dimensions
@@ -51,7 +51,6 @@ Cutting planes
 First test (Realtime rendering instant Nerf, fps 6, from 300 images, aabb 16):
 Details are blurry
 
-![](Animation.gif)
 
 #### Mesh
 max 700 voxels on this machine
@@ -77,55 +76,4 @@ max 700 voxels on this machine
 #### Low
 
 <img src="https://user-images.githubusercontent.com/74843139/176141287-ec44e7e1-98db-4d08-bea3-46f70643a07d.png" width=200><img src="https://user-images.githubusercontent.com/74843139/176130414-a08893c7-3417-4fc3-a75b-b16442d15b90.png" width=450>
-
-
-* Resolution:
-
-
-### Old tests
-### Drone flight, Shutterstock
-<img src="https://user-images.githubusercontent.com/74843139/175770603-c5254903-fffa-410e-a045-be43f7e56ea5.png" width=450><img src="https://user-images.githubusercontent.com/74843139/175770998-cc82e1ab-3a87-44aa-86f2-c66e92f92a38.png" width=350>
-* Resoluion:
-* Number of images:
-* Source: https://www.istockphoto.com/video/monumental-tree-carob-view-orbital-drone-in-sunset-golden-autumn-gm1205593501-347357177
-
-
-Instant Nerf with default seetings
-
-### Phone video Shrub (vertial)
-<img src="https://user-images.githubusercontent.com/74843139/175767106-67b2f57c-c6c1-4613-93f7-97f4496243a9.png" width=350> <img src="https://user-images.githubusercontent.com/74843139/175768473-5a2837ec-cea6-490b-8e6e-ab9aefa4d2ae.png" width=350>
-* Resoluion:
-* Number of images:
-* Source:
-
-### Turntable
-<img src="https://user-images.githubusercontent.com/74843139/175758951-9fc5ce28-2131-4d69-a598-ea8587cd7f91.png" width=450> <img src="https://user-images.githubusercontent.com/74843139/175768759-0c4d9421-ec84-457f-9250-a35e2e461253.png" width=350>
-* Resoluion:
-* Number of images:
-* Source:
-https://www.youtube.com/watch?v=HnGMnDhSeDo&t=5s
-https://www.youtube.com/watch?v=KZzsthoJOFE
-https://www.dreamstime.com/stock-video-potted-bonsai-tree-dainty-white-flowers-potted-bonsai-tree-dainty-white-flowers-spinning-around-low-angle-side-view-video144052258#tab2
-https://www.istockphoto.com/video/bonsai-tree-home-decor-gm1306128496-396798111
-
-
-Memory on colab doesnt allow more than "aabb_scale": 4,
-
-
-![image](https://user-images.githubusercontent.com/74843139/177930420-ad04084c-ae8c-440a-9bda-c05b0048b682.png)
-
-## References
-Which Nerf
-* https://github.com/NVlabs/instant-ng
-* https://github.com/NVlabs/nvdiffrec mesh reconstruction
-<img src="https://user-images.githubusercontent.com/74843139/179863471-0a90ed60-efa1-4523-9a61-7e4ce0142538.png" width=250>
-
-* https://towardsdatascience.com/its-nerf-from-nothing-build-a-vanilla-nerf-with-pytorch-7846e4c45666?gi=5223194de7c7
-<img src="https://user-images.githubusercontent.com/74843139/176894504-8edb0e1a-c442-4633-8c90-5fd0ff1d6855.png" width=450>
-
-<img src="https://user-images.githubusercontent.com/74843139/178102237-ba9ce52c-02a4-4396-9fdf-7d7fb0468bbd.png" width=350>
-
-## Goals
-https://docs.google.com/document/d/1tCs036ywp1dwMfMBuobNFDSenLl2ukSFF5Pms8o6m64/edit?usp=sharing
-
 
