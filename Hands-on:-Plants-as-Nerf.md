@@ -1,7 +1,7 @@
 ### Flowers
 * Good fit for frequency based encoding
 * Easy to capture
-<img src="https://user-images.githubusercontent.com/74843139/190413454-cf3715b8-5ea1-421e-92f5-605dd40afa7d.png" width=500>
+<img src="https://user-images.githubusercontent.com/74843139/190413454-cf3715b8-5ea1-421e-92f5-605dd40afa7d.png" width=550>
 
 <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">See also</a>
 
