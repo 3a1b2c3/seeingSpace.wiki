@@ -6,7 +6,7 @@ With neural rendering computer graphics and vision might be heading for its "Cha
 so you can  try before buying a new gpu <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">Step by step</a>
 * <a href="https://github.com/3a1b2c3/seeingSpace/wiki/Nerf-for-3d-mapping:-aka-Google-live-view-and-Apple-Fly-around">Nerf for 3d mapping: aka Google live view and Apple Fly around</a>
 * <a href="https://github.com/3a1b2c3/seeingSpace/wiki/Instant-ngp,-nvdiffrec-and-Kaolin-wisp-library">Code experiments: NVIDIA research libraries and papers</a>
-* <a href="https://github.com/3a1b2c3/seeingSpace/wiki/Hands-on:-Plants-as-Nerf>Hands on: Representing plants as Nerf</a>
+* <a href="https://github.com/3a1b2c3/seeingSpace/wiki/Hands-on:-Plants-as-Nerf">Hands on: Representing plants as Nerf</a>
 
 
 
