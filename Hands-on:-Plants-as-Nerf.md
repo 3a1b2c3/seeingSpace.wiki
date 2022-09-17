@@ -1,4 +1,4 @@
-### Flowers
+### Nerfs from flowers
 * Good fit for frequency based encoding
 * Easy to capture from ground
 <img src="https://user-images.githubusercontent.com/74843139/190413454-cf3715b8-5ea1-421e-92f5-605dd40afa7d.png" width=550>
@@ -14,6 +14,7 @@
 * Shadows, High contrast, not easy to shot drone HDR
 
 <img src="https://github.com/3a1b2c3/seeingSpace/blob/main/Animation.gif">
+Resolution limitations, nerf dont enlarge things
 
 * **Colmap tracking**: dont track flights separately
   * After frame crop: Single camera specified, but images have different dimensions
