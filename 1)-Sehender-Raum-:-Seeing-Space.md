@@ -579,11 +579,6 @@ captured repeatedly through time.
  
 <img src="https://user-images.githubusercontent.com/74843139/137584537-473c169d-bfeb-4f8e-a6ef-a5b80d7e71f1.png" width=500><img src="https://user-images.githubusercontent.com/74843139/137585106-e23fda39-222b-45ae-a3e0-f6bf6b5e6ef0.png" width=500>
  
- ##### NeRD: Neural Reflectance Decomposition from Image Collections
- NeRD is a  method that can decompose image collections from multiple views taken under varying or fixed illumination conditions. The object can be rotated, or the camera can turn around the object. The result is a neural volume with an explicit representation of the appearance and illumination in the form of the BRDF and Spherical Gaussian (SG) environment illumination.
- 
-<img src="hhttps://user-images.githubusercontent.com/74843139/137691538-a069ec6c-86f2-459d-b0e0-a53966399245.png" width=500>
-
 
  ### Nerf for computer vision task : Scene Labeling<a name="labeling"> and Understanding with Implicit Scene Representation, 2021
 * Decomposing 3D Scenes into Objects via Unsupervised Volume Segmentation
