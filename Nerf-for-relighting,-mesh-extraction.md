@@ -1,1 +1,0 @@
-Nerf for relighting, mesh extraction
