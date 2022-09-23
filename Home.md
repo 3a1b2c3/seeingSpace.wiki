@@ -3,7 +3,7 @@ With neural rendering computer graphics and vision might be heading for its "Cha
 Overview and papers:
 * TLDR: <a href="https://docs.google.com/presentation/d/1eXI6p4hGbzW6OoX3S7gc-nZbHLf5bjqtqY36pFTXLOc/edit?usp=sharing">Nerf in 10 slides</a>
 * <a href="https://github.com/3a1b2c3/seeingSpace/wiki/1)-Sehender-Raum-:-Seeing-Space">1) Understanding Neural rendering (START HERE)</a>
-* <a href="https://github.com/3a1b2c3/seeingSpace/wiki/2)-Related-fields-(Photogrametry,-LIDAR,-SLAM-etc">2) Related fields (Photogrametry, LIDAR, SLAM etc)</a>
+* <a href="https://github.com/3a1b2c3/seeingSpace/wiki/2)-Related-fields-(Photogrametry,-LIDAR,-SLAM-etc)">2) Related fields (Photogrametry, LIDAR, SLAM etc)</a>
 
 Hands on:
 * Getting hands on: Google colab setup for **NVIDIA Instant Nerf**, 
