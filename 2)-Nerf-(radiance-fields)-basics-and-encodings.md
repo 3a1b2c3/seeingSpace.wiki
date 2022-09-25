@@ -1,0 +1,1 @@
+2) Nerf (radiance fields) basics and encodings
