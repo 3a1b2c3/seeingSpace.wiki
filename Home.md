@@ -5,13 +5,13 @@ Overview and papers:
 
 <a href="https://github.com/3a1b2c3/seeingSpace/wiki/1)-Sehender-Raum-:-Seeing-Space">1) Understanding Neural rendering (START HERE)</a>
 
-<a href="https://github.com/3a1b2c3/seeingSpace/wiki/2)-Nerf-(radiance-fields)-basics-and-encodings">2) Nerf (radiance fields) basics and encodings]</a>
+<a href="https://github.com/3a1b2c3/seeingSpace/wiki/2)-Nerf-(radiance-fields)-basics-and-encodings">2) Nerf (radiance fields) basics and encodings</a>
 
-[3) Nerf for 3d mapping: aka Google live view and Apple Fly around](https://github.com/3a1b2c3/seeingSpace/wiki/3)-Nerf-for-3d-mapping:-aka-Google-live-view-and-Apple-Fly-around)
+<a href="https://github.com/3a1b2c3/seeingSpace/wiki/3)-Nerf-for-3d-mapping:-aka-Google-live-view-and-Apple-Fly-around)">3) Nerf for 3d mapping: aka Google live view and Apple Fly around</a>
 
-[4) Nerf for relighting, mesh extraction, scene segmentation](https://github.com/3a1b2c3/seeingSpace/wiki/4)-Nerf-for-relighting,-mesh-extraction,-scene-segmentation)
+<a href="https://github.com/3a1b2c3/seeingSpace/wiki/4)-Nerf-for-relighting,-mesh-extraction,-scene-segmentation)">4) Nerf for relighting, mesh extraction, scene segmentation</a>
 
-[5) Related fields (Photogrametry, LIDAR, SLAM etc)](https://github.com/3a1b2c3/seeingSpace/wiki/5)-Related-fields-(Photogrametry,-LIDAR,-SLAM-etc))
+<a href="https://github.com/3a1b2c3/seeingSpace/wiki/5)-Related-fields-(Photogrametry,-LIDAR,-SLAM-etc)">5) Related fields (Photogrametry, LIDAR, SLAM etc)</a>
 
 * Getting hands on: Google colab setup for **NVIDIA Instant Nerf**, 
 so you can  try before buying a new gpu <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">Step by step</a>
