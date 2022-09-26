@@ -5,7 +5,7 @@ Overview and papers:
 
 <a href="https://github.com/3a1b2c3/seeingSpace/wiki/1)-Sehender-Raum-:-Seeing-Space">1) Understanding Neural rendering (START HERE)</a>
 
-[2) Nerf (radiance fields) basics and encodings](https://github.com/3a1b2c3/seeingSpace/wiki/2)-Nerf-(radiance-fields)-basics-and-encodings)
+<a href="https://github.com/3a1b2c3/seeingSpace/wiki/2)-Nerf-(radiance-fields)-basics-and-encodings">2) Nerf (radiance fields) basics and encodings]</a>
 
 [3) Nerf for 3d mapping: aka Google live view and Apple Fly around](https://github.com/3a1b2c3/seeingSpace/wiki/3)-Nerf-for-3d-mapping:-aka-Google-live-view-and-Apple-Fly-around)
 
