@@ -3,8 +3,8 @@
   * [NeRD: Neural Reflectance Decomposition from Image Collections](#nerd--neural-reflectance-decomposition-from-image-collections)
   * [Full scene de-compositing](#full-scene-de-compositing)
   * [nvdiffrast](#nvdiffrast)
-  * [Comparison of methods](#comparison-of-methods)
-  * [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections)
+* [Comparison of methods](#comparison-of-methods)
+* [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -18,10 +18,10 @@
 ### nvdiffrast
 https://github.com/NVlabs/nvdiffrast/
 
-### Comparison of methods
+## Comparison of methods
 ![image](https://user-images.githubusercontent.com/74843139/192628853-d9d083d9-a082-4d1f-a81f-e54422dac750.png)
 
-### SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections
+## SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections
 abs: https://t.co/eviBoaJ1Zw
 project page: https://t.co/nT1wciK2Ti
 
