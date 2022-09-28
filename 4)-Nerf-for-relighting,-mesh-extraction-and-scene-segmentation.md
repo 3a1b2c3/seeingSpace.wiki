@@ -31,7 +31,9 @@
 
 # Shading/BRDF and light extraction
 Over the past year (2020), we’ve learned how to make the rendering process differentiable, and turn it into a deep learning module. This sparks the imagination, because the deep learning motto is: “If it’s differentiable, we can learn through it”. If we know how to differentially go from 3D to 2D, it means we can use deep learning and backpropagation to go back from 2D to 3D as well.
+
 Inverse lighting is a hard and unconstrained problem with ambiguities among shape, reactance, and lighting.
+Nerfs are the combined result of shading and lighting so to recover light from scene we also learn about scene shading.
 
 ## Relighting with 4D Incident Light Fields
 It is possible to **re-light and de-light real objects** illuminated by a 4D incident light field, representing the illumination of an environment. By exploiting the richness in angular and spatial variation of the light field, objects can be relit with a high degree of realism.
