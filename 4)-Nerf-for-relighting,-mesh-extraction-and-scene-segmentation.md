@@ -75,7 +75,6 @@ https://people.mpi-inf.mpg.de/~mhaberma/projects/2021-diffshadow/
 <img src="https://user-images.githubusercontent.com/74843139/192628853-d9d083d9-a082-4d1f-a81f-e54422dac750.png" width=500>
 
 Ours refers to Nvdiffrast here
-<img src="https://user-images.githubusercontent.com/74843139/192761679-78142a23-be7b-4d62-8a2d-7c2cd47b004b.png" width=500>
 
 ## Full scene de-compositing
 ### Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022
@@ -147,9 +146,10 @@ Ours refers to Nvdiffrast here
 ## Full scene de-compositing
 ### Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022
 * https://github.com/NVlabs/nvdiffrast/
+<img src="https://user-images.githubusercontent.com/74843139/192761679-78142a23-be7b-4d62-8a2d-7c2cd47b004b.png" width=500>
 
 ### SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022
-Same authors as Nerd paper above
+Same authors as NERD paper above
 
 project page: https://t.co/nT1wciK2Ti
 
