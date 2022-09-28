@@ -19,6 +19,7 @@
 NeRD is a  method that can decompose image collections from multiple views taken under varying or fixed illumination conditions. The object can be rotated, or the camera can turn around the object. The result is a neural volume with an explicit representation of the appearance and illumination in the form of the BRDF and Spherical Gaussian (SG) environment illumination.
  
 <img src="https://user-images.githubusercontent.com/74843139/137691538-a069ec6c-86f2-459d-b0e0-a53966399245.png" width=500>
+https://markboss.me/publication/2021-nerd/
 
 ### Neural PIL, 2022
 Same authors as NerD: Neural PIL 
@@ -36,16 +37,18 @@ https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
 
 ### DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer. 
 
-### Global illumination
+### Global illumination, 2022
+Neural Radiance Transfer Fields for Relightable Novel-view Synthesis with Global Illumination
+https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/data/video.mp4
+https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/
+
+### Efficient and Differentiable Shadow Computation for Inverse Problems
+https://people.mpi-inf.mpg.de/~mhaberma/projects/2021-diffshadow/
 
 ### Other
 * NeRF for Outdoor Scene Relighting now has code, diffuse illumination only 
  https://github.com/r00tman/NeRF-OSR
-And they have a new paper with global illumination (not outdoors, no code) 
-* Neural Radiance Transfer Fields for Relightable Novel-view Synthesis with Global Illumination
-https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/data/video.mp4
 
-Might not work for real outdoor scenes?
 
 ## Comparison of methods for inverse scene lighting
 
