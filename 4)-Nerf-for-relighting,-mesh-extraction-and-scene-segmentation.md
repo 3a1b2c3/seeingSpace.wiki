@@ -64,6 +64,8 @@ NeRD is a  method that can decompose image collections from multiple views taken
 https://markboss.me/publication/2021-nerd/
 
 ### Neural PIL, 2022
+Our main limitation is the simplified shading model, not accounting for global illumination or shadows
+
 Same authors as NerD: Neural PIL 
 https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
 
@@ -196,7 +198,10 @@ The intrinsic multi-view consistency and smoothness of NeRF benefit semantics by
  
 ### Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022
 * https://github.com/NVlabs/nvdiffrast/
+Differentiable split sum approximation lighting 
+
 <img src="https://user-images.githubusercontent.com/74843139/192761679-78142a23-be7b-4d62-8a2d-7c2cd47b004b.png" width=500>
+![image](https://user-images.githubusercontent.com/74843139/192799496-82bf2eb9-6c41-4443-9114-99bb55886dd3.png)
 
 ### SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022
 Same authors as NERD paper above
