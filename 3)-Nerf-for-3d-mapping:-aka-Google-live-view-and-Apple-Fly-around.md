@@ -42,7 +42,7 @@ Video results can be found on the project website [waymo.com/research/block-nerf
 
 
 #### Google live view, 2022
-Uses Pixelstreaming
+Uses Pixelstreaming, since google and apple are actively competing who is first techical detauls on both solutions are sparse 
 
 ![Demo](https://github.com/3a1b2c3/seeingSpace/blob/main/ezgif_3_dfaea12729.gif)
 
