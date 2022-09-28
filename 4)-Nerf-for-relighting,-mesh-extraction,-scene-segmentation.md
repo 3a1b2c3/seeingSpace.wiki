@@ -1,4 +1,5 @@
-#Inverse scene lighting comparison 
+
+
 The papers for comparison below are
 NeRF for Outdoor Scene Relighting now has code, diffuse illumination only [Nerf_OSR_2112.05140.pdf](https://drive.google.com/file/d/1OG2kz_3NPK8udGuxTYYJAjuEM0zvvTht/view?usp=sharing) 
  https://github.com/r00tman/NeRF-OSR
@@ -42,7 +43,7 @@ Has many of the parts already
 ### nvdiffrast
 https://github.com/NVlabs/nvdiffrast/
 
-## Comparison of methods
+## Comparison of methods for inverse scene lighting
 ![image](https://user-images.githubusercontent.com/74843139/192628853-d9d083d9-a082-4d1f-a81f-e54422dac750.png)
 Ours refers to nvdiffrast
 
