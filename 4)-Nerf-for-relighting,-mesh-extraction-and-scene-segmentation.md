@@ -1,31 +1,31 @@
 - [Shading/BRDF and light extraction](#shading-brdf-and-light-extraction)
   * [Relighting with 4D Incident Light Fields](#relighting-with-4d-incident-light-fields)
-  * [NeRD: Neural Reflectance Decomposition from Image Collections, 2021](#nerd--neural-reflectance-decomposition-from-image-collections--2021)
-  * [Neural PIL, 2022](#neural-pil--2022)
-  * [NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination, 2021](#nerfactor--neural-factorization-of-shape-and-reflectance-under-an-unknown-illumination--2021)
-  * [PhySG: Inverse Rendering with Spherical Gaussians for Physics-based Material Editing and Relighting, 2021](#physg--inverse-rendering-with-spherical-gaussians-for-physics-based-material-editing-and-relighting--2021)
-  * [DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer, 2021](#dib-r----learning-to-predict-lighting-and-material-with-a-hybrid-differentiable-renderer--2021)
-  * [Global illumination, 2022](#global-illumination--2022)
-  * [Efficient and Differentiable Shadow Computation for Inverse Problems, 2022](#efficient-and-differentiable-shadow-computation-for-inverse-problems--2022)
-  * [Other](#other)
-- [Comparison of methods for inverse scene lighting](#comparison-of-methods-for-inverse-scene-lighting)
-- [Full scene de-compositing](#full-scene-de-compositing)
-  * [Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022](#nvdiffrast---modular-primitives-for-high-performance-differentiable-rendering--2022)
-  * [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections--2022)
-- [Shading/BRDF and light extraction](#shading-brdf-and-light-extraction-1)
-  * [NeRD: Neural Reflectance Decomposition from Image Collections, 2021](#nerd--neural-reflectance-decomposition-from-image-collections--2021-1)
-  * [Neural PIL, 2022](#neural-pil--2022-1)
-  * [NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination, 2021](#nerfactor--neural-factorization-of-shape-and-reflectance-under-an-unknown-illumination--2021-1)
-  * [PhySG: Inverse Rendering with Spherical Gaussians for Physics-based Material Editing and Relighting, 2021](#physg--inverse-rendering-with-spherical-gaussians-for-physics-based-material-editing-and-relighting--2021-1)
-  * [DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer, 2021](#dib-r----learning-to-predict-lighting-and-material-with-a-hybrid-differentiable-renderer--2021-1)
-  * [Global illumination, 2022](#global-illumination--2022-1)
-  * [Efficient and Differentiable Shadow Computation for Inverse Problems, 2022](#efficient-and-differentiable-shadow-computation-for-inverse-problems--2022-1)
-  * [Other](#other-1)
-- [Comparison of methods for inverse scene lighting](#comparison-of-methods-for-inverse-scene-lighting-1)
-- [Full scene de-compositing](#full-scene-de-compositing-1)
-  * [Semantic Nerf, 2021](#semantic-nerf--2021)
-  * [Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022](#nvdiffrast---modular-primitives-for-high-performance-differentiable-rendering--2022-1)
-  * [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections--2022-1)
+    + [NeRD: Neural Reflectance Decomposition from Image Collections, 2021](#nerd--neural-reflectance-decomposition-from-image-collections--2021)
+    + [Neural PIL, 2022](#neural-pil--2022)
+    + [NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination, 2021](#nerfactor--neural-factorization-of-shape-and-reflectance-under-an-unknown-illumination--2021)
+    + [PhySG: Inverse Rendering with Spherical Gaussians for Physics-based Material Editing and Relighting, 2021](#physg--inverse-rendering-with-spherical-gaussians-for-physics-based-material-editing-and-relighting--2021)
+    + [DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer, 2021](#dib-r----learning-to-predict-lighting-and-material-with-a-hybrid-differentiable-renderer--2021)
+    + [Global illumination, 2022](#global-illumination--2022)
+    + [Efficient and Differentiable Shadow Computation for Inverse Problems, 2022](#efficient-and-differentiable-shadow-computation-for-inverse-problems--2022)
+    + [Other](#other)
+  * [Comparison of methods for inverse scene lighting](#comparison-of-methods-for-inverse-scene-lighting)
+  * [Full scene de-compositing](#full-scene-de-compositing)
+    + [Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022](#nvdiffrast---modular-primitives-for-high-performance-differentiable-rendering--2022)
+    + [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections--2022)
+  * [Shading/BRDF and light extraction](#shading-brdf-and-light-extraction-1)
+    + [NeRD: Neural Reflectance Decomposition from Image Collections, 2021](#nerd--neural-reflectance-decomposition-from-image-collections--2021-1)
+    + [Neural PIL, 2022](#neural-pil--2022-1)
+    + [NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination, 2021](#nerfactor--neural-factorization-of-shape-and-reflectance-under-an-unknown-illumination--2021-1)
+    + [PhySG: Inverse Rendering with Spherical Gaussians for Physics-based Material Editing and Relighting, 2021](#physg--inverse-rendering-with-spherical-gaussians-for-physics-based-material-editing-and-relighting--2021-1)
+    + [DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer, 2021](#dib-r----learning-to-predict-lighting-and-material-with-a-hybrid-differentiable-renderer--2021-1)
+    + [Global illumination, 2022](#global-illumination--2022-1)
+    + [Efficient and Differentiable Shadow Computation for Inverse Problems, 2022](#efficient-and-differentiable-shadow-computation-for-inverse-problems--2022-1)
+    + [Other](#other-1)
+  * [Comparison of methods for inverse scene lighting](#comparison-of-methods-for-inverse-scene-lighting-1)
+  * [Full scene de-compositing](#full-scene-de-compositing-1)
+    + [Semantic Nerf, 2021](#semantic-nerf--2021)
+    + [Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022](#nvdiffrast---modular-primitives-for-high-performance-differentiable-rendering--2022-1)
+    + [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections--2022-1)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -82,8 +82,20 @@ https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
 https://nv-tlabs.github.io/DIBRPlus/
 
 ### Global illumination, 2022
-Neural Radiance Transfer Fields for Relightable Novel-view Synthesis with Global Illumination
+#### Neural Radiance Transfer Fields for Relightable Novel-view Synthesis with Global Illumination, 2022
+Once the BSDF is
+obtained, the path tracer can be used to synthesize one-light-at-a-time (OLAT)
+renderings of the scene
+
+we show results of our method on real scenes of the DTU
+dataset [10]. We can successfully synthesize high-quality novel views and plausible
+relighting. This shows that our method is robust to such real world captures,
+which are very challenging due to the lack of very precise camera calibration and
+foreground segmentation, camera noise, and other effects that are typically not
+present in synthetic datasets
+
 <img src="https://user-images.githubusercontent.com/74843139/192771416-5c86037b-79c6-4627-9cac-604613332f53.png" width=500>
+![image](https://user-images.githubusercontent.com/74843139/192789354-4bfb6809-ff9d-44d1-bc8d-189b784d5ba3.png)
 
 * https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/data/video.mp4
 * https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/
