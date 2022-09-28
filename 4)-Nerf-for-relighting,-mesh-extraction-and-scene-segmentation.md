@@ -4,12 +4,15 @@
   * [NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination, 2021](#nerfactor--neural-factorization-of-shape-and-reflectance-under-an-unknown-illumination--2021)
   * [PhySG: Inverse Rendering with Spherical Gaussians for Physics-based Material Editing and Relighting, 2021](#physg--inverse-rendering-with-spherical-gaussians-for-physics-based-material-editing-and-relighting--2021)
   * [DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer.](#dib-r----learning-to-predict-lighting-and-material-with-a-hybrid-differentiable-renderer)
-  * [Global illumination](#global-illumination)
+  * [Global illumination, 2022](#global-illumination--2022)
+  * [Efficient and Differentiable Shadow Computation for Inverse Problems](#efficient-and-differentiable-shadow-computation-for-inverse-problems)
   * [Other](#other)
 - [Comparison of methods for inverse scene lighting](#comparison-of-methods-for-inverse-scene-lighting)
 - [Full scene de-compositing](#full-scene-de-compositing)
   * [Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022](#nvdiffrast---modular-primitives-for-high-performance-differentiable-rendering--2022)
   * [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections--2022)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -35,7 +38,8 @@ https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
 ### PhySG: Inverse Rendering with Spherical Gaussians for Physics-based Material Editing and Relighting, 2021
 <img src="https://user-images.githubusercontent.com/74843139/192761049-2514fc49-d17f-4105-b39a-e5c890d538f5.png" width=500>
 
-### DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer. 
+### DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer, 2021
+https://nv-tlabs.github.io/DIBRPlus/
 
 ### Global illumination, 2022
 Neural Radiance Transfer Fields for Relightable Novel-view Synthesis with Global Illumination
