@@ -1,17 +1,16 @@
 - [Shading/BRDF and light extraction](#shading-brdf-and-light-extraction)
-  * [NeRD: Neural Reflectance Decomposition from Image Collections](#nerd--neural-reflectance-decomposition-from-image-collections)
+  * [NeRD: Neural Reflectance Decomposition from Image Collections, 2021](#nerd--neural-reflectance-decomposition-from-image-collections--2021)
   * [Neural PIL](#neural-pil)
-  * [NerFactor](#nerfactor)
+  * [NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination](#nerfactor--neural-factorization-of-shape-and-reflectance-under-an-unknown-illumination)
   * [PhysS](#physs)
   * [DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer.](#dib-r----learning-to-predict-lighting-and-material-with-a-hybrid-differentiable-renderer)
-- [Relighting](#relighting)
-  * [Full scene de-compositing](#full-scene-de-compositing)
+  * [Other](#other)
+- [Full scene de-compositing](#full-scene-de-compositing)
   * [Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering](#nvdiffrast---modular-primitives-for-high-performance-differentiable-rendering)
 - [Comparison of methods for inverse scene lighting](#comparison-of-methods-for-inverse-scene-lighting)
-- [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections)
+- [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections--2022)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 
 ## Shading/BRDF and light extraction
 
@@ -24,13 +23,13 @@ NeRD is a  method that can decompose image collections from multiple views taken
 Same authors as NerD: Neural PIL [NeuralPIL_2110.14373.pdf](https://drive.google.com/file/d/1IqCYJfz8HHJXof7fJnHf7WlhelYTRI8_/view?usp=sharing) Split sum
 https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
 
-![image](https://user-images.githubusercontent.com/74843139/192760316-45632b09-1f16-467e-be9f-a7ac28ebd5b8.png)
+<img src="https://user-images.githubusercontent.com/74843139/192760316-45632b09-1f16-467e-be9f-a7ac28ebd5b8.png" width=500>
 
 
 ### NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination
 
 ### PhysS 
-![image](https://user-images.githubusercontent.com/74843139/192760419-66f8d090-c5bc-4d1c-98b1-3a8dbefd953d.png)
+<img src="https://user-images.githubusercontent.com/74843139/192761049-2514fc49-d17f-4105-b39a-e5c890d538f5.png" width=500>
 
 ### DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer. 
 
@@ -61,3 +60,4 @@ Same authors as Nerd paper above
 project page: https://t.co/nT1wciK2Ti
 
 <img src="https://user-images.githubusercontent.com/74843139/192757410-b21d7390-0b63-4243-9ed0-915f73083879.png" width=500>
+![image](https://user-images.githubusercontent.com/74843139/192761239-77516cc4-d364-4de1-ba91-9e808fdf4699.png)
