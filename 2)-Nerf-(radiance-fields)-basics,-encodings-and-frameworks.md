@@ -6,7 +6,8 @@ Representing Scenes as Neural Radiance Fields for View Synthesis
 The original paper
 https://www.matthewtancik.com/nerf
 
-## Hash encoding
+## Speed optimizations
+### Hash encoding
 ![image](https://user-images.githubusercontent.com/74843139/192751015-62e0a246-b403-44fc-a07e-f638ebc6c2df.png)
 
 ![image](https://user-images.githubusercontent.com/74843139/192751685-362f781e-ee10-45ab-9dd3-7c592be1aa07.png)
