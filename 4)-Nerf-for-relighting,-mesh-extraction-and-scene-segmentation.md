@@ -24,9 +24,14 @@ NeRD is a  method that can decompose image collections from multiple views taken
 Same authors as NerD: Neural PIL [NeuralPIL_2110.14373.pdf](https://drive.google.com/file/d/1IqCYJfz8HHJXof7fJnHf7WlhelYTRI8_/view?usp=sharing) Split sum
 https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
 
+![image](https://user-images.githubusercontent.com/74843139/192760316-45632b09-1f16-467e-be9f-a7ac28ebd5b8.png)
+
+
 ### NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination
 
 ### PhysS 
+![image](https://user-images.githubusercontent.com/74843139/192760419-66f8d090-c5bc-4d1c-98b1-3a8dbefd953d.png)
+
 ### DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer. 
 
 
@@ -36,7 +41,7 @@ https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
 And they have a new paper with global illumination (not outdoors, no code) 
 * Neural Radiance Transfer Fields for Relightable Novel-view Synthesis with Global Illumination
 https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/data/video.mp4
-[gi.pdf](https://drive.google.com/file/d/1tghe025PUM0YES08-sY7L9g1Zl4m5tpB/view?usp=sharing)
+
 Might not work for real outdoor scenes?
 
 
@@ -55,4 +60,4 @@ Same authors as Nerd paper above
 
 project page: https://t.co/nT1wciK2Ti
 
-![image](https://user-images.githubusercontent.com/74843139/192757410-b21d7390-0b63-4243-9ed0-915f73083879.png)
+<img src="https://user-images.githubusercontent.com/74843139/192757410-b21d7390-0b63-4243-9ed0-915f73083879.png" width=500>
