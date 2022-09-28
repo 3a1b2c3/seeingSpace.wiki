@@ -64,7 +64,6 @@ NeRD is a  method that can decompose image collections from multiple views taken
 https://markboss.me/publication/2021-nerd/
 
 ### Neural PIL, 2022
-Our main limitation is the simplified shading model, not accounting for global illumination or shadows
 
 Same authors as NerD: Neural PIL 
 https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
@@ -85,8 +84,8 @@ https://nv-tlabs.github.io/DIBRPlus/
 
 ### Global illumination, 2022
 #### Neural Radiance Transfer Fields for Relightable Novel-view Synthesis with Global Illumination, 2022
-Once the BSDF is
-obtained, the path tracer can be used to synthesize one-light-at-a-time (OLAT)
+Main limitation of all other methods is the simplified shading model, not accounting for global illumination or shadows.
+Once the BSDF is obtained, the path tracer can be used to synthesize one-light-at-a-time (OLAT)
 renderings of the scene
 
 we show results of our method on real scenes of the DTU
