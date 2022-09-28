@@ -33,6 +33,7 @@ https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
 
 ### DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer. 
 
+### Global illumination
 
 ### Other
 * NeRF for Outdoor Scene Relighting now has code, diffuse illumination only 
@@ -43,21 +44,23 @@ https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/data/video.mp4
 
 Might not work for real outdoor scenes?
 
-
-## Full scene de-compositing
-### Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering
-* https://github.com/NVlabs/nvdiffrast/
-
 ## Comparison of methods for inverse scene lighting
 
 <img src="https://user-images.githubusercontent.com/74843139/192628853-d9d083d9-a082-4d1f-a81f-e54422dac750.png" width=500>
 
 Ours refers to Nvdiffrast here
+![image](https://user-images.githubusercontent.com/74843139/192761679-78142a23-be7b-4d62-8a2d-7c2cd47b004b.png)
 
-## SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022
+## Full scene de-compositing
+### Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022
+* https://github.com/NVlabs/nvdiffrast/
+
+### SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022
 Same authors as Nerd paper above
 
 project page: https://t.co/nT1wciK2Ti
 
 <img src="https://user-images.githubusercontent.com/74843139/192757410-b21d7390-0b63-4243-9ed0-915f73083879.png" width=500>
 ![image](https://user-images.githubusercontent.com/74843139/192761239-77516cc4-d364-4de1-ba91-9e808fdf4699.png)
+
+
