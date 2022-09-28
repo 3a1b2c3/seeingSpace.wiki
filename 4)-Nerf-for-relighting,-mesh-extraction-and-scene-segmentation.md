@@ -29,6 +29,7 @@
 
 
 ## Shading/BRDF and light extraction
+Inverse lighting is a hard and unconstrained problem with ambiguities among shape, reactance, and lighting.
 
 ### NeRD: Neural Reflectance Decomposition from Image Collections, 2021
 NeRD is a  method that can decompose image collections from multiple views taken under varying or fixed illumination conditions. The object can be rotated, or the camera can turn around the object. The result is a neural volume with an explicit representation of the appearance and illumination in the form of the BRDF and Spherical Gaussian (SG) environment illumination.
