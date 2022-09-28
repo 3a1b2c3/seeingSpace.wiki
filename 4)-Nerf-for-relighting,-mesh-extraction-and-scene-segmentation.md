@@ -2,6 +2,8 @@
   * [NeRD: Neural Reflectance Decomposition from Image Collections](#nerd--neural-reflectance-decomposition-from-image-collections)
   * [Neural PIL](#neural-pil)
   * [NerFactor](#nerfactor)
+![image](https://user-images.githubusercontent.com/74843139/192756749-5aa32267-238f-438a-93e0-ea38ce23f904.png)
+
   * [PhysS](#physs)
   * [DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer.](#dib-r----learning-to-predict-lighting-and-material-with-a-hybrid-differentiable-renderer)
 - [Relighting](#relighting)
@@ -15,8 +17,8 @@
 
 ## Shading/BRDF and light extraction
 
-### NeRD: Neural Reflectance Decomposition from Image Collections
- NeRD is a  method that can decompose image collections from multiple views taken under varying or fixed illumination conditions. The object can be rotated, or the camera can turn around the object. The result is a neural volume with an explicit representation of the appearance and illumination in the form of the BRDF and Spherical Gaussian (SG) environment illumination.
+### NeRD: Neural Reflectance Decomposition from Image Collections, 2021
+NeRD is a  method that can decompose image collections from multiple views taken under varying or fixed illumination conditions. The object can be rotated, or the camera can turn around the object. The result is a neural volume with an explicit representation of the appearance and illumination in the form of the BRDF and Spherical Gaussian (SG) environment illumination.
  
 <img src="https://user-images.githubusercontent.com/74843139/137691538-a069ec6c-86f2-459d-b0e0-a53966399245.png" width=500>
 
@@ -24,13 +26,13 @@
 Same authors as NerD: Neural PIL [NeuralPIL_2110.14373.pdf](https://drive.google.com/file/d/1IqCYJfz8HHJXof7fJnHf7WlhelYTRI8_/view?usp=sharing) Split sum
 https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
 
-### NerFactor 
+### NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination
 
 ### PhysS 
 ### DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer. 
 
 
-## Relighting
+### Other
 * NeRF for Outdoor Scene Relighting now has code, diffuse illumination only 
  https://github.com/r00tman/NeRF-OSR
 And they have a new paper with global illumination (not outdoors, no code) 
@@ -55,3 +57,4 @@ Same authors as Nerd paper above
 
 project page: https://t.co/nT1wciK2Ti
 
+![image](https://user-images.githubusercontent.com/74843139/192757410-b21d7390-0b63-4243-9ed0-915f73083879.png)
