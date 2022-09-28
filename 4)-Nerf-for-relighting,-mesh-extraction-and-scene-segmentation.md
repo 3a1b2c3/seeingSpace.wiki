@@ -190,7 +190,7 @@ Ours refers to Nvdiffrast here
 * https://github.com/3a1b2c3/semantic_nerf
 * https://nesf3d.github.io/
 
-<img src=https://user-images.githubusercontent.com/74843139/192777824-b5449bc1-10a5-42bf-80a8-b89189a41743.png" width=500>
+<img src="https://user-images.githubusercontent.com/74843139/192777824-b5449bc1-10a5-42bf-80a8-b89189a41743.png" width=500>
 
 
 The intrinsic multi-view consistency and smoothness of NeRF benefit semantics by enabling sparse labels to efficiently propagate.
