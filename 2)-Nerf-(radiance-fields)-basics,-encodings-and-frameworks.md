@@ -1,4 +1,5 @@
 ## Nerf Basics
+![image](https://user-images.githubusercontent.com/74843139/192733599-093181d7-4bbb-4d68-8b92-a50b0605f87c.png)
 
 ## Hash encoding
 
