@@ -2,8 +2,6 @@
   * [NeRD: Neural Reflectance Decomposition from Image Collections](#nerd--neural-reflectance-decomposition-from-image-collections)
   * [Neural PIL](#neural-pil)
   * [NerFactor](#nerfactor)
-![image](https://user-images.githubusercontent.com/74843139/192756749-5aa32267-238f-438a-93e0-ea38ce23f904.png)
-
   * [PhysS](#physs)
   * [DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer.](#dib-r----learning-to-predict-lighting-and-material-with-a-hybrid-differentiable-renderer)
 - [Relighting](#relighting)
