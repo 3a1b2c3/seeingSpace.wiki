@@ -26,27 +26,30 @@ Might not work for real outdoor scenes?
  NeRD is a  method that can decompose image collections from multiple views taken under varying or fixed illumination conditions. The object can be rotated, or the camera can turn around the object. The result is a neural volume with an explicit representation of the appearance and illumination in the form of the BRDF and Spherical Gaussian (SG) environment illumination.
  
 <img src="https://user-images.githubusercontent.com/74843139/137691538-a069ec6c-86f2-459d-b0e0-a53966399245.png" width=500>
-NeRD [NeRD_2012.03918.pdf](https://drive.google.com/file/d/13lNSe_ucRs3Z7Zme63RmtmAAuuRmuIy1/view?usp=sharing)
+
+### Neural PIL
 Same authors as NerD: Neural PIL [NeuralPIL_2110.14373.pdf](https://drive.google.com/file/d/1IqCYJfz8HHJXof7fJnHf7WlhelYTRI8_/view?usp=sharing) Split sum
 https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
 
 ### NerFactor 
 
-### maybe PhysS 
+### PhysS 
 ### DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer. 
 
 
 
 ### Full scene de-compositing
 ### Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering
-https://github.com/NVlabs/nvdiffrast/
+* https://github.com/NVlabs/nvdiffrast/
 
 ## Comparison of methods for inverse scene lighting
-![image](https://user-images.githubusercontent.com/74843139/192628853-d9d083d9-a082-4d1f-a81f-e54422dac750.png)
+
+<img src="https://user-images.githubusercontent.com/74843139/192628853-d9d083d9-a082-4d1f-a81f-e54422dac750.png" width=500>
+
 Ours refers to Nvdiffrast here
 
 ## SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections
-same authors as Nerd paper above
-abs: https://t.co/eviBoaJ1Zw
+Same authors as Nerd paper above
+
 project page: https://t.co/nT1wciK2Ti
 
