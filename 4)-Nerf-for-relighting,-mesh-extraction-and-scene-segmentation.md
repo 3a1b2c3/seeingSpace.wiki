@@ -26,7 +26,9 @@ https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
 <img src="https://user-images.githubusercontent.com/74843139/192760316-45632b09-1f16-467e-be9f-a7ac28ebd5b8.png" width=500>
 
 
-### NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination
+### NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination, 2021
+<img src="https://user-images.githubusercontent.com/74843139/192768459-cfd83224-68b1-41f2-ae7b-5ba83f027abc.png" width=500>
+* https://people.csail.mit.edu/xiuming/projects/nerfactor/
 
 ### PhysS 
 <img src="https://user-images.githubusercontent.com/74843139/192761049-2514fc49-d17f-4105-b39a-e5c890d538f5.png" width=500>
