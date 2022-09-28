@@ -1,5 +1,10 @@
-## Nerf Basics
+## Nerf Basics, 2020
+Representing Scenes as Neural Radiance Fields for View Synthesis
+
 ![image](https://user-images.githubusercontent.com/74843139/192733599-093181d7-4bbb-4d68-8b92-a50b0605f87c.png)
+
+The original paper
+https://www.matthewtancik.com/nerf
 
 ## Hash encoding
 ![image](https://user-images.githubusercontent.com/74843139/192751015-62e0a246-b403-44fc-a07e-f638ebc6c2df.png)
@@ -18,5 +23,6 @@ https://ai.facebook.com/blog/implicitron-a-new-modular-extensible-framework-for-
 * https://pytorch3d.org/
 
 ### Nerf Factory, 2022
-Apache licensed including Plenoxels
+* Apache licensed 
+* including Plenoxels
 * https://kakaobrain.github.io/NeRF-Factory/
