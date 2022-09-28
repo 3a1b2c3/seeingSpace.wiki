@@ -1,14 +1,15 @@
 - [Shading/BRDF and light extraction](#shading-brdf-and-light-extraction)
   * [NeRD: Neural Reflectance Decomposition from Image Collections, 2021](#nerd--neural-reflectance-decomposition-from-image-collections--2021)
-  * [Neural PIL](#neural-pil)
-  * [NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination](#nerfactor--neural-factorization-of-shape-and-reflectance-under-an-unknown-illumination)
-  * [PhysS](#physs)
+  * [Neural PIL, 2022](#neural-pil--2022)
+  * [NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination, 2021](#nerfactor--neural-factorization-of-shape-and-reflectance-under-an-unknown-illumination--2021)
+  * [PhySG: Inverse Rendering with Spherical Gaussians for Physics-based Material Editing and Relighting, 2021](#physg--inverse-rendering-with-spherical-gaussians-for-physics-based-material-editing-and-relighting--2021)
   * [DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer.](#dib-r----learning-to-predict-lighting-and-material-with-a-hybrid-differentiable-renderer)
+  * [Global illumination](#global-illumination)
   * [Other](#other)
-- [Full scene de-compositing](#full-scene-de-compositing)
-  * [Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering](#nvdiffrast---modular-primitives-for-high-performance-differentiable-rendering)
 - [Comparison of methods for inverse scene lighting](#comparison-of-methods-for-inverse-scene-lighting)
-- [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections--2022)
+- [Full scene de-compositing](#full-scene-de-compositing)
+  * [Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022](#nvdiffrast---modular-primitives-for-high-performance-differentiable-rendering--2022)
+  * [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections--2022)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -30,7 +31,7 @@ https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
 <img src="https://user-images.githubusercontent.com/74843139/192768459-cfd83224-68b1-41f2-ae7b-5ba83f027abc.png" width=500>
 * https://people.csail.mit.edu/xiuming/projects/nerfactor/
 
-### PhysSG, 2021
+### PhySG: Inverse Rendering with Spherical Gaussians for Physics-based Material Editing and Relighting, 2021
 <img src="https://user-images.githubusercontent.com/74843139/192761049-2514fc49-d17f-4105-b39a-e5c890d538f5.png" width=500>
 
 ### DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer. 
