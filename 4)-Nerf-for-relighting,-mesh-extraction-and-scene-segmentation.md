@@ -38,7 +38,7 @@ It is possible to **re-light and de-light real objects** illuminated by a 4D inc
 
 <small><i>Source:</i></small>
                                                                                                                 
-#### Relighting with NeRF
+## Relighting with NeRF
 Another dimension in which NeRF-style methods have been augmented is in how to deal with lighting, typically through latent codes that can be used to re-light a scene. 
 NeRF-W was one of the first follow-up works on NeRF, and optimizes a latent appearance code to enable learning a neural scene representation from less controlled multi-view collections.
 
