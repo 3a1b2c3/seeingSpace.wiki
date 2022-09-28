@@ -1,4 +1,6 @@
 - [Shading/BRDF and light extraction](#shading-brdf-and-light-extraction)
+  * [Relighting with 4D Incident Light Fields](#relighting-with-4d-incident-light-fields)
+  * [Relighting with NeRF](#relighting-with-nerf)
   * [NeRD: Neural Reflectance Decomposition from Image Collections, 2021](#nerd--neural-reflectance-decomposition-from-image-collections--2021)
   * [Neural PIL, 2022](#neural-pil--2022)
   * [NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination, 2021](#nerfactor--neural-factorization-of-shape-and-reflectance-under-an-unknown-illumination--2021)
@@ -22,11 +24,11 @@
   * [Other](#other-1)
 - [Comparison of methods for inverse scene lighting](#comparison-of-methods-for-inverse-scene-lighting-1)
 - [Full scene de-compositing](#full-scene-de-compositing-1)
+  * [Semantic Nerf, 2021](#semantic-nerf--2021)
   * [Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022](#nvdiffrast---modular-primitives-for-high-performance-differentiable-rendering--2022-1)
   * [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections--2022-1)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 
 ## Shading/BRDF and light extraction
 Over the past year (2020), we’ve learned how to make the rendering process differentiable, and turn it into a deep learning module. This sparks the imagination, because the deep learning motto is: “If it’s differentiable, we can learn through it”. If we know how to differentially go from 3D to 2D, it means we can use deep learning and backpropagation to go back from 2D to 3D as well.
@@ -34,11 +36,8 @@ Inverse lighting is a hard and unconstrained problem with ambiguities among shap
 
 ### Relighting with 4D Incident Light Fields
 It is possible to **re-light and de-light real objects** illuminated by a 4D incident light field, representing the illumination of an environment. By exploiting the richness in angular and spatial variation of the light field, objects can be relit with a high degree of realism.
-
-
-<small><i>Source:</i></small>
                                                                                                                 
-## Relighting with NeRF
+### Relighting with NeRF
 Another dimension in which NeRF-style methods have been augmented is in how to deal with lighting, typically through latent codes that can be used to re-light a scene. 
 NeRF-W was one of the first follow-up works on NeRF, and optimizes a latent appearance code to enable learning a neural scene representation from less controlled multi-view collections.
 
