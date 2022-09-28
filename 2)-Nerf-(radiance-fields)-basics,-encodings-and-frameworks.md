@@ -24,6 +24,12 @@ https://ai.facebook.com/blog/implicitron-a-new-modular-extensible-framework-for-
 * https://pytorch3d.org/
 
 ### Nerf Factory, 2022
-* Apache licensed 
+* Apache licensed [NeRF](https://kakaobrain.github.io/NeRF-Factory/docs/performance/nerf/)
+[NeRF++](https://kakaobrain.github.io/NeRF-Factory/docs/performance/nerfpp/)
+[DVGO](https://kakaobrain.github.io/NeRF-Factory/docs/performance/dvgo/)
+[Plenoxels](https://kakaobrain.github.io/NeRF-Factory/docs/performance/plenoxel/)
+[Mip-NeRF](https://kakaobrain.github.io/NeRF-Factory/docs/performance/mipnerf/)
+[Mip-NeRF 360](https://kakaobrain.github.io/NeRF-Factory/docs/performance/mipnerf360/)
+[Ref-NeRF](https://kakaobrain.github.io/NeRF-Factory/docs/performance/refnerf/)
 * including Plenoxels
 * https://kakaobrain.github.io/NeRF-Factory/
