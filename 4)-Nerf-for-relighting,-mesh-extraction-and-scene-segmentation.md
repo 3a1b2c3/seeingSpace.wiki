@@ -1,13 +1,19 @@
-
-## BRDF and light extraction
-- [BRDF and light extraction](#brdf-and-light-extraction)
+- [Shading/BRDF and light extraction](#shading-brdf-and-light-extraction)
   * [NeRD: Neural Reflectance Decomposition from Image Collections](#nerd--neural-reflectance-decomposition-from-image-collections)
+  * [Neural PIL](#neural-pil)
+  * [NerFactor](#nerfactor)
+  * [PhysS](#physs)
+  * [DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer.](#dib-r----learning-to-predict-lighting-and-material-with-a-hybrid-differentiable-renderer)
+- [Relighting](#relighting)
   * [Full scene de-compositing](#full-scene-de-compositing)
-  * [nvdiffrast](#nvdiffrast)
-* [Comparison of methods](#comparison-of-methods)
-* [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections)
+  * [Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering](#nvdiffrast---modular-primitives-for-high-performance-differentiable-rendering)
+- [Comparison of methods for inverse scene lighting](#comparison-of-methods-for-inverse-scene-lighting)
+- [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections)
+
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
+
+## Shading/BRDF and light extraction
 
 ### NeRD: Neural Reflectance Decomposition from Image Collections
  NeRD is a  method that can decompose image collections from multiple views taken under varying or fixed illumination conditions. The object can be rotated, or the camera can turn around the object. The result is a neural volume with an explicit representation of the appearance and illumination in the form of the BRDF and Spherical Gaussian (SG) environment illumination.
