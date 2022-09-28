@@ -2,6 +2,9 @@
 ![image](https://user-images.githubusercontent.com/74843139/192733599-093181d7-4bbb-4d68-8b92-a50b0605f87c.png)
 
 ## Hash encoding
+![image](https://user-images.githubusercontent.com/74843139/192751015-62e0a246-b403-44fc-a07e-f638ebc6c2df.png)
+
+![image](https://user-images.githubusercontent.com/74843139/192751685-362f781e-ee10-45ab-9dd3-7c592be1aa07.png)
 
 ## Open Nerf Frameworks
 ### Kaolin Wisp: A PyTorch Library and Engine for Neural Fields Research, 2022
@@ -9,7 +12,7 @@
 See also https://github.com/3a1b2c3/seeingSpace/wiki/Code-Experiments:-Nerf-frameworks
 
 ### Pytorch3D
-Has some nerf features planned
+Has some Nerf features planned
 https://ai.facebook.com/blog/implicitron-a-new-modular-extensible-framework-for-neural-implicit-representations-in-pytorch3d/
 
 * https://pytorch3d.org/
