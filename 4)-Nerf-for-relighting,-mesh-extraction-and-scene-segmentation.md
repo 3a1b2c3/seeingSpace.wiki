@@ -1,6 +1,5 @@
 - [Shading/BRDF and light extraction](#shading-brdf-and-light-extraction)
   * [Relighting with 4D Incident Light Fields](#relighting-with-4d-incident-light-fields)
-  * [Relighting with NeRF](#relighting-with-nerf)
   * [NeRD: Neural Reflectance Decomposition from Image Collections, 2021](#nerd--neural-reflectance-decomposition-from-image-collections--2021)
   * [Neural PIL, 2022](#neural-pil--2022)
   * [NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination, 2021](#nerfactor--neural-factorization-of-shape-and-reflectance-under-an-unknown-illumination--2021)
