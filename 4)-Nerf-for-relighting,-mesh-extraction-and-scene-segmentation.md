@@ -34,6 +34,7 @@ https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
 ### NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination, 2021
 <img src="https://user-images.githubusercontent.com/74843139/192768459-cfd83224-68b1-41f2-ae7b-5ba83f027abc.png" width=500>
 * https://people.csail.mit.edu/xiuming/projects/nerfactor/
+* https://github.com/google/nerfactor
 
 ### PhySG: Inverse Rendering with Spherical Gaussians for Physics-based Material Editing and Relighting, 2021
 <img src="https://user-images.githubusercontent.com/74843139/192761049-2514fc49-d17f-4105-b39a-e5c890d538f5.png" width=500>
@@ -43,6 +44,7 @@ https://nv-tlabs.github.io/DIBRPlus/
 
 ### Global illumination, 2022
 Neural Radiance Transfer Fields for Relightable Novel-view Synthesis with Global Illumination
+
 https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/data/video.mp4
 https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/
 
@@ -59,7 +61,7 @@ https://people.mpi-inf.mpg.de/~mhaberma/projects/2021-diffshadow/
 <img src="https://user-images.githubusercontent.com/74843139/192628853-d9d083d9-a082-4d1f-a81f-e54422dac750.png" width=500>
 
 Ours refers to Nvdiffrast here
-![image](https://user-images.githubusercontent.com/74843139/192761679-78142a23-be7b-4d62-8a2d-7c2cd47b004b.png)
+<img src="https://user-images.githubusercontent.com/74843139/192761679-78142a23-be7b-4d62-8a2d-7c2cd47b004b.png" width=500>
 
 ## Full scene de-compositing
 ### Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022
@@ -71,6 +73,7 @@ Same authors as Nerd paper above
 project page: https://t.co/nT1wciK2Ti
 
 <img src="https://user-images.githubusercontent.com/74843139/192757410-b21d7390-0b63-4243-9ed0-915f73083879.png" width=500>
-![image](https://user-images.githubusercontent.com/74843139/192761239-77516cc4-d364-4de1-ba91-9e808fdf4699.png)
+
+<img src="(https://user-images.githubusercontent.com/74843139/192761239-77516cc4-d364-4de1-ba91-9e808fdf4699.png" width=500>
 
 
