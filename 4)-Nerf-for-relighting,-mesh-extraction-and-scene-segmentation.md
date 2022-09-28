@@ -29,6 +29,7 @@
 
 
 ## Shading/BRDF and light extraction
+Over the past year (2020), we’ve learned how to make the rendering process differentiable, and turn it into a deep learning module. This sparks the imagination, because the deep learning motto is: “If it’s differentiable, we can learn through it”. If we know how to differentially go from 3D to 2D, it means we can use deep learning and backpropagation to go back from 2D to 3D as well.
 Inverse lighting is a hard and unconstrained problem with ambiguities among shape, reactance, and lighting.
 
 ### Relighting with 4D Incident Light Fields
