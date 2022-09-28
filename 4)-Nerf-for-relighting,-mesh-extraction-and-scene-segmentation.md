@@ -19,8 +19,8 @@ NeRD is a  method that can decompose image collections from multiple views taken
  
 <img src="https://user-images.githubusercontent.com/74843139/137691538-a069ec6c-86f2-459d-b0e0-a53966399245.png" width=500>
 
-### Neural PIL
-Same authors as NerD: Neural PIL [NeuralPIL_2110.14373.pdf](https://drive.google.com/file/d/1IqCYJfz8HHJXof7fJnHf7WlhelYTRI8_/view?usp=sharing) Split sum
+### Neural PIL, 2022
+Same authors as NerD: Neural PIL 
 https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
 
 <img src="https://user-images.githubusercontent.com/74843139/192760316-45632b09-1f16-467e-be9f-a7ac28ebd5b8.png" width=500>
