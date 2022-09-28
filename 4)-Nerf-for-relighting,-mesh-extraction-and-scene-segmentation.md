@@ -56,7 +56,8 @@ Neural Reflectance Fields improve on NeRF by adding a local reflection model in 
 <small><i>Source:</i></small>
                                                                                                                 
 <img src="https://user-images.githubusercontent.com/74843139/137583877-47f21587-0bdb-412c-b035-1d906ae65d85.png" width=500>
-  <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
+
+<small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
 
 ### NeRD: Neural Reflectance Decomposition from Image Collections, 2021
 NeRD is a  method that can decompose image collections from multiple views taken under varying or fixed illumination conditions. The object can be rotated, or the camera can turn around the object. The result is a neural volume with an explicit representation of the appearance and illumination in the form of the BRDF and Spherical Gaussian (SG) environment illumination.
@@ -172,6 +173,18 @@ Ours refers to Nvdiffrast here
 <img src="https://user-images.githubusercontent.com/74843139/192761679-78142a23-be7b-4d62-8a2d-7c2cd47b004b.png" width=500>
 
 ## Full scene de-compositing
+### Semantic Nerf, 2021
+* Decomposing 3D Scenes into Objects via Unsupervised Volume Segmentation
+* https://github.com/3a1b2c3/semantic_nerf
+* https://nesf3d.github.io/
+
+<img src=https://user-images.githubusercontent.com/74843139/192777824-b5449bc1-10a5-42bf-80a8-b89189a41743.png" width=500>
+
+
+The intrinsic multi-view consistency and smoothness of NeRF benefit semantics by enabling sparse labels to efficiently propagate.
+<img src="https://user-images.githubusercontent.com/74843139/147872350-0553ba7c-5700-4a74-bfc3-22f140b31eeb.pngg" width=400>
+
+ 
 ### Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022
 * https://github.com/NVlabs/nvdiffrast/
 <img src="https://user-images.githubusercontent.com/74843139/192761679-78142a23-be7b-4d62-8a2d-7c2cd47b004b.png" width=500>
