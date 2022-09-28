@@ -44,9 +44,10 @@ https://nv-tlabs.github.io/DIBRPlus/
 
 ### Global illumination, 2022
 Neural Radiance Transfer Fields for Relightable Novel-view Synthesis with Global Illumination
+<img src="https://user-images.githubusercontent.com/74843139/192771416-5c86037b-79c6-4627-9cac-604613332f53.png" width=500>
 
-https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/data/video.mp4
-https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/
+* https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/data/video.mp4
+* https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/
 
 ### Efficient and Differentiable Shadow Computation for Inverse Problems, 2022
 https://people.mpi-inf.mpg.de/~mhaberma/projects/2021-diffshadow/
