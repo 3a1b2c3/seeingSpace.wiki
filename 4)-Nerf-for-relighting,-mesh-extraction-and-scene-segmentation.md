@@ -9,19 +9,6 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-
-The papers for comparison below are
-NeRF for Outdoor Scene Relighting now has code, diffuse illumination only [Nerf_OSR_2112.05140.pdf](https://drive.google.com/file/d/1OG2kz_3NPK8udGuxTYYJAjuEM0zvvTht/view?usp=sharing) 
- https://github.com/r00tman/NeRF-OSR
-And they have a new paper with global illumination (not outdoors, no code) 
-Neural Radiance Transfer Fields for Relightable Novel-view Synthesis with Global Illumination
-https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/data/video.mp4
-[gi.pdf](https://drive.google.com/file/d/1tghe025PUM0YES08-sY7L9g1Zl4m5tpB/view?usp=sharing)
-Might not work for real outdoor scenes?
-
-
-
-
 ### NeRD: Neural Reflectance Decomposition from Image Collections
  NeRD is a  method that can decompose image collections from multiple views taken under varying or fixed illumination conditions. The object can be rotated, or the camera can turn around the object. The result is a neural volume with an explicit representation of the appearance and illumination in the form of the BRDF and Spherical Gaussian (SG) environment illumination.
  
@@ -36,6 +23,15 @@ https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
 ### PhysS 
 ### DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer. 
 
+
+## Relighting
+* NeRF for Outdoor Scene Relighting now has code, diffuse illumination only 
+ https://github.com/r00tman/NeRF-OSR
+And they have a new paper with global illumination (not outdoors, no code) 
+* Neural Radiance Transfer Fields for Relightable Novel-view Synthesis with Global Illumination
+https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/data/video.mp4
+[gi.pdf](https://drive.google.com/file/d/1tghe025PUM0YES08-sY7L9g1Zl4m5tpB/view?usp=sharing)
+Might not work for real outdoor scenes?
 
 
 ### Full scene de-compositing
