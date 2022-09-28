@@ -45,7 +45,7 @@ https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/data/video.mp4
 Might not work for real outdoor scenes?
 
 
-### Full scene de-compositing
+## Full scene de-compositing
 ### Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering
 * https://github.com/NVlabs/nvdiffrast/
 
@@ -55,7 +55,7 @@ Might not work for real outdoor scenes?
 
 Ours refers to Nvdiffrast here
 
-## SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections
+## SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022
 Same authors as Nerd paper above
 
 project page: https://t.co/nT1wciK2Ti
