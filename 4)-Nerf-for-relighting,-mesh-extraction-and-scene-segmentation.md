@@ -42,6 +42,7 @@ Another dimension in which NeRF-style methods have been augmented is in how to d
 NeRF-W was one of the first follow-up works on NeRF, and optimizes a latent appearance code to enable learning a neural scene representation from less controlled multi-view collections.
 
 Neural Reflectance Fields improve on NeRF by adding a local reflection model in addition to density. It yields impressive relighting results, albeit from single point light sources. NeRV uses a second “visibility” MLP to support arbitrary environment lighting and “one-bounce” indirect illumination.
+
 <img src="https://user-images.githubusercontent.com/74843139/137584259-4e0a264d-8758-4775-aa75-5ea72c18e585.png " width=500>
 
                                                                                                                 
@@ -55,6 +56,7 @@ Neural Reflectance Fields improve on NeRF by adding a local reflection model in 
                                                                                                                 
 <img src="https://user-images.githubusercontent.com/74843139/137583877-47f21587-0bdb-412c-b035-1d906ae65d85.png" width=500>
   <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
+
 ### NeRD: Neural Reflectance Decomposition from Image Collections, 2021
 NeRD is a  method that can decompose image collections from multiple views taken under varying or fixed illumination conditions. The object can be rotated, or the camera can turn around the object. The result is a neural volume with an explicit representation of the appearance and illumination in the form of the BRDF and Spherical Gaussian (SG) environment illumination.
  
