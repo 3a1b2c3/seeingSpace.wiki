@@ -6,6 +6,7 @@
 ## Open Nerf Frameworks
 ### Kaolin Wisp: A PyTorch Library and Engine for Neural Fields Research
 * https://github.com/NVIDIAGameWorks/kaolin-wisp
+See also https://github.com/3a1b2c3/seeingSpace/wiki/Code-Experiments:-Nerf-frameworks
 
 ### Pytorch3D
 Has some nerf features planned
