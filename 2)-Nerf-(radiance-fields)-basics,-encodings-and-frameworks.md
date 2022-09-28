@@ -4,7 +4,7 @@
 ## Hash encoding
 
 ## Open Nerf Frameworks
-### Kaolin Wisp: A PyTorch Library and Engine for Neural Fields Research
+### Kaolin Wisp: A PyTorch Library and Engine for Neural Fields Research, 2022
 * https://github.com/NVIDIAGameWorks/kaolin-wisp
 See also https://github.com/3a1b2c3/seeingSpace/wiki/Code-Experiments:-Nerf-frameworks
 
@@ -14,6 +14,6 @@ https://ai.facebook.com/blog/implicitron-a-new-modular-extensible-framework-for-
 
 * https://pytorch3d.org/
 
-### Nerf Factory
+### Nerf Factory, 2022
 Apache licensed including Plenoxels
 * https://kakaobrain.github.io/NeRF-Factory/
