@@ -71,7 +71,8 @@ https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
 ### NVIDIA DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer, 2021
 https://nv-tlabs.github.io/DIBRPlus/
 Also used for generative code in https://nv-tlabs.github.io/GET3D/
-![image](https://user-images.githubusercontent.com/74843139/193070545-46e470a7-a7fa-4265-94e1-c2008b6e0df7.png)
+
+![image](https://user-images.githubusercontent.com/74843139/193070826-8d9b8262-a57d-4876-9cba-22539637e2a8.png)
 
 ### Global illumination, 2022
 #### Neural Radiance Transfer Fields for Relightable Novel-view Synthesis with Global Illumination, 2022
@@ -87,13 +88,13 @@ foreground segmentation, camera noise, and other effects that are typically not
 present in synthetic datasets
 
 <img src="https://user-images.githubusercontent.com/74843139/192771416-5c86037b-79c6-4627-9cac-604613332f53.png" width=500>
-![image](https://user-images.githubusercontent.com/74843139/192789354-4bfb6809-ff9d-44d1-bc8d-189b784d5ba3.png)
+<img src="https://user-images.githubusercontent.com/74843139/192789354-4bfb6809-ff9d-44d1-bc8d-189b784d5ba3.png" width=500>
 
 * https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/data/video.mp4
 * https://people.mpi-inf.mpg.de/~llyu/projects/2022-NRTF/
 
 ### Efficient and Differentiable Shadow Computation for Inverse Problems, 2022
-https://people.mpi-inf.mpg.de/~mhaberma/projects/2021-diffshadow/
+* https://people.mpi-inf.mpg.de/~mhaberma/projects/2021-diffshadow/
 
 ### Other
 * NeRF for Outdoor Scene Relighting now has code, diffuse illumination only 
