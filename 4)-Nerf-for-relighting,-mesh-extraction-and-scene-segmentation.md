@@ -68,8 +68,10 @@ https://github.com/cgtuebingen/Neural-PIL.git - tensorflow
 ### PhySG: Inverse Rendering with Spherical Gaussians for Physics-based Material Editing and Relighting, 2021
 <img src="https://user-images.githubusercontent.com/74843139/192761049-2514fc49-d17f-4105-b39a-e5c890d538f5.png" width=500>
 
-### DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer, 2021
+### NVIDIA DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer, 2021
 https://nv-tlabs.github.io/DIBRPlus/
+Also used for generative code in https://nv-tlabs.github.io/GET3D/
+![image](https://user-images.githubusercontent.com/74843139/193070545-46e470a7-a7fa-4265-94e1-c2008b6e0df7.png)
 
 ### Global illumination, 2022
 #### Neural Radiance Transfer Fields for Relightable Novel-view Synthesis with Global Illumination, 2022
@@ -105,7 +107,7 @@ https://people.mpi-inf.mpg.de/~mhaberma/projects/2021-diffshadow/
 Ours refers to Nvdiffrast here
 
 ## Full scene de-compositing
-### Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022
+### NVIDIA Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022
 * https://github.com/NVlabs/nvdiffrast/
 
 ### SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022
