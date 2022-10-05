@@ -48,5 +48,7 @@ https://ai.facebook.com/blog/implicitron-a-new-modular-extensible-framework-for-
 * including Plenoxels
 * https://kakaobrain.github.io/NeRF-Factory/
 
+### Nerf Studio, 2022
+https://docs.nerf.studio/en/latest/index.html
 
 ## Real world uses
