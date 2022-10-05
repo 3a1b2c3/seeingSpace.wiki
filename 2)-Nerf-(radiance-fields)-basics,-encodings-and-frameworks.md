@@ -1,3 +1,15 @@
+- [Nerf Basics, 2020](#nerf-basics--2020)
+- [Speed optimizations](#speed-optimizations)
+  * [Encodings](#encodings)
+    + [Hash encoding](#hash-encoding)
+- [Open Nerf Frameworks](#open-nerf-frameworks)
+  * [Kaolin Wisp: A PyTorch Library and Engine for Neural Fields Research, 2022](#kaolin-wisp--a-pytorch-library-and-engine-for-neural-fields-research--2022)
+  * [Pytorch3D](#pytorch3d)
+  * [Nerf Factory, 2022](#nerf-factory--2022)
+- [Real world uses](#real-world-uses)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 ## Nerf Basics, 2020
 Representing Scenes as Neural Radiance Fields for View Synthesis
 
