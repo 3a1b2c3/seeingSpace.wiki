@@ -17,7 +17,7 @@ Representing Scenes as Neural Radiance Fields for View Synthesis
 
 ![image](https://user-images.githubusercontent.com/74843139/192733599-093181d7-4bbb-4d68-8b92-a50b0605f87c.png)
 
-The original paper
+The original NERf paper
 https://www.matthewtancik.com/nerf
 
 ## Speed optimizations
@@ -59,6 +59,8 @@ Has some Nerf features planned
 
 ### Nerf Studio, 2022
 * Nerfstudio provides a simple API that allows for a simplified end-to-end process of creating, training, and visualizing NeRFs. The library supports an interpretable implementation of NeRFs by modularizing each component.
+* Uses tiny cuda nn for fast MLPs in nerfacto, which uses CUDA under the hood. For our instant-ngp implementation, uses  nerfacc which also had CUDA
+
 * Apache License
 * https://docs.nerf.studio/en/latest/index.html
 
