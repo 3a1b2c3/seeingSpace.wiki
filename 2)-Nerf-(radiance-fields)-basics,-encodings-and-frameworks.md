@@ -17,12 +17,14 @@ Representing Scenes as Neural Radiance Fields for View Synthesis
 
 ![image](https://user-images.githubusercontent.com/74843139/192733599-093181d7-4bbb-4d68-8b92-a50b0605f87c.png)
 
-The original NERf paper
+* **Camera calibration** is often assumed to be prerequisite, while in practise, this information is rarely accessible, and requires to be pre-computed with conventional techniques, such as Structure form motion (SfM).
+
+#### The original NERf paper, 2020
 https://www.matthewtancik.com/nerf
 
 
 
- ###### Instant Neural Graphics Primitives
+#### Instant Neural Graphics Primitives, 2022
 See also https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu
 
 Implementation of four neural graphics primitives, being neural radiance fields (NeRF), signed distance functions (SDFs), neural images, and neural volumes. In each case, we train and render a MLP with multiresolution hash input encoding using the tiny-cuda-nn framework.
