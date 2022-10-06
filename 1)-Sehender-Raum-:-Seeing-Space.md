@@ -7,6 +7,7 @@ With neural rendering computer graphics and vision might be heading for its "Cha
 
 I love to hear from anybody in the field https://www.linkedin.com/in/katrinschmid/
    
+  * [Notes about capturing, rendering and digitally reconstruction the world](#notes-about-capturing--rendering-and-digitally-reconstruction-the-world)
 - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
@@ -49,6 +50,7 @@ I love to hear from anybody in the field https://www.linkedin.com/in/katrinschmi
           + [Combining LIDAR and radiance fields](#combining-lidar-and-radiance-fields)
         * [Deformable/Animation](#deformable-animation)
         * [Open problems / research topics](#open-problems---research-topics)
+  * [Generative Nerfs](#generative-nerfs)
 - [Conclusion](#conclusion)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
@@ -339,7 +341,6 @@ Implementation of four neural graphics primitives, being neural radiance fields 
 
 https://github.com/NVlabs/instant-ngp/raw/master/docs/assets_readme/fox.gif
 
-https://github.com/NVlabs/instant-ngp, needs RTX graphics card
 
  #### Compression
  TODO
@@ -595,6 +596,9 @@ https://urban-radiance-fields.github.io/
 https://github.com/3a1b2c3/seeingSpace/wiki/Related-fields-(Photogrametry,-LIDAR,-SLAM-etc)
 https://github.com/3a1b2c3/seeingSpace/wiki/Important-concepts
 https://github.com/3a1b2c3/seeingSpace/wiki/Recommended-resources-and-reading
+
+## Generative Nerfs
+DreamFusion: Text-to-3D using 2D Diffusion https://dreamfusion3d.github.io/ via Nerf 
 
 # Conclusion
  Over the past year (2020), we’ve learned how to make the rendering process differentiable, and turn it into a deep learning module. This sparks the imagination, because the deep learning motto is: “If it’s differentiable, we can learn through it”. If we know how to differentially go from 3D to 2D, it means we can use deep learning and backpropagation to go back from 2D to 3D as well.
