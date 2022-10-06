@@ -28,11 +28,11 @@ Representing Scenes as Neural Radiance Fields for View Synthesis
 
 
 #### Instant Neural Graphics Primitives, 2022
-See also https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu
-
+Speed up interactive nerf generation to almost realtime by using CUDA and Hash encoding (described below) making it accessible to a wider audience.
 Implementation of four neural graphics primitives, being neural radiance fields (NeRF), signed distance functions (SDFs), neural images, and neural volumes. In each case, we train and render a MLP with multiresolution hash input encoding using the tiny-cuda-nn framework.
 
 https://github.com/NVlabs/instant-ngp/raw/master/docs/assets_readme/fox.gif
+See also https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu
 
 
 
