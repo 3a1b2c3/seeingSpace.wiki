@@ -11,7 +11,6 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 ## Nerf Basics, 2020
 Representing Scenes as Neural Radiance Fields for View Synthesis
@@ -26,9 +25,10 @@ https://www.matthewtancik.com/nerf
 ![image](https://user-images.githubusercontent.com/74843139/194294276-a4f192b2-5e5f-4760-ae84-d2a0dd4588d4.png)
 
 #### Hash encoding
-![image](https://user-images.githubusercontent.com/74843139/192751015-62e0a246-b403-44fc-a07e-f638ebc6c2df.png)
+<img src="https://user-images.githubusercontent.com/74843139/192751015-62e0a246-b403-44fc-a07e-f638ebc6c2df.png" width=550>
 
-![image](https://user-images.githubusercontent.com/74843139/192751685-362f781e-ee10-45ab-9dd3-7c592be1aa07.png)
+
+<img src="https://user-images.githubusercontent.com/74843139/192751685-362f781e-ee10-45ab-9dd3-7c592be1aa07.png" width=550>
 https://github.com/NVlabs/instant-ngp
 
 ## Open Nerf Frameworks
@@ -38,7 +38,7 @@ See also https://github.com/3a1b2c3/seeingSpace/wiki/Code-Experiments:-Nerf-fram
 
 ### Pytorch3D
 Has some Nerf features planned
-https://ai.facebook.com/blog/implicitron-a-new-modular-extensible-framework-for-neural-implicit-representations-in-pytorch3d/
+* https://ai.facebook.com/blog/implicitron-a-new-modular-extensible-framework-for-neural-implicit-representations-in-pytorch3d/
 
 * https://pytorch3d.org/
 
@@ -56,7 +56,7 @@ https://ai.facebook.com/blog/implicitron-a-new-modular-extensible-framework-for-
 ### Nerf Studio, 2022
 * Nerfstudio provides a simple API that allows for a simplified end-to-end process of creating, training, and visualizing NeRFs. The library supports an interpretable implementation of NeRFs by modularizing each component.
 * Apache License
-https://docs.nerf.studio/en/latest/index.html
+* https://docs.nerf.studio/en/latest/index.html
 
 ## Known real world uses
 * 
