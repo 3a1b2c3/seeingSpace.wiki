@@ -45,8 +45,8 @@ I love to hear from anybody in the field https://www.linkedin.com/in/katrinschmi
       - [MipNerf supersampling, 2021](#mipnerf-supersampling--2021)
       - [Semantic-Aware Implicit Neural Audio-Driven Video Portrait Generation,(NeRF), 2022](#semantic-aware-implicit-neural-audio-driven-video-portrait-generation--nerf---2022)
         * [Learning to Factorize and Relight a City](#learning-to-factorize-and-relight-a-city)
-  * [Generative Nerfs](#generative-nerfs)
-    + [DreamFusion, 2022](#dreamfusion--2022)
+    + [Generative Nerfs](#generative-nerfs)
+      - [DreamFusion, 2022](#dreamfusion--2022)
     + [Nerf methods in comparison](#nerf-methods-in-comparison)
           + [Combining LIDAR and radiance fields](#combining-lidar-and-radiance-fields)
         * [Deformable/Animation](#deformable-animation)
@@ -551,8 +551,8 @@ captured repeatedly through time.
 <img src="https://user-images.githubusercontent.com/74843139/137584537-473c169d-bfeb-4f8e-a6ef-a5b80d7e71f1.png" width=500><img src="https://user-images.githubusercontent.com/74843139/137585106-e23fda39-222b-45ae-a3e0-f6bf6b5e6ef0.png" width=500>
  
 
- ## Generative Nerfs
-### DreamFusion, 2022
+### Generative Nerfs
+#### DreamFusion, 2022
 Text-to-3D using 2D Diffusion https://dreamfusion3d.github.io/ via Nerf
 
 
