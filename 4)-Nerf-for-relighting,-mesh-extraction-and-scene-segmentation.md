@@ -121,4 +121,5 @@ project page: https://t.co/nT1wciK2Ti
 <img src="(https://user-images.githubusercontent.com/74843139/192761239-77516cc4-d364-4de1-ba91-9e808fdf4699.png" width=500>
 
 
-
+### IntrinsicNeRF:Learning Intrinsic Neural Radiance Fields for Editable Novel View Synthesis, 2022
+https://zju3dv.github.io/intrinsic_nerf/
