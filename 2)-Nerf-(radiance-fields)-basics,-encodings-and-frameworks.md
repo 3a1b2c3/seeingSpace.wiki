@@ -23,6 +23,8 @@ https://www.matthewtancik.com/nerf
 
 ## Speed optimizations
 ### Encodings
+![image](https://user-images.githubusercontent.com/74843139/194294276-a4f192b2-5e5f-4760-ae84-d2a0dd4588d4.png)
+
 #### Hash encoding
 ![image](https://user-images.githubusercontent.com/74843139/192751015-62e0a246-b403-44fc-a07e-f638ebc6c2df.png)
 
