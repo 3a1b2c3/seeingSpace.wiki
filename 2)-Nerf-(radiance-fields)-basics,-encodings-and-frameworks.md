@@ -20,6 +20,17 @@ Representing Scenes as Neural Radiance Fields for View Synthesis
 The original NERf paper
 https://www.matthewtancik.com/nerf
 
+
+
+ ###### Instant Neural Graphics Primitives
+See also https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu
+
+Implementation of four neural graphics primitives, being neural radiance fields (NeRF), signed distance functions (SDFs), neural images, and neural volumes. In each case, we train and render a MLP with multiresolution hash input encoding using the tiny-cuda-nn framework.
+
+https://github.com/NVlabs/instant-ngp/raw/master/docs/assets_readme/fox.gif
+
+
+
 ## Speed optimizations
 ### Encodings
 The term peak signal-to-noise ratio (PSNR) is an expression for the ratio between the maximum possible value (power) of a signal and the power of distorting noise that affects the quality of its representation
