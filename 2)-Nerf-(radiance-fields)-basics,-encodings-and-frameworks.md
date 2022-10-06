@@ -17,16 +17,14 @@
 
 
 ## Nerf Basics, 2020
+#### The original NERf paper, 2020
+https://www.matthewtancik.com/nerf
 Representing Scenes as Neural Radiance Fields for View Synthesis
 
 ![image](https://user-images.githubusercontent.com/74843139/192733599-093181d7-4bbb-4d68-8b92-a50b0605f87c.png)
 
-* **Camera calibration** is often assumed to be prerequisite, while in practice, this information is rarely accessible, and requires to be pre-computed with conventional techniques, such as Structure form motion (SfM). 
-* a common frame work is https://colmap.github.io/
-
-#### The original NERf paper, 2020
-https://www.matthewtancik.com/nerf
-
+* **Camera calibration** is often assumed to be a prerequisite, while in practice, this information is rarely accessible, and requires to be pre-computed with conventional techniques, such as  **Structure form motion (SfM) **. 
+* A common SfM frame work is Colmap https://colmap.github.io/
 
 
 #### Instant Neural Graphics Primitives, 2022
