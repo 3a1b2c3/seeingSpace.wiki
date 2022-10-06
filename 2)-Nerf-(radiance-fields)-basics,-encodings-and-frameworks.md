@@ -54,6 +54,8 @@ https://ai.facebook.com/blog/implicitron-a-new-modular-extensible-framework-for-
 * https://kakaobrain.github.io/NeRF-Factory/
 
 ### Nerf Studio, 2022
+* Nerfstudio provides a simple API that allows for a simplified end-to-end process of creating, training, and visualizing NeRFs. The library supports an interpretable implementation of NeRFs by modularizing each component.
+* Apache License
 https://docs.nerf.studio/en/latest/index.html
 
 ## Known real world uses
