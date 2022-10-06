@@ -8,5 +8,14 @@ Harriet was a Galápagos tortoise collected by Charles Darwin during his 1835 vi
 
 https://github.com/NVIDIAGameWorks/kaolin-wisp
 
+
 ![image](https://user-images.githubusercontent.com/74843139/190394732-bb6d13e2-0718-410f-ba16-06a4e56b0532.png)
 ![image](https://user-images.githubusercontent.com/74843139/190400273-82584690-f7eb-4992-8cca-b893ebf31de7.png)
+
+## Existing work
+#### Mixed scene representations for neural rendering, 2019
+ Mixture of Volumetric Primitives for Efficient Neural Rendering
+
+<img src="https://user-images.githubusercontent.com/74843139/149234718-060cb5b1-d086-4d00-b2e9-f3492245ffa9.png" width=400>
+
+Source: https://arxiv.org/pdf/2103.01954.pdf
