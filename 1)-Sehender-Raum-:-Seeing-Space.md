@@ -7,7 +7,6 @@ With neural rendering computer graphics and vision might be heading for its "Cha
 
 I love to hear from anybody in the field https://www.linkedin.com/in/katrinschmid/
    
-  * [Notes about capturing, rendering and digitally reconstruction the world](#notes-about-capturing--rendering-and-digitally-reconstruction-the-world)
 - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
@@ -46,11 +45,12 @@ I love to hear from anybody in the field https://www.linkedin.com/in/katrinschmi
       - [MipNerf supersampling, 2021](#mipnerf-supersampling--2021)
       - [Semantic-Aware Implicit Neural Audio-Driven Video Portrait Generation,(NeRF), 2022](#semantic-aware-implicit-neural-audio-driven-video-portrait-generation--nerf---2022)
         * [Learning to Factorize and Relight a City](#learning-to-factorize-and-relight-a-city)
+  * [Generative Nerfs](#generative-nerfs)
+    + [DreamFusion, 2022](#dreamfusion--2022)
     + [Nerf methods in comparison](#nerf-methods-in-comparison)
           + [Combining LIDAR and radiance fields](#combining-lidar-and-radiance-fields)
         * [Deformable/Animation](#deformable-animation)
         * [Open problems / research topics](#open-problems---research-topics)
-  * [Generative Nerfs](#generative-nerfs)
 - [Conclusion](#conclusion)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
