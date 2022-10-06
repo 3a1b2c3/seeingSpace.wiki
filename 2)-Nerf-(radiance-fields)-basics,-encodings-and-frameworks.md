@@ -32,8 +32,12 @@ https://www.matthewtancik.com/nerf
 https://github.com/NVlabs/instant-ngp
 
 ## Open Nerf Frameworks
+
+
 ### Kaolin Wisp: A PyTorch Library and Engine for Neural Fields Research, 2022
 * https://github.com/NVIDIAGameWorks/kaolin-wisp
+No marching cubes. Nerf is generally not great at explicit surface reconstruction, it is light in space. Marching cubes is low quality. Not included in kaolin wisp anyways. I would go with nvdiffrec if a textured model is your goal.
+
 See also https://github.com/3a1b2c3/seeingSpace/wiki/Code-Experiments:-Nerf-frameworks
 
 ### Pytorch3D
