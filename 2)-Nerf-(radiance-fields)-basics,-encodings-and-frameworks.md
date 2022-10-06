@@ -22,6 +22,7 @@ https://www.matthewtancik.com/nerf
 
 ## Speed optimizations
 ### Encodings
+The term peak signal-to-noise ratio (PSNR) is an expression for the ratio between the maximum possible value (power) of a signal and the power of distorting noise that affects the quality of its representation
 ![image](https://user-images.githubusercontent.com/74843139/194294276-a4f192b2-5e5f-4760-ae84-d2a0dd4588d4.png)
 
 #### Hash encoding
