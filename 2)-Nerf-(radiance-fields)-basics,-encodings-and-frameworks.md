@@ -6,7 +6,10 @@
   * [Kaolin Wisp: A PyTorch Library and Engine for Neural Fields Research, 2022](#kaolin-wisp--a-pytorch-library-and-engine-for-neural-fields-research--2022)
   * [Pytorch3D](#pytorch3d)
   * [Nerf Factory, 2022](#nerf-factory--2022)
+  * [Nerf Studio, 2022](#nerf-studio--2022)
 - [Real world uses](#real-world-uses)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
