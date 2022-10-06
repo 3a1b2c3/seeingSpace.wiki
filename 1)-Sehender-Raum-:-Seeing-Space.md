@@ -7,6 +7,7 @@ With neural rendering computer graphics and vision might be heading for its "Cha
 
 I love to hear from anybody in the field https://www.linkedin.com/in/katrinschmid/
    
+  * [Notes about capturing, rendering and digitally reconstruction the world](#notes-about-capturing--rendering-and-digitally-reconstruction-the-world)
 - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
@@ -27,9 +28,6 @@ I love to hear from anybody in the field https://www.linkedin.com/in/katrinschmi
         * [PlenOctrees For Real-time Rendering of Neural Radiance Fields, 2021, NeRF-SH](#plenoctrees-for-real-time-rendering-of-neural-radiance-fields--2021--nerf-sh)
         * [Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">](#plenoxels--radiance-fields-without-neural-networks--2021-a-name--plenoxel--)
         * [Point-NeRF: Point-based Neural Radiance Fields, 2022](#point-nerf--point-based-neural-radiance-fields--2022)
-        * [Mixed scene representations for neural rendering, 2019](#mixed-scene-representations-for-neural-rendering--2019)
-          + [Instant Neural Graphics Primitives](#instant-neural-graphics-primitives)
-      - [Compression](#compression)
     + [Novel (virtual) 2D view synthesis from plenoptic samples](#novel--virtual--2d-view-synthesis-from-plenoptic-samples)
       - [3d scene reconstruction and inverse and differential rendering](#3d-scene-reconstruction-and-inverse-and-differential-rendering)
         * [Inverse rendering and differential rendering: explicitly reconstructing the scene](#inverse-rendering-and-differential-rendering--explicitly-reconstructing-the-scene)
