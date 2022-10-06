@@ -551,7 +551,10 @@ captured repeatedly through time.
 <img src="https://user-images.githubusercontent.com/74843139/137584537-473c169d-bfeb-4f8e-a6ef-a5b80d7e71f1.png" width=500><img src="https://user-images.githubusercontent.com/74843139/137585106-e23fda39-222b-45ae-a3e0-f6bf6b5e6ef0.png" width=500>
  
 
- 
+ ## Generative Nerfs
+### DreamFusion, 2022
+Text-to-3D using 2D Diffusion https://dreamfusion3d.github.io/ via Nerf
+
 
 ###  Nerf methods in comparison
 <img src="https://user-images.githubusercontent.com/74843139/141678579-c914e43a-b5f7-48a8-b1ea-bd3e35b8e871.png" width=300>
@@ -597,8 +600,6 @@ https://github.com/3a1b2c3/seeingSpace/wiki/Related-fields-(Photogrametry,-LIDAR
 https://github.com/3a1b2c3/seeingSpace/wiki/Important-concepts
 https://github.com/3a1b2c3/seeingSpace/wiki/Recommended-resources-and-reading
 
-## Generative Nerfs
-DreamFusion: Text-to-3D using 2D Diffusion https://dreamfusion3d.github.io/ via Nerf 
 
 # Conclusion
  Over the past year (2020), we’ve learned how to make the rendering process differentiable, and turn it into a deep learning module. This sparks the imagination, because the deep learning motto is: “If it’s differentiable, we can learn through it”. If we know how to differentially go from 3D to 2D, it means we can use deep learning and backpropagation to go back from 2D to 3D as well.
