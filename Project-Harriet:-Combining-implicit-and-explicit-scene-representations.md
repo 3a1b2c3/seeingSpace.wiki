@@ -1,4 +1,9 @@
 Starting a larger nerf coding project **combining implicit and explicit scene representations**. Will keep some notes here
+- [Concepts](#concepts)
+- [Existing work](#existing-work)
+    + [Mixed scene representations for neural rendering, 2019](#mixed-scene-representations-for-neural-rendering--2019)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 Harriet was a Galápagos tortoise collected by Charles Darwin during his 1835 visit to the Galápagos Islands as part of his round-the-world survey expedition who had an estimated age of 175 years at the time of her death in Australia. 
 
