@@ -4,15 +4,16 @@
     + [Neural PIL, 2022](#neural-pil--2022)
     + [NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination, 2021](#nerfactor--neural-factorization-of-shape-and-reflectance-under-an-unknown-illumination--2021)
     + [PhySG: Inverse Rendering with Spherical Gaussians for Physics-based Material Editing and Relighting, 2021](#physg--inverse-rendering-with-spherical-gaussians-for-physics-based-material-editing-and-relighting--2021)
-    + [DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer, 2021](#dib-r----learning-to-predict-lighting-and-material-with-a-hybrid-differentiable-renderer--2021)
+    + [NVIDIA DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer, 2021](#nvidia-dib-r----learning-to-predict-lighting-and-material-with-a-hybrid-differentiable-renderer--2021)
     + [Global illumination, 2022](#global-illumination--2022)
       - [Neural Radiance Transfer Fields for Relightable Novel-view Synthesis with Global Illumination, 2022](#neural-radiance-transfer-fields-for-relightable-novel-view-synthesis-with-global-illumination--2022)
     + [Efficient and Differentiable Shadow Computation for Inverse Problems, 2022](#efficient-and-differentiable-shadow-computation-for-inverse-problems--2022)
     + [Other](#other)
   * [Comparison of methods for inverse scene lighting](#comparison-of-methods-for-inverse-scene-lighting)
   * [Full scene de-compositing](#full-scene-de-compositing)
-    + [Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022](#nvdiffrast---modular-primitives-for-high-performance-differentiable-rendering--2022)
+    + [NVIDIA Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022](#nvidia-nvdiffrast---modular-primitives-for-high-performance-differentiable-rendering--2022)
     + [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections--2022)
+    + [IntrinsicNeRF: Learning Intrinsic Neural Radiance Fields for Editable Novel View Synthesis, 2022](#intrinsicnerf--learning-intrinsic-neural-radiance-fields-for-editable-novel-view-synthesis--2022)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
