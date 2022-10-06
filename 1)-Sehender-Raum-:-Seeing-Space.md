@@ -326,24 +326,6 @@ Volumetric neural rendering methods like NeRF generate high-quality view synthes
 
 https://arxiv.org/abs/2201.08845
 
-
- ##### Mixed scene representations for neural rendering, 2019
- Mixture of Volumetric Primitives for Efficient Neural Rendering
-
-<img src="https://user-images.githubusercontent.com/74843139/149234718-060cb5b1-d086-4d00-b2e9-f3492245ffa9.png" width=400>
-
-Source: https://arxiv.org/pdf/2103.01954.pdf
-
- ###### Instant Neural Graphics Primitives
-See also https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu
-
-Implementation of four neural graphics primitives, being neural radiance fields (NeRF), signed distance functions (SDFs), neural images, and neural volumes. In each case, we train and render a MLP with multiresolution hash input encoding using the tiny-cuda-nn framework.
-
-https://github.com/NVlabs/instant-ngp/raw/master/docs/assets_readme/fox.gif
-
-
- #### Compression
- TODO
  
 ### Novel (virtual) 2D view synthesis from plenoptic samples 
  
@@ -368,9 +350,9 @@ The Volume rendering technique known as **ray marching**<a name="raymarching">. 
 
 <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
  
-Light field rendering pushes the latter strategy to an extreme by using dense structured sampling of the lightfield to make re-construction guarantees independent of specific scene geometry. Most image based renering algorithms are designed to model static appearance, DeepMPI (Deep Multiplane Images), which further captures viewing condition dependent appearance. 
+Light field rendering pushes the latter strategy to an extreme by using dense structured sampling of the lightfield to make re-construction guarantees independent of specific scene geometry. Most image based rendering algorithms are designed to model static appearance, DeepMPI (Deep Multiplane Images), which further captures viewing condition dependent appearance. 
 
- **Camera calibration** is often assumed to be prerequisite, while in practise, this information is rarely accessible, and requires to be pre-computed with conventional techniques, such as SfM.
+
  
 #### 3d scene reconstruction and inverse and differential rendering 
 ##### Inverse rendering and differential rendering: explicitly reconstructing the scene
