@@ -52,7 +52,9 @@ https://github.com/NVlabs/instant-ngp
 
 ### Kaolin Wisp: A PyTorch Library and Engine for Neural Fields Research, 2022
 * https://github.com/NVIDIAGameWorks/kaolin-wisp
+* Nice gui,CUDA accelerated
 * All non-commercial use permitted 
+* SDF and nerf
 No marching cubes. Nerf is generally not great at explicit surface reconstruction, it is light in space. Marching cubes is low quality. Not included in kaolin wisp anyways. I would go with [nvdiffrec](https://github.com/NVlabs/nvdiffrec) if a textured model is your goal.
 
 See also https://github.com/3a1b2c3/seeingSpace/wiki/Code-Experiments:-Nerf-frameworks
@@ -65,13 +67,13 @@ Has some Nerf features planned
 
 ### Nerf Factory, 2022
 * Apache licensed [NeRF](https://kakaobrain.github.io/NeRF-Factory/docs/performance/nerf/)
-[NeRF++](https://kakaobrain.github.io/NeRF-Factory/docs/performance/nerfpp/)
-[DVGO](https://kakaobrain.github.io/NeRF-Factory/docs/performance/dvgo/)
-[Plenoxels](https://kakaobrain.github.io/NeRF-Factory/docs/performance/plenoxel/)
-[Mip-NeRF](https://kakaobrain.github.io/NeRF-Factory/docs/performance/mipnerf/)
-[Mip-NeRF 360](https://kakaobrain.github.io/NeRF-Factory/docs/performance/mipnerf360/)
-[Ref-NeRF](https://kakaobrain.github.io/NeRF-Factory/docs/performance/refnerf/)
-* including Plenoxels
+*[NeRF++](https://kakaobrain.github.io/NeRF-Factory/docs/performance/nerfpp/)
+*[DVGO](https://kakaobrain.github.io/NeRF-Factory/docs/performance/dvgo/)
+*[Plenoxels](https://kakaobrain.github.io/NeRF-Factory/docs/performance/plenoxel/)
+*[Mip-NeRF](https://kakaobrain.github.io/NeRF-Factory/docs/performance/mipnerf/)
+*[Mip-NeRF 360](https://kakaobrain.github.io/NeRF-Factory/docs/performance/mipnerf360/)
+*[Ref-NeRF](https://kakaobrain.github.io/NeRF-Factory/docs/performance/refnerf/)
+
 * https://kakaobrain.github.io/NeRF-Factory/
 
 ### Nerf Studio, 2022
@@ -84,7 +86,7 @@ Has some Nerf features planned
 * Instant NGP: Instant Neural Graphics Primitives with a Multiresolution Hash Encoding
 * Mipnerf: A Multiscale Representation for Anti-Aliasing Neural Radiance Fields
 * NerfW: Neural Radiance Fields for Unconstrained Photo Collections
-* Semantic NeRF: In-Place Scene Labelling and Understanding with Implicit Scene Representation
+* Semantic NeRF: In-Place Scene Labeling and Understanding with Implicit Scene Representation
 
 * https://docs.nerf.studio/en/latest/index.html
 
