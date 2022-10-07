@@ -20,7 +20,7 @@
 https://www.matthewtancik.com/nerf
 Representing Scenes as Neural Radiance Fields for View Synthesis
 
-    https://www.youtube.com/watch?v=nCpGStnayHk Two Minute Papers explonation
+    https://www.youtube.com/watch?v=nCpGStnayHk Two Minute Papers explanation
 
 Represent a static scene as a continuous 5D function that outputs the radiance emitted in each direction (theta, phi) at each point (x; y; z) in space, and a density at each point which acts like a differential opacity controlling how much radiance is accumulated by a ray passing through (x; y; z).
 
