@@ -80,6 +80,14 @@ Has some Nerf features planned
 * Uses tiny cuda nn for fast MLPs in nerfacto, which uses CUDA under the hood. For our instant-ngp implementation, uses  nerfacc which also had CUDA
 
 * Apache License
+Nerfacto: our de facto NeRF method combines modules focused on quality with modules focused on faster rendering. Nerfstudio easily lets us experiment with the best of both worlds!
+
+*NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis
+* Instant NGP: Instant Neural Graphics Primitives with a Multiresolution Hash Encoding
+* Mipnerf: A Multiscale Representation for Anti-Aliasing Neural Radiance Fields
+* NerfW: Neural Radiance Fields for Unconstrained Photo Collections
+* Semantic NeRF: In-Place Scene Labelling and Understanding with Implicit Scene Representation
+
 * https://docs.nerf.studio/en/latest/index.html
 
 ## Known real world uses
