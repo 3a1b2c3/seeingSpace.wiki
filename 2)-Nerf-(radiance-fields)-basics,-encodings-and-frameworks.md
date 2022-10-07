@@ -20,6 +20,17 @@
 https://www.matthewtancik.com/nerf
 Representing Scenes as Neural Radiance Fields for View Synthesis
 
+    https://www.youtube.com/watch?v=nCpGStnayHk Two Minute Papers explonation
+
+Represent a static scene as a continuous 5D function that outputs the radiance emitted in each direction (theta, phi) at each point (x; y; z) in space, and a density at each point which acts like a differential opacity controlling how much radiance is accumulated by a ray passing through (x; y; z).
+
+Uses regressing from a single 5D coordinate (x; y; z; theta, phi) to a single volume density and view-dependent RGB color.
+
+NeRF uses a differentiable volume rendering formula to train a coordinate-based multilayer perceptron (MLP) to directly predict color and opacity from 3D position and 2D viewing direction. It is a recent and popular volumetric rendering technique to generate images is Neural Radiance Fields (NeRF) due to its exceptional simplicity and performance for synthesising high-quality images of complex real-world scenes.
+
+The key idea in NeRF is to represent the entire volume space with a continuous function, parameterised by a multi-layer perceptron (MLP), bypassing the need to discretise the space into voxel grids, which usually suffers from resolution constraints. It allows real-time synthesis of photorealistic new views.
+
+NeRF is good with complex geometries and deals with occlusion well.
 ![image](https://user-images.githubusercontent.com/74843139/192733599-093181d7-4bbb-4d68-8b92-a50b0605f87c.png)
 
 * **Camera calibration** is often assumed to be a prerequisite, while in practice, this information is rarely accessible, and requires to be pre-computed with conventional techniques, such as  **Structure form motion (SfM) **. 
