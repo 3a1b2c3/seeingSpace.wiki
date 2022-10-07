@@ -380,52 +380,8 @@ Also called **Differentiable Rendering** it promises to close the loop between c
 
 ##### Neural Radiance Fields (NeRF)<a name="nerf"> rendering: Representing Scenes as Neural Radiance Fields, published 2020 Mildenhall
 * https://www.youtube.com/watch?v=nCpGStnayHk Two Minute Papers explonation
+<a href="https://github.com/3a1b2c3/seeingSpace/wiki/2)-Nerf-(radiance-fields)-basics,-encodings-and-frameworks">2) Nerf (radiance fields) basics and encodings</a>
 
-Represent a static scene as a continuous 5D function that outputs the
-radiance emitted in each direction (theta, phi) at each point (x; y; z) in space, and a
-density at each point which acts like a differential opacity controlling how much
-radiance is accumulated by a ray passing through (x; y; z).
-
-Uses regressing from a single 5D coordinate (x; y; z; theta, phi) to a single volume density
-and view-dependent RGB color.
-
-NeRF  uses a **differentiable volume rendering** formula to train a coordinate-based multilayer perceptron (MLP)<a name="mlp"> to directly predict color and opacity from 3D position and 2D viewing direction.
-It is a recent and popular **volumetric rendering technique** to generate images is Neural Radiance Fields (NeRF) due to its exceptional simplicity and performance for synthesising high-quality images of complex real-world scenes. 
- 
-The key idea in NeRF is to represent the entire volume space with a continuous function, parameterised by a **multi-layer perceptron (MLP)**, bypassing the need to discretise the space into voxel grids, which usually suffers from resolution constraints.
-It allows real-time synthesis of photorealistic new views.
- 
-NeRF is good with complex geometries and deals with occlusion well.
-
-<img src="https://user-images.githubusercontent.com/74843139/137442095-16fac449-f819-4852-b749-16185cdec895.png" width=300><img src="https://user-images.githubusercontent.com/74843139/135739158-186170f4-ad7f-4734-aceb-24a7db7c02dd.png" width=400> <img src="https://user-images.githubusercontent.com/74843139/137458615-ca69a159-670f-474f-ae14-2171ec577898.png" width=400>
-
- <small><i>Source: Advances in Neural Rendering, 2021, ttps://www.neuralrender.com/</i></small>
-
-<img src="https://user-images.githubusercontent.com/74843139/137470543-bb2af13d-b18d-49cf-bc2d-a0cdd88941a9.png" width=400><img src="ttps://user-images.githubusercontent.com/74843139/137576118-dcc2167e-5809-4099-83b2-07abf1f39d61.png" width=400>
-
- <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
-
-**Neural volume rendering** refers to methods that generate images or video by tracing a ray into the scene and taking an integral of some sort over the length of the ray. Typically a neural network like a multi-layer perceptron (MLP) encodes a function from the 3D coordinates on the ray to quantities like **density and color**, which are integrated to yield an image. One of the reasons NeRF is able to render with great detail is because it encodes a 3D point and associated view direction on a ray using **periodic activation functions, i.e., Fourier Features**. 
- 
-The impact of the NeRF paper lies in its brutal simplicity: just an MLP taking in a 5D coordinate and outputting density and color yields photoreastic results.
-The inital model had limitions: Training and rendering is slow and it can only represent static scenes. It “bakes in” lighting. A trained NeRF representation does not generalize to other scenes or objects. All of these problems have since developed further, there are even realtime nerfs now.  
-A good overview can be found in "NeRF Explosion 2020", https://dellaert.github.io/NeRF.
- 
-https://user-images.githubusercontent.com/74843139/135747420-4d91bc80-2893-44a4-8d32-16bf7024b4f2.mp4
- 
-<img src="https://user-images.githubusercontent.com/74843139/137474885-432d596d-3820-4932-854e-61652dfae9a2.png" width=400><img src="https://user-images.githubusercontent.com/74843139/137718556-57c12830-74a9-447e-adec-c65624cd21d0.png" width=400>
- 
-<small><i>https://dellaert.github.io/NeRF/</i></small>
- <small><i>Source: https://towardsdatascience.com/nerf-and-what-happens-when-graphics-becomes-differentiable-88a617561b5d</i></small>
- 
- A deeper integration of graphics knowledge into the network is possible based
-on differentiable graphics modules. Such a differentiable module
-can for example implement a complete computer graphics renderer, a 3D rotation, or an illumination model. Such components add a physically
-inspired inductive bias to the network, while still allowing
-for end-to-end training via backpropagation. This can be used to
-analytically enforce a truth about the world in the network structure,
-frees up network capacity, and leads to better generalization,
-especially if only limited training data is available.
 
 <img src="https://user-images.githubusercontent.com/74843139/137445499-1d2f3bae-9aab-46b5-81c2-9f4c4d3fa9e3.png" width=400>
 
