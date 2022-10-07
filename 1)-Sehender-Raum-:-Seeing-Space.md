@@ -189,6 +189,7 @@ While **special cameras and cameras arrangements** have been build to capture li
  
 
 #### Implicit neural scene representations
+<a href="https://github.com/3a1b2c3/seeingSpace/wiki/2)-Nerf-(radiance-fields)-basics,-encodings-and-frameworks"> See also 2) Nerf (radiance fields) basics, encodings and frameworks</a>
 
  <img src="https://user-images.githubusercontent.com/74843139/137575482-6c542c8d-e4d0-43f9-8638-9bcf58b58ee8.png" width=600>
 
