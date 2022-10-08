@@ -50,7 +50,7 @@ A deeper integration of graphics knowledge into the network is possible based on
 
 Source: Advances in Neural Rendering, https://www.neuralrender.com/
 
-#### Instant Neural Graphics Primitives, 2022
+#### Instant Neural Graphics Primitives (NGP), 2022
 Speed up interactive nerf generation to almost realtime by using CUDA and Hash encoding (described below) making it accessible to a wider audience.
 Implementation of four neural graphics primitives, being neural radiance fields (NeRF), signed distance functions (SDFs), neural images, and neural volumes. In each case, we train and render a MLP with multiresolution hash input encoding using the tiny-cuda-nn framework.
 
@@ -118,6 +118,9 @@ Has some Nerf features planned
 
 * Apache License
 * Nerfacto: our de facto NeRF method combines modules focused on quality with modules focused on faster rendering. Nerfstudio easily lets us experiment with the best of both worlds!
+The `nerfacto` method has two main differences compared to `NGP`, it contracts an unbounded scene into a bounded region (this makes far objects shaper) and is uses a neural network to predict where object surfaces are (NGP stores and occupancy voxel grid)
+![image](https://user-images.githubusercontent.com/74843139/194696448-9a93646a-d619-4022-951d-2b374b8c851f.png)
+
 * NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis
 * Instant NGP: Instant Neural Graphics Primitives with a Multiresolution Hash Encoding
 * Mipnerf: A Multiscale Representation for Anti-Aliasing Neural Radiance Fields
