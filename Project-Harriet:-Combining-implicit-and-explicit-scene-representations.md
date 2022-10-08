@@ -5,12 +5,12 @@ Starting a larger nerf coding project **combining implicit and explicit scene re
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-Harriet was a Galápagos tortoise collected by Charles Darwin during his 1835 visit to the Galápagos Islands as part of his round-the-world survey expedition who had an estimated age of 175 years at the time of her death in Australia. 
+**Harriet was a Galápagos tortoise)** collected by Charles Darwin during his 1835 visit to the Galápagos Islands as part of his round-the-world survey expedition who had an estimated age of 175 years at the time of her death in Australia. 
 
 ![image](https://user-images.githubusercontent.com/74843139/190386080-684d65b1-4572-4680-bb88-bcef444470c4.png)
 
 ## Concepts
-
+https://github.com/3a1b2c3/seeingSpace/wiki/Code-Experiments:-Nerf-frameworks
 https://github.com/NVIDIAGameWorks/kaolin-wisp
 
 
