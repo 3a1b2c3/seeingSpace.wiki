@@ -1,3 +1,10 @@
+- [Instant ngp, nvdiffrec and Kaolin wisp library](#instant-ngp--nvdiffrec-and-kaolin-wisp-library)
+  * [Kaolin wisp library on windows](#kaolin-wisp-library-on-windows)
+- [nvdiffrec: mesh and light reconstruction from images](#nvdiffrec--mesh-and-light-reconstruction-from-images)
+  * [Recovering env maps from unmasked input](#recovering-env-maps-from-unmasked-input)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 ## Instant ngp, nvdiffrec and Kaolin wisp library
 ### Kaolin wisp library on windows
 
