@@ -407,9 +407,6 @@ https://www.pexels.com/video/drone-shot-of-forest-856478/
     Decode the composited features into a single specular color per pixel using a tiny (2 layers, 16 channels) MLP
     Add the diffuse and specular color components to compute the final RGB color
 
-### First framework NVIDIA Kaolin wisp
-My Windows port
-https://github.com/3a1b2c3/kaolin-wisp-Windows/graphs/traffic
 
 ### Dynamic [TiNeuVox in Colab](https://github.com/3a1b2c3/seeingSpace/tree/main/TiNeuVox)
 https://github.com/hustvl/TiNeuVox
