@@ -24,3 +24,7 @@ https://github.com/NVIDIAGameWorks/kaolin-wisp
 <img src="https://user-images.githubusercontent.com/74843139/149234718-060cb5b1-d086-4d00-b2e9-f3492245ffa9.png" width=400>
 
 Source: https://arxiv.org/pdf/2103.01954.pdf
+* https://nv-tlabs.github.io/nglod/
+Neural Geometric Level of Detail:
+Real-time Rendering with Implicit 3D Shapes
+![image](https://user-images.githubusercontent.com/74843139/194697687-76cb515f-9d25-4702-96de-8796dcaf040e.png)
