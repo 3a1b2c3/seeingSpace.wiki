@@ -78,6 +78,7 @@ A point in the scene is imaged by measuring the **emitted and reflected light** 
 Inverse graphics attempts to take **sensor data** and **infer 3D geometry, illumination, materials, and motions** such that a graphics renderer could realistically reproduce the observed scene. Renderers, however, are designed to solve the forward process of image synthesis. To go in the other direction, we propose an approximate differentiable renderer (DR) that explicitly models the relationship between changes in model parameters and image observations.
 Differentiable rendering enables optimization of 3D object properties like the geometry of a mesh. Unlike traditional rendering, differentiable rendering can backpropagate gradients from image space to 3D geometry.
 * https://github.com/weihaox/awesome-neural-rendering
+* https://sites.google.com/princeton.edu/neural-optics/
 
 <img src="https://user-images.githubusercontent.com/74843139/139812431-9a4b8e20-76e8-41bd-a919-d0c425ec1d80.png" width=450><img src="https://user-images.githubusercontent.com/74843139/138063471-bee20562-8233-4492-8ee5-1a4327ac70f2.png" width=450><img src="https://user-images.githubusercontent.com/74843139/138079918-bc47baac-e49a-48d5-8dbe-558a357d3ef2.png" width=450>
  
