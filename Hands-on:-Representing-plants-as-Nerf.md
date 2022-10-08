@@ -8,7 +8,7 @@
 ### Tree and drones
 
 ### Tree capture challenges
-* Wind moves leaves
+* Wind moves leaves, so they look blurry
 * Dense leaves hide branches, leaves tend to look blurry
 ![image](https://user-images.githubusercontent.com/74843139/190414855-ea1339b6-3d83-4967-aeee-aae8b11a128e.png)
 * Shadows, High contrast, not easy to shot drone HDR
