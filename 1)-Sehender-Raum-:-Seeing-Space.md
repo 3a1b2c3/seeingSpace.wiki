@@ -125,7 +125,7 @@ While the rendering equation is a useful model for computer graphics some proble
 <img src="https://user-images.githubusercontent.com/74843139/189884774-1e50024f-3ece-4f04-8260-ea6f89b8ba26.png" width=400><img src="https://user-images.githubusercontent.com/74843139/134789523-accc48f7-988b-472f-8fbb-2dc7524a295a.png" width=550>
 <small><i>Source: https://en.wikipedia.org/wiki/Compound_eye, Rendering for Data Driven Computational Imaging, Tristan Swedish</i></small>
 
- 
+
 The plenoptic function describes the **degrees of freedom of a light ray with the parameters**: Irradiance, position, wavelength, time, angle, phase, polarization, and bounce. 
 
 <img src="https://user-images.githubusercontent.com/74843139/189881855-5e21e426-e677-4e28-bf7d-92fa7ac187e6.png" width=400><img src="https://user-images.githubusercontent.com/74843139/135750276-9117a3c0-1736-44c2-85d5-697a02a38cbc.png" width=200><img src="https://user-images.githubusercontent.com/74843139/135749914-1c2b8ff7-7e18-4146-ab1a-b2accc62c4c2.png" width=200>
@@ -139,7 +139,8 @@ Light has the properties of waves. Like ocean waves, light waves have crests and
 * **Polarization** and **Bounce** are often omitted for simplicity
 * The full equation is also **time dependent**.
 
-
+* A 1800 century analogous version of this idea https://hackaday.com/2022/10/02/in-a-way-3d-scanning-is-over-a-century-old/
+ 
 
 ## Static 5D and 4D Lightfields: capture and rendering (Gabriel Lippmann, 1908)
 Light-field capture was first proposed in 1908 by Nobel laureate physicist [Gabriel Lippmann](https://en.wikipedia.org/wiki/Gabriel_Lippmann) (who also contributed to early color photography).
