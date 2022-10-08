@@ -141,7 +141,8 @@ Light has the properties of waves. Like ocean waves, light waves have crests and
 
 * A 1800 century analogous version of this idea https://hackaday.com/2022/10/02/in-a-way-3d-scanning-is-over-a-century-old/
 
-<img src="https://user-images.githubusercontent.com/74843139/194728253-6328df50-9f28-4f1a-98c7-fa63d0cf68e4.png" width=450><
+<img src="https://user-images.githubusercontent.com/74843139/194728253-6328df50-9f28-4f1a-98c7-fa63d0cf68e4.png" width=450>
+<img src="https://user-images.githubusercontent.com/74843139/194728560-f87a2426-1440-4a5c-972e-f8b075530fab.png" width=250>
 
 
 ## Static 5D and 4D Lightfields: capture and rendering (Gabriel Lippmann, 1908)
