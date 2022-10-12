@@ -20,7 +20,7 @@
 https://www.matthewtancik.com/nerf
 Representing Scenes as Neural Radiance Fields for View Synthesis
 
-    https://www.youtube.com/watch?v=nCpGStnayHk Two Minute Papers explanation
+* https://www.youtube.com/watch?v=nCpGStnayHk Two Minute Papers explanation
 
 Represent a static scene as a continuous 5D function that outputs the radiance emitted in each direction (theta, phi) at each point (x; y; z) in space, and a density at each point which acts like a differential opacity controlling how much radiance is accumulated by a ray passing through (x; y; z).
 
@@ -56,7 +56,7 @@ Implementation of four neural graphics primitives, being neural radiance fields 
 
 https://github.com/NVlabs/instant-ngp/raw/master/docs/assets_readme/fox.gif
 See also https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu
-
+* Practical tip for capturing https://www.linkedin.com/posts/jonathanstephens_how-to-capture-images-for-3d-reconstruction-activity-6979541705494597632-rlRs
 
 
 ## Speed optimizations
