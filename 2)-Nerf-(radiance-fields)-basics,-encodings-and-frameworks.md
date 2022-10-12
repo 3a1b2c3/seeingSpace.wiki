@@ -94,6 +94,7 @@ https://github.com/NVlabs/instant-ngp
 No marching cubes. Nerf is generally not great at explicit surface reconstruction, it is light in space. Marching cubes is low quality. Not included in kaolin wisp anyways. I would go with [nvdiffrec](https://github.com/NVlabs/nvdiffrec) if a textured model is your goal.
 
 See also https://github.com/3a1b2c3/seeingSpace/wiki/Code-Experiments:-Nerf-frameworks
+![image](https://user-images.githubusercontent.com/74843139/194696448-9a93646a-d619-4022-951d-2b374b8c851f.png)
 
 ### Pytorch3D
 Has some Nerf features planned
@@ -119,7 +120,6 @@ Has some Nerf features planned
 * Apache License
 * Nerfacto: our de facto NeRF method combines modules focused on quality with modules focused on faster rendering. Nerfstudio easily lets us experiment with the best of both worlds!
 The `nerfacto` method has two main differences compared to `NGP`, it contracts an unbounded scene into a bounded region (this makes far objects shaper) and is uses a neural network to predict where object surfaces are (NGP stores and occupancy voxel grid)
-![image](https://user-images.githubusercontent.com/74843139/194696448-9a93646a-d619-4022-951d-2b374b8c851f.png)
 
 * NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis
 * Instant NGP: Instant Neural Graphics Primitives with a Multiresolution Hash Encoding
