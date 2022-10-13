@@ -137,10 +137,12 @@ The `nerfacto` method has two main differences compared to `NGP`, it contracts a
 * immersive view
 
 ### VR
-* https://www.youtube.com/watch?v=hvfV-iGwYX8&t=4400s
+* Meta research https://www.youtube.com/watch?v=hvfV-iGwYX8&t=4400s
 
 ###  Product visualization
 * https://lumalabs.ai/
 
 ### Video conferencing
 * Google project starline https://blog.google/technology/research/project-starline-expands-testing/
+
+![image](https://user-images.githubusercontent.com/74843139/195474099-33598a21-3a3d-455b-b5f0-762a7e68884d.png)
