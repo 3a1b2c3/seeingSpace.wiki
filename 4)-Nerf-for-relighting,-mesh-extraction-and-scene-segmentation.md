@@ -115,7 +115,7 @@ Ours refers to Nvdiffrast here
 ### SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022
 Same authors as Nerd paper above
 
-project page: https://t.co/nT1wciK2Ti
+* project page: https://t.co/nT1wciK2Ti
 
 <img src="https://user-images.githubusercontent.com/74843139/192757410-b21d7390-0b63-4243-9ed0-915f73083879.png" width=500>
 
@@ -123,5 +123,7 @@ project page: https://t.co/nT1wciK2Ti
 
 
 ### IntrinsicNeRF: Learning Intrinsic Neural Radiance Fields for Editable Novel View Synthesis, 2022
-https://zju3dv.github.io/intrinsic_nerf/
+
+* https://zju3dv.github.io/intrinsic_nerf/
+
 <img src="https://user-images.githubusercontent.com/74843139/194207365-9ffe1686-9876-4090-9ca8-37f4e9f9e18e.png" width=500>
