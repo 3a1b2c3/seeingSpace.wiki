@@ -88,7 +88,6 @@ CSE 274 Topics in Computer Graphics, Fall 2021, Prof. Ravi Ramamoorthi https://c
  * NVIDIA https://developer.nvidia.com/blog/?search_posts_filter=neural+rendering&prxvGOjsY=%5BARE5KNSm9G%5D&kXmAuQ=8RvgHyP1AL2l&prxvGOjsY=%5BARE5KNSm9G%5D&kXmAuQ=8RvgHyP1AL2l
  * Snap https://www.zdnet.com/article/how-snap-aims-to-turn-augmented-reality-into-a-monetization-machine
  * Synthesia https://www.fxguide.com/quicktakes/deep-neural-rendering-comes-of-age/
- * https://www.fxguide.com/fxfeatured/pinscreens-advanced-face-ai-neural-rendering/ Pinscreen Avatars
  * https://www.synthesia.io/ Avatars
  * https://techcrunch.com/2021/10/29/luma-seed-round Luma ai
  * https://embodyme.com 
