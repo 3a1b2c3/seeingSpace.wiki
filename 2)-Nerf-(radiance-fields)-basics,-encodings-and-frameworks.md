@@ -1,6 +1,6 @@
 - [Nerf Basics, 2020](#nerf-basics--2020)
     + [The original NERf paper, 2020](#the-original-nerf-paper--2020)
-    + [Instant Neural Graphics Primitives, 2022](#instant-neural-graphics-primitives--2022)
+    + [Instant Neural Graphics Primitives (NGP), 2022](#instant-neural-graphics-primitives--ngp---2022)
 - [Speed optimizations](#speed-optimizations)
   * [Encodings](#encodings)
     + [Hash encoding](#hash-encoding)
@@ -10,9 +10,12 @@
   * [Nerf Factory, 2022](#nerf-factory--2022)
   * [Nerf Studio, 2022](#nerf-studio--2022)
 - [Known real world uses](#known-real-world-uses)
+  * [Mapping https://github.com/3a1b2c3/seeingSpace/wiki/3)-Nerf-for-3d-mapping:-aka-Google-live-view-and-Apple-Fly-around](#mapping-https---githubcom-3a1b2c3-seeingspace-wiki-3--nerf-for-3d-mapping--aka-google-live-view-and-apple-fly-around)
+  * [VR](#vr)
+  * [Product visualization](#product-visualization)
+  * [Video conferencing](#video-conferencing)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 
 
 ## Nerf Basics, 2020
