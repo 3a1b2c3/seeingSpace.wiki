@@ -18,6 +18,8 @@ https://github.com/NVIDIAGameWorks/kaolin-wisp
 ![image](https://user-images.githubusercontent.com/74843139/190400273-82584690-f7eb-4992-8cca-b893ebf31de7.png)
 
 ## Existing work
+https://github.com/3a1b2c3/points2nerf
+
 #### Mixed scene representations for neural rendering, 2019
  Mixture of Volumetric Primitives for Efficient Neural Rendering
 
