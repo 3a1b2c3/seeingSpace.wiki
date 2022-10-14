@@ -136,8 +136,8 @@ The `nerfacto` method has two main differences compared to `NGP`, it contracts a
 https://github.com/kornia/kornia/releases/tag/v0.6.8
 
 ## Known real world uses
-###  Mapping https://github.com/3a1b2c3/seeingSpace/wiki/3)-Nerf-for-3d-mapping:-aka-Google-live-view-and-Apple-Fly-around
-* immersive view
+###  3d Mapping
+* immersive view https://github.com/3a1b2c3/seeingSpace/wiki/3)-Nerf-for-3d-mapping:-aka-Google-live-view-and-Apple-Fly-around
 
 ### VR
 * Meta research https://www.youtube.com/watch?v=hvfV-iGwYX8&t=4400s
@@ -146,6 +146,6 @@ https://github.com/kornia/kornia/releases/tag/v0.6.8
 * https://lumalabs.ai/
 
 ### Video conferencing
-* Google project starline https://blog.google/technology/research/project-starline-expands-testing/
+* Google project Starline https://blog.google/technology/research/project-starline-expands-testing/
 
 ![image](https://user-images.githubusercontent.com/74843139/195474099-33598a21-3a3d-455b-b5f0-762a7e68884d.png)
