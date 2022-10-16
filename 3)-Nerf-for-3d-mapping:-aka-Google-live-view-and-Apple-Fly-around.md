@@ -54,3 +54,6 @@ Instructions:
 https://support.apple.com/en-au/guide/iphone/iph81a3f978/ios
 
 ![image](https://user-images.githubusercontent.com/74843139/188246245-493b40bf-1d5b-48f2-b79c-dbc8600433a4.png)
+
+####  NeRFusion: Fusing Radiance Fields for Large-Scale Scene Reconstruction, 2022
+https://arxiv.org/pdf/2203.11283.pdf
