@@ -57,3 +57,6 @@ https://support.apple.com/en-au/guide/iphone/iph81a3f978/ios
 
 ####  NeRFusion: Fusing Radiance Fields for Large-Scale Scene Reconstruction, 2022
 https://arxiv.org/pdf/2203.11283.pdf
+
+* nerf compositing for avatars 
+https://www.unite.ai/creating-full-body-deepfakes-by-combining-multiple-nerfs/
