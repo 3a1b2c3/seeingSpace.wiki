@@ -1,10 +1,13 @@
 ## Nerf for 3d mapping: Large scale Nerfs
- + [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs 2022](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs-2022)
+- [Nerf for 3d mapping: Large scale Nerfs](#nerf-for-3d-mapping--large-scale-nerfs)
+    + [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs 2022](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs-2022)
   * [Combining multiple Nerfs to a map](#combining-multiple-nerfs-to-a-map)
     + [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
     + [Block-NeRF, 2022](#block-nerf--2022)
     + [Google live view, 2022](#google-live-view--2022)
     + [Apple fly around, 2022](#apple-fly-around--2022)
+    + [NeRFusion: Fusing Radiance Fields for Large-Scale Scene Reconstruction, 2022](#nerfusion--fusing-radiance-fields-for-large-scale-scene-reconstruction--2022)
+  * [nerf compositing for avatars](#nerf-compositing-for-avatars)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -58,5 +61,7 @@ https://support.apple.com/en-au/guide/iphone/iph81a3f978/ios
 ####  NeRFusion: Fusing Radiance Fields for Large-Scale Scene Reconstruction, 2022
 https://arxiv.org/pdf/2203.11283.pdf
 
-* nerf compositing for avatars 
+### nerf compositing for avatars 
 https://www.unite.ai/creating-full-body-deepfakes-by-combining-multiple-nerfs/
+
+![image](https://user-images.githubusercontent.com/74843139/196308291-30b3f21e-e87e-41d7-ba0b-7e8cd6313599.png)
