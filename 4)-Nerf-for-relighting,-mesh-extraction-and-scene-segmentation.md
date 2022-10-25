@@ -127,3 +127,9 @@ Same authors as Nerd paper above
 * https://zju3dv.github.io/intrinsic_nerf/
 
 <img src="https://user-images.githubusercontent.com/74843139/194207365-9ffe1686-9876-4090-9ca8-37f4e9f9e18e.png" width=500>
+
+2022 nvdiffrecmc
+
+
+
+
