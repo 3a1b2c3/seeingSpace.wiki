@@ -4,6 +4,9 @@
   * [Recovering env maps from unmasked input](#recovering-env-maps-from-unmasked-input)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+### Nerf studios
+To build tinycuda on a machine with low ram
+export MAX_JOBS=1 
 
 ## Instant ngp, nvdiffrec and Kaolin wisp library
 ### Kaolin wisp library on windows
