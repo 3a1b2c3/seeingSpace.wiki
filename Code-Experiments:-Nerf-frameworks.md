@@ -7,6 +7,7 @@
 ### Nerf studios
 To build tinycuda on a machine with low ram
 export MAX_JOBS=1 
+Known and unsolved RAM blowout bug building tinyCUDA and cuda 11.3 https://github.com/NVlabs/tiny-cuda-nn/issues/175. I am upgrading to cuda 11.6 again
 
 ## Instant ngp, nvdiffrec and Kaolin wisp library
 ### Kaolin wisp library on windows
