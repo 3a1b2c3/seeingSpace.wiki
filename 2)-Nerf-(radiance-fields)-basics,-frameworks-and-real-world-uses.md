@@ -51,6 +51,8 @@ https://dellaert.github.io/NeRF/ Source: https://towardsdatascience.com/nerf-and
 
 A deeper integration of graphics knowledge into the network is possible based on differentiable graphics modules. Such a differentiable module can for example implement a complete computer graphics renderer, a 3D rotation, or an illumination model. Such components add a physically inspired inductive bias to the network, while still allowing for end-to-end training via backpropagation. This can be used to analytically enforce a truth about the world in the network structure, frees up network capacity, and leads to better generalization, especially if only limited training data is available.
 
+![image](https://user-images.githubusercontent.com/74843139/198404501-9ad61388-9c7d-4615-9918-2d6c59bdd581.png)
+
 Source: Advances in Neural Rendering, https://www.neuralrender.com/
 
 #### Instant Neural Graphics Primitives (NGP), 2022
