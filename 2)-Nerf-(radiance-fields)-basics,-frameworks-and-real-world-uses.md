@@ -145,6 +145,11 @@ https://github.com/kornia/kornia/releases/tag/v0.6.8
 ###  Product visualization
 * https://lumalabs.ai/
 
+Result https://captures.lumalabs.ai/me
+Texture 
+![image](https://user-images.githubusercontent.com/74843139/198239136-d1d7e141-7929-4b5c-af6a-17898165de1b.png)
+
+
 ### Video conferencing
 * Google project Starline https://blog.google/technology/research/project-starline-expands-testing/
 
