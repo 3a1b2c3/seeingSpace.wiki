@@ -30,3 +30,5 @@ Source: https://arxiv.org/pdf/2103.01954.pdf
 Neural Geometric Level of Detail:
 Real-time Rendering with Implicit 3D Shapes
 ![image](https://user-images.githubusercontent.com/74843139/194697687-76cb515f-9d25-4702-96de-8796dcaf040e.png)
+
+https://moonsikpark.github.io/instantxr/
