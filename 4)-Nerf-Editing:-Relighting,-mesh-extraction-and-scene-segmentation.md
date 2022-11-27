@@ -128,8 +128,9 @@ Same authors as Nerd paper above
 
 <img src="https://user-images.githubusercontent.com/74843139/194207365-9ffe1686-9876-4090-9ca8-37f4e9f9e18e.png" width=500>
 
-2022 nvdiffrecmc
-
+### 2022 nvdiffrecmc
+https://github.com/NVlabs/nvdiffrecmc
 
 ### Samsung SPIn-NeRF: Multiview Segmentation and Perceptual Inpainting with Neural Radiance Fields
 https://spinnerf3d.github.io/
+![image](https://user-images.githubusercontent.com/74843139/204160408-63ea458f-8cac-477f-b7e4-4c459a8fa736.png)
