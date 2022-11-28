@@ -11,7 +11,9 @@ Overview and papers:
 
 <a href="https://github.com/3a1b2c3/seeingSpace/wiki/4)-Nerf-for-relighting,-mesh-extraction-and-scene-segmentation">4) Nerf for relighting, mesh extraction, scene segmentation</a>
 
-<a href="https://github.com/3a1b2c3/seeingSpace/wiki/5)-Related-fields-(Photogrametry,-LIDAR,-SLAM-etc)">5) Related fields (Photogrametry, LIDAR, SLAM etc)</a>
+<a href="https://github.com/3a1b2c3/seeingSpace/wiki/5)-Generative-Nerfs:-Text-to--nerf">5) Nerf for relighting, mesh extraction, scene segmentation</a>
+
+<a href="https://github.com/3a1b2c3/seeingSpace/wiki/7)-Recommended-resources-and-reading">7) Related fields (Photogrametry, LIDAR, SLAM etc)</a>
 
 * Getting hands on: Google colab setup for **NVIDIA Instant Nerf**, 
 so you can  try before buying a new gpu <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">Step by step</a>
