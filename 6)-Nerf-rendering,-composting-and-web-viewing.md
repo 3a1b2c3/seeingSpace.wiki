@@ -1,6 +1,8 @@
 - [Nerf Rendering Basics](#nerf-rendering-basics)
 - [Depth](#depth)
 - [Web rendering](#web-rendering)
+  * [PlenOctrees For Real-time Rendering of Neural Radiance Fields](#plenoctrees-for-real-time-rendering-of-neural-radiance-fields)
+  * [MobileNeRF: Exploiting the Polygon Rasterization Pipeline](#mobilenerf--exploiting-the-polygon-rasterization-pipeline)
   * [Compression](#compression)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
