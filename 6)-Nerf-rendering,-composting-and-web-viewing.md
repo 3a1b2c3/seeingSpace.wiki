@@ -1,5 +1,13 @@
+- [Nerf Rendering Basics](#nerf-rendering-basics)
+- [Depth](#depth)
+- [Web rendering](#web-rendering)
+  * [Compression](#compression)
 
-https://www.youtube.com/watch?v=nRCOsBHt97E
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+## Nerf Rendering Basics
+https://docs.nerf.studio/en/latest/nerfology/model_components/visualize_samplers.html
+
 
 ## Depth
 https://malteprinzler.github.io/projects/diner/diner.html
@@ -7,5 +15,7 @@ https://malteprinzler.github.io/projects/diner/diner.html
 ![image](https://user-images.githubusercontent.com/74843139/204990474-027f8583-9021-4a96-9d65-f374e5f77c1c.png)
 
 ## Web rendering 
+https://www.youtube.com/watch?v=nRCOsBHt97E
+
 ### Compression
 https://github.com/AlgoHunt/VQRF
