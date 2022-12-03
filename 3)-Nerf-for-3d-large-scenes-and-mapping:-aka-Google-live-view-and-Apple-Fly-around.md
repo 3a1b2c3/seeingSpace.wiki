@@ -1,5 +1,5 @@
-## Nerf for 3d mapping: Large scale Nerfs
 - [Nerf for 3d mapping: Large scale Nerfs](#nerf-for-3d-mapping--large-scale-nerfs)
+    + [Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields](#mip-nerf-360--unbounded-anti-aliased-neural-radiance-fields)
     + [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs 2022](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs-2022)
   * [Combining multiple Nerfs to a map](#combining-multiple-nerfs-to-a-map)
     + [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
@@ -8,6 +8,9 @@
     + [Apple fly around, 2022](#apple-fly-around--2022)
     + [NeRFusion: Fusing Radiance Fields for Large-Scale Scene Reconstruction, 2022](#nerfusion--fusing-radiance-fields-for-large-scale-scene-reconstruction--2022)
   * [nerf compositing for avatars](#nerf-compositing-for-avatars)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 #### Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields
