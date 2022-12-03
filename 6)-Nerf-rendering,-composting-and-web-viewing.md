@@ -5,6 +5,8 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
+![image](https://user-images.githubusercontent.com/74843139/205427473-b393a6be-ba2e-4c2e-b8e3-79f914b0ba7b.png)
+
 ## Nerf Rendering Basics
 * https://docs.nerf.studio/en/latest/nerfology/model_components/visualize_samplers.html
 
