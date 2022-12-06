@@ -262,64 +262,8 @@ Its depth-wise resolution is limited by the number of discrete planes, and thus 
  
 <small><i>Source: https://www.semanticscholar.org/paper/ACORN%3A-Adaptive-Coordinate-Networks-for-Neural-Martel-Lindell/2d0c07aa97b5b422c1ac512b1c184f412a19f28e/</i></small>
  
-**DeepMPI (2020)** extends prior work on multiplane images (MPIs) to model viewing conditions that vary with time
-Our work makes three key contributions: first, a representation, called a
-DeepMPI, for neural rendering that extends prior work on multiplane images
-(MPIs) [68] to model viewing conditions that vary with time; second, a method
-for training DeepMPIs on sparse, unstructured crowdsampled data that is unreg-
-1 [1] describes the plenoptic function as 7D, but we can reduce this to a 4D color lightfield supplemented by time by applying the later observations of [33].
-Crowdsampling the Plenoptic Function 3 istered in time
+**DeepMPI (2020)** extends p
 
-
-
-##### Parametric Encoding: Acorn: Adaptive coordinate networks for neural scene representation, 2021
-parametric approach uses a tree subdivision of the domain
-Rd , wherein a large auxiliary coordinate encoder neural network
-(ACORN) [Martel et al. 2021] is trained to output dense feature
-grids in the leaf node around x. These dense feature grids, which
-have on the order of 10 000 entries, are then linearly interpolated, as
-in Liu et al. [2020]. This approach tends to yield a larger degree of
-adaptivity compared with the previous parametric encodings, albeit
-at greater computational cost which can only be amortized when
-sufficiently many inputs x fall into each leaf node.
-Sparse parametric encodings.
-
- <img src="https://user-images.githubusercontent.com/74843139/137810541-4cd98156-5085-4c0a-8edd-e2705605e5cc.png" width=400> <img src="https://user-images.githubusercontent.com/74843139/137811969-34734064-90b2-488e-8f0e-b096084e5d91.png" width=400>
-
-<small><i>Source: https://www.computationalimaging.org/publications/acorn</i></small>
-##### multi-resolution decomposition
-
-##### Conversion to mesh or voxel
-Neural radiance field (NeRF) techniques from volume
-rendering to accumulate samples of this scene representation along rays to render
-the scene from any viewpoint
-
-The neural network can also be converted to mesh in certain circumstances
-https://github.com/bmild/nerf/blob/master/extract_mesh.ipynb), we need to first infer which locations are occupied by the object. This is done by first create a grid volume in the form of a cuboid covering the whole object, then use the nerf model to predict whether a cell is occupied or not. This is the main reason why mesh construction is only available for 360 inward-facing scenes as forward facing scenes
- 
-##### Point-Based Rendering
-ADOP: Approximate Differentiable One-Pixel Point Rendering, https://t.co/npOqsAstAx https://t.co/LE4ZdckQPO
-
-##### PlenOctrees For Real-time Rendering of Neural Radiance Fields, 2021, NeRF-SH
-
-Neural Radiance Fields (NeRFs) in real time using PlenOctrees, an octree-based 3D representation which supports view-dependent effects. Our method can render 800x800 images at more than 150 FPS, which is over 3000 times faster than conventional NeRFs. We do so without sacrificing quality while preserving the ability of NeRFs to perform free-viewpoint rendering of scenes with arbitrary geometry and view-dependent effects. Real-time performance is achieved by pre-tabulating the NeRF into a PlenOctree. In order to preserve view-dependent effects such as specularities, we factorize the appearance via closed-form spherical basis functions. Specifically, we show that it is possible to train NeRFs to predict a spherical harmonic representation of radiance, removing the viewing direction as an input to the neural network. Furthermore, we show that PlenOctrees can be directly optimized to further minimize the reconstruction loss, which leads to equal or better quality compared to competing methods. Moreover, this octree optimization step can be used to reduce the training time, as we no longer need to wait for the NeRF training to converge fully. Our real-time neural rendering approach may potentially enable new applications such as 6-DOF industrial and product visualizations, as well as next generation AR/VR systems. PlenOctrees are amenable to in-browser rendering as well; 
- https://alexyu.net/plenoctrees/  
-
- <img src="https://user-images.githubusercontent.com/74843139/149097640-ad95f396-6c55-48cf-880a-90712b40c1f9.png" width=400>  <img src="https://user-images.githubusercontent.com/74843139/149097424-e24176d4-aebe-4085-8e79-460cd2998048.png" width=400>
-Source https://alexyu.net/plenoctrees/
-
-**Realtime online demo**:
-https://alexyu.net/plenoctrees/demo/?load=https://angjookanazawa.com/plenoctree_data/ficus_cams.draw.npz;https://angjookanazawa.com/plenoctree_data/ficus.npz&hide_layers=1
-
-##### Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">
-
-Proposes a **view-dependent sparse voxel model, Plenoxel (plenoptic volume element)**, that can optimize to the same fidelity as Neural Radiance Fields (NeRFs) without any neural networks. Our typical optimization time is 11 minutes on a single GPU, a speedup of two orders of magnitude compared to NeRF. 
-
- <img src="https://user-images.githubusercontent.com/74843139/145987706-63c6d595-e8d2-47bb-bd8d-dfdf2a4674b8.png" width=400>
-
- Source https://github.com/sxyu/svox2
- 
- Also https://github.com/naruya/VaxNeRF
 
  ##### Point-NeRF: Point-based Neural Radiance Fields, 2022
 Volumetric neural rendering methods like NeRF generate high-quality view synthesis results but are optimized per-scene leading to prohibitive reconstruction time. On the other hand, deep multi-view stereo methods can quickly reconstruct scene geometry via direct network inference. Point-NeRF combines the advantages of these two approaches by using neural 3D point clouds, with associated neural features, to model a radiance field. 
