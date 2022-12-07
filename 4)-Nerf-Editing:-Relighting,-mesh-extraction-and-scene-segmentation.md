@@ -140,6 +140,11 @@ https://spinnerf3d.github.io/
 ![image](https://user-images.githubusercontent.com/74843139/204160408-63ea458f-8cac-477f-b7e4-4c459a8fa736.png)
 
 ## Generalizable Semantic Segmentation of 3D Scenes
+### Fine-Grained Entity Segmentation
+Fine-Grained Entity Segmentation
+
+
 * https://www.youtube.com/watch?v=nRCOsBHt97E
 * https://nesf3d.github.io/
 ![image](https://user-images.githubusercontent.com/74843139/205165840-20af0c43-a37a-4fb3-907b-eaffd144a17b.png)
+
