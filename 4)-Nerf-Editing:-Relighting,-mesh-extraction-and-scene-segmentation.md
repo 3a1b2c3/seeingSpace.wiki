@@ -131,7 +131,7 @@ Same authors as Nerd paper above
 
 <img src="https://user-images.githubusercontent.com/74843139/194207365-9ffe1686-9876-4090-9ca8-37f4e9f9e18e.png" width=500>
 
-### 2022 nvdiffrecmc
+### 2022 nvdiffrecmc: Textured meshes form scenes
 https://github.com/NVlabs/nvdiffrecmc
 
 ## Editing and In painting
@@ -139,12 +139,13 @@ https://github.com/NVlabs/nvdiffrecmc
 https://spinnerf3d.github.io/
 ![image](https://user-images.githubusercontent.com/74843139/204160408-63ea458f-8cac-477f-b7e4-4c459a8fa736.png)
 
-## Generalizable Semantic Segmentation of 3D Scenes
-### Fine-Grained Entity Segmentation
-Fine-Grained Entity Segmentation
-
-
+## Segmentation of 3D Scenes
+### NeSF: Neural Semantic Fields for Generalizable Semantic Segmentation of 3D Scenes 
 * https://www.youtube.com/watch?v=nRCOsBHt97E
 * https://nesf3d.github.io/
 ![image](https://user-images.githubusercontent.com/74843139/205165840-20af0c43-a37a-4fb3-907b-eaffd144a17b.png)
+
+### Fine-Grained Entity Segmentation
+* http://luqi.info/entityv2.github.io/
+![image](https://user-images.githubusercontent.com/74843139/206114163-e2239f86-0e3d-406d-ad5f-2218385f138f.png)
 
