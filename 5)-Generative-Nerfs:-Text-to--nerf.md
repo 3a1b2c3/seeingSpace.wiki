@@ -4,6 +4,7 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
+Nerfs are per se generative but here are soem that generate scenes from text prompts.
 
 ## Dreamfusion, 2022
 https://dreamfusion3d.github.io/
