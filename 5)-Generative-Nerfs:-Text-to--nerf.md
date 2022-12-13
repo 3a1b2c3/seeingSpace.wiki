@@ -1,5 +1,13 @@
+- [Dreamfusion, 2022](#dreamfusion--2022)
+- [NVIDIA magic 3d, 2022](#nvidia-magic-3d--2022)
+- [Beyond RGB: Scene-Property Synthesis with Neural Radiance Fields](#beyond-rgb--scene-property-synthesis-with-neural-radiance-fields)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 ## Dreamfusion, 2022
 https://dreamfusion3d.github.io/
+Implementation https://github.com/nerfstudio-project/nerfstudio/pull/1008/files
 
 ## NVIDIA magic 3d, 2022
 * https://deepimagination.cc/Magic3D/
