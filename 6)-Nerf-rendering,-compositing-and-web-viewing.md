@@ -26,6 +26,12 @@ For all sampling, we use Stratified samples during optimization and unmodified s
 
 * Source https://docs.nerf.studio/en/latest/nerfology/model_components/visualize_samplers.html
 
+### Resolution
+https://arxiv.org/pdf/2112.01759.pdf
+
+### 4K-NeRF: High Fidelity Neural Radiance Fields at Ultra High Resolutions
+https://github.com/frozoul/4K-NeRF
+
 ### Depth
 * https://malteprinzler.github.io/projects/diner/diner.html
  
