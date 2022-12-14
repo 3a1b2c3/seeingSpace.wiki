@@ -16,7 +16,7 @@ https://github.com/albertpumarola/D-NeRF
 https://vcai.mpi-inf.mpg.de/projects/NeuS2/
 
 ## Text to nerf
-Nerfs are per se generative but here are soem that generate scenes from text prompts.
+Nerfs are per se generative but here are papers that generate scenes from text prompts.
 
 ### Dreamfusion, 2022
 https://dreamfusion3d.github.io/
