@@ -28,3 +28,5 @@ Implementation https://github.com/nerfstudio-project/nerfstudio/pull/1008/files
 ### Beyond RGB: Scene-Property Synthesis with Neural Radiance Fields
 * https://arxiv.org/pdf/2206.04669.pdf
 
+### Service
+https://captures.lumalabs.ai/imagine
