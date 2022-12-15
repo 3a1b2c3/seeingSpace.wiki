@@ -1,4 +1,6 @@
 - [Nerf Rendering Basics](#nerf-rendering-basics)
+  * [Resolution](#resolution)
+  * [4K-NeRF: High Fidelity Neural Radiance Fields at Ultra High Resolutions](#4k-nerf--high-fidelity-neural-radiance-fields-at-ultra-high-resolutions)
   * [Depth](#depth)
 - [Web rendering](#web-rendering)
     + [Conversion to mesh or voxel](#conversion-to-mesh-or-voxel)
@@ -27,12 +29,14 @@ For all sampling, we use Stratified samples during optimization and unmodified s
 * Source https://docs.nerf.studio/en/latest/nerfology/model_components/visualize_samplers.html
 
 ### Resolution
+### NeRF-SR: High Quality Neural Radiance Fields using Supersampling, 2022
 https://arxiv.org/pdf/2112.01759.pdf
 
-### 4K-NeRF: High Fidelity Neural Radiance Fields at Ultra High Resolutions
+### 4K-NeRF: High Fidelity Neural Radiance Fields at Ultra High Resolutions, 2022
 https://github.com/frozoul/4K-NeRF
+<img src="https://user-images.githubusercontent.com/74843139/207790064-a84ee079-dbc3-44f6-ab2e-27795c91dca1.png" width=500>
 
-### Depth
+### Depth, 2022
 * https://malteprinzler.github.io/projects/diner/diner.html
  
 <img src="https://user-images.githubusercontent.com/74843139/204990474-027f8583-9021-4a96-9d65-f374e5f77c1c.png" width=500>
