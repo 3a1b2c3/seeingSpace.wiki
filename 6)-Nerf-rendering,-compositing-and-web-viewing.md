@@ -96,4 +96,5 @@ for Efficient Neural Field Rendering on Mobile Architectures
 <img src="https://user-images.githubusercontent.com/74843139/205428954-042fe84e-01be-47b5-96de-a962d0cb12ef.png" width=500>
 
 ### Compression
+#### Compressing Volumetric Radiance Fields to 1 MB
 https://github.com/AlgoHunt/VQRF
