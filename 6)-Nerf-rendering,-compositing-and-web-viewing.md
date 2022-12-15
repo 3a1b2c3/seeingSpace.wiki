@@ -37,7 +37,13 @@ https://github.com/frozoul/4K-NeRF
 <img src="https://user-images.githubusercontent.com/74843139/207790064-a84ee079-dbc3-44f6-ab2e-27795c91dca1.png" width=500>
 
 ### Depth, 2022
-* https://malteprinzler.github.io/projects/diner/diner.html
+### DoF-NeRF: Depth-of-Field Meets Neural Radiance Fields]
+* https://arxiv.org/abs/2208.00945)
+Neural Radiance Field (NeRF) and its variants have exhibited great success on
+representing 3D scenes and synthesizing photo-realistic novel views. However,
+they are generally based on the pinhole
+
+### https://malteprinzler.github.io/projects/diner/diner.html
  
 <img src="https://user-images.githubusercontent.com/74843139/204990474-027f8583-9021-4a96-9d65-f374e5f77c1c.png" width=500>
 
