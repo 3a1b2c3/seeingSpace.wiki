@@ -37,13 +37,18 @@ https://github.com/frozoul/4K-NeRF
 <img src="https://user-images.githubusercontent.com/74843139/207790064-a84ee079-dbc3-44f6-ab2e-27795c91dca1.png" width=500>
 
 ### Depth, 2022
-### DoF-NeRF: Depth-of-Field Meets Neural Radiance Fields]
-* https://arxiv.org/abs/2208.00945)
+### DoF-NeRF: Depth-of-Field Meets Neural Radiance Fields
+
+* https://arxiv.org/abs/2208.00945
 Neural Radiance Field (NeRF) and its variants have exhibited great success on
 representing 3D scenes and synthesizing photo-realistic novel views. However,
 they are generally based on the pinhole
 
-### https://malteprinzler.github.io/projects/diner/diner.html
+### DINER: Depth-aware Image-based NEural Radiance Fields
+
+ Given a sparse set of RGB input views, we predict depth and feature maps to guide the reconstruction of a volumetric scene representation that allows us to render 3D objects under novel views. Specifically, we propose novel techniques to incorporate depth information into feature fusion and efficient scene sampling. In comparison to the previous state of the art, DINER achieves higher synthesis quality and can process input views with greater disparity. This allows us to capture scenes more completely without changing capturing hardware requirements and ultimately enables larger viewpoint changes during novel view synthesis
+
+https://malteprinzler.github.io/projects/diner/diner.html
  
 <img src="https://user-images.githubusercontent.com/74843139/204990474-027f8583-9021-4a96-9d65-f374e5f77c1c.png" width=500>
 
