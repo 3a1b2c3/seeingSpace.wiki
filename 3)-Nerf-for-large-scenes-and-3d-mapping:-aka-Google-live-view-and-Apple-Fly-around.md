@@ -1,18 +1,19 @@
-- [Nerf for 3d mapping: Large scale Nerfs](#nerf-for-3d-mapping--large-scale-nerfs)
-    + [Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields](#mip-nerf-360--unbounded-anti-aliased-neural-radiance-fields)
-    + [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs 2022](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs-2022)
-  * [Combining multiple Nerfs to a map](#combining-multiple-nerfs-to-a-map)
-    + [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
-    + [Block-NeRF, 2022](#block-nerf--2022)
-    + [Google live view, 2022](#google-live-view--2022)
-    + [Apple fly around, 2022](#apple-fly-around--2022)
-    + [NeRFusion: Fusing Radiance Fields for Large-Scale Scene Reconstruction, 2022](#nerfusion--fusing-radiance-fields-for-large-scale-scene-reconstruction--2022)
-  * [nerf compositing for avatars](#nerf-compositing-for-avatars)
+  * [Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields](#mip-nerf-360--unbounded-anti-aliased-neural-radiance-fields)
+  * [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs 2022](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs-2022)
+- [Combining multiple Nerfs to a map](#combining-multiple-nerfs-to-a-map)
+  * [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
+  * [Urban Radiance Fields](#urban-radiance-fields)
+  * [LIDAR Constrained NeRF on Outdoor Scenes](#lidar-constrained-nerf-on-outdoor-scenes)
+  * [Block-NeRF, 2022](#block-nerf--2022)
+  * [Google live view, 2022](#google-live-view--2022)
+  * [Apple fly around, 2022](#apple-fly-around--2022)
+  * [NeRFusion: Fusing Radiance Fields for Large-Scale Scene Reconstruction, 2022](#nerfusion--fusing-radiance-fields-for-large-scale-scene-reconstruction--2022)
+- [nerf compositing for avatars](#nerf-compositing-for-avatars)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
+### Bounded and Unbounded Neural Radiance Fields
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 #### Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields
 https://jonbarron.info/mipnerf360/
 ![image](https://user-images.githubusercontent.com/74843139/205421727-a6e83716-d6df-4768-bbad-566ca1506440.png)
@@ -39,6 +40,14 @@ Modifies the neural network itself at each level by adding what they call a "blo
 As current CityNeRF is built upon static scenes, it cannot handle inconsistency in the training data. We observed that, in Google Earth Studio [1], objects with slender geometry, such as a lightning rod, flicker as the camera pulls away. Artifacts like flickering moir patterns in the windows of skyscrapers, and differences in detail manifested as distinct square regions on the globe are also observed in the rendered images served as the ground truths2. Such defects lead to unstable rendering results around certain regions and bring about inconsistencies. A potential remedy is to treat it as a dynamic scene and associate each view with an appearance code that is jointly optimized as suggested in [6, 10]. Another potential limitation is on computation. The progressive strategy naturally takes longer training time, hence requires more computational resources.
 
 * https://city-super.github.io/citynerf/img/video3.mp4 https://city-super.github.io/citynerf/
+
+#### Urban Radiance Fields
+https://urban-radiance-fields.github.io
+![image](https://user-images.githubusercontent.com/74843139/207987303-638d3113-069a-4929-9423-56ed30bf9d18.png)
+
+#### LIDAR Constrained NeRF on Outdoor Scenes
+https://www.yigitarastunali.com/project/lidar-constrainted-nerf-on-outdoor-scenes/
+![image](https://user-images.githubusercontent.com/74843139/207987220-74a0a806-1efd-47dc-ba7a-22e2633ca5a3.png)
 
 
 #### Block-NeRF, 2022
