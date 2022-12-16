@@ -5,6 +5,10 @@
   * [Computional imaging for machines (not human observer)](#computional-imaging-for-machines--not-human-observer-)
     + [Lensless cameras (mid-1990s): Optical images for a computer (not for a human oberserver)](#lensless-cameras--mid-1990s---optical-images-for-a-computer--not-for-a-human-oberserver-)
     + [Simultaneous localization and mapping: SLAM (1986). Generating machine readable near realtime maps](#simultaneous-localization-and-mapping--slam--1986--generating-machine-readable-near-realtime-maps)
+    + [Computervision](#computervision)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 # Related fields 
 ## Photogrammetry (first mentioned in 1867)<a name="photogrammetry"> 
