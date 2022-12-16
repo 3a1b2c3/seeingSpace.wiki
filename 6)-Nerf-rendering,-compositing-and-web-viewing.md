@@ -15,8 +15,8 @@
 
 
 ## Nerf Rendering Basics
-<img src="https://user-images.githubusercontent.com/74843139/205427473-b393a6be-ba2e-4c2e-b8e3-79f914b0ba7b.png" width=500>
-<img src="https://user-images.githubusercontent.com/74843139/205427850-cc82ee27-99fc-4cd1-a463-f11390d9636d.png" width=500>
+<img src="https://user-images.githubusercontent.com/74843139/205427473-b393a6be-ba2e-4c2e-b8e3-79f914b0ba7b.png" width=500><img src="https://user-images.githubusercontent.com/74843139/205427850-cc82ee27-99fc-4cd1-a463-f11390d9636d.png" width=500>
+
 In NeRF we take advantage of a hierarchical sampling scheme that first uses a uniform sampler and is followed by a PDF sampler.
 
 The uniform sampler distributes samples evenly between a predefined distance range from the camera. These are then used to compute an initial render of the scene. The renderer optionally produces weights for each sample that correlate with how important each sample was to the final renderer.
@@ -30,10 +30,11 @@ For all sampling, we use Stratified samples during optimization and unmodified s
 
 ### Resolution
 ### NeRF-SR: High Quality Neural Radiance Fields using Supersampling, 2022
-https://arxiv.org/pdf/2112.01759.pdf
+*https://arxiv.org/pdf/2112.01759.pdf
 
 ### 4K-NeRF: High Fidelity Neural Radiance Fields at Ultra High Resolutions, 2022
-https://github.com/frozoul/4K-NeRF
+https://github.com/frozoul/4K-NeRF\
+
 <img src="https://user-images.githubusercontent.com/74843139/207790064-a84ee079-dbc3-44f6-ab2e-27795c91dca1.png" width=500>
 
 ### Depth, 2022
@@ -67,6 +68,7 @@ ADOP: Approximate Differentiable One-Pixel Point Rendering,
 *https://t.co/npOqsAstAx https://t.co/LE4ZdckQPO
 
 #### Baking Neural Radiance Fields for Real-Time View Synthesis
+<img src="https://user-images.githubusercontent.com/74843139/208053984-5ec0944d-420e-42d4-acf7-98bf25f6905d.png" width=400>
 
 * https://arxiv.org/pdf/2103.14645.pdf
 
@@ -77,7 +79,7 @@ Neural Radiance Fields (NeRFs) in real time using PlenOctrees, an octree-based 3
 In order to preserve view-dependent effects such as specularities, we factorize the appearance via closed-form spherical basis functions. Specifically, we show that it is possible to train NeRFs to predict a spherical harmonic representation of radiance, removing the viewing direction as an input to the neural network. Furthermore, we show that PlenOctrees can be directly optimized to further minimize the reconstruction loss, which leads to equal or better quality compared to competing methods. Moreover, this octree optimization step can be used to reduce the training time, as we no longer need to wait for the NeRF training to converge fully. Our real-time neural rendering approach may potentially enable new applications such as 6-DOF industrial and product visualizations, as well as next generation AR/VR systems. PlenOctrees are amenable to in-browser rendering as well; 
 * https://alexyu.net/plenoctrees/  
 
- <img src="https://user-images.githubusercontent.com/74843139/149097640-ad95f396-6c55-48cf-880a-90712b40c1f9.png" width=400>  <img src="https://user-images.githubusercontent.com/74843139/149097424-e24176d4-aebe-4085-8e79-460cd2998048.png" width=400>
+<img src="https://user-images.githubusercontent.com/74843139/149097640-ad95f396-6c55-48cf-880a-90712b40c1f9.png" width=400>  <img src="https://user-images.githubusercontent.com/74843139/149097424-e24176d4-aebe-4085-8e79-460cd2998048.png" width=400>
 Source https://alexyu.net/plenoctrees/
 
 **Realtime online demo**:
