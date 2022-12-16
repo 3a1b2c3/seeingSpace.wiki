@@ -88,7 +88,7 @@ Uses Pixelstreaming, since google and apple are actively competing who is first 
 Instructions:
 https://support.apple.com/en-au/guide/iphone/iph81a3f978/ios
 
-![image](https://user-images.githubusercontent.com/74843139/188246245-493b40bf-1d5b-48f2-b79c-dbc8600433a4.png)
+<img src="https://user-images.githubusercontent.com/74843139/188246245-493b40bf-1d5b-48f2-b79c-dbc8600433a4.png" width=500>
 
 ####  NeRFusion: Fusing Radiance Fields for Large-Scale Scene Reconstruction, 2022
 https://arxiv.org/pdf/2203.11283.pdf
@@ -96,4 +96,4 @@ https://arxiv.org/pdf/2203.11283.pdf
 ### nerf compositing for avatars 
 https://www.unite.ai/creating-full-body-deepfakes-by-combining-multiple-nerfs/
 
-<img src="https://user-images.githubusercontent.com/74843139/196308291-30b3f21e-e87e-41d7-ba0b-7e8cd6313599.png)
+<img src="https://user-images.githubusercontent.com/74843139/196308291-30b3f21e-e87e-41d7-ba0b-7e8cd6313599.png" width=500>
