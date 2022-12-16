@@ -13,8 +13,8 @@ Photogrammetry is the science of **reconstructing objects and environments that 
 Photogrammetry data is usually captured with a **single moving conventional still frame camera** or uses **aerial data**. Sometimes it is combined with LIDAR data for depth information. Visibility constraints such as rain, occlusion or dense vegetation can block the camera's line of sight or limit light required for good result
 See [Lidar](#lidar) for alternatives. Lighting is backed into these reconstructed scenes.
                         
-<img src="https://user-images.githubusercontent.com/74843139/134804512-4c7ab394-319e-4952-895c-405799bf5073.png" width=300>
- 
+<img src="https://user-images.githubusercontent.com/74843139/134804512-4c7ab394-319e-4952-895c-405799bf5073.png" width=300> <img src="https://user-images.githubusercontent.com/74843139/208044153-50be8836-c6f7-4969-8145-754a07262a68.png" width=300>
+
 <small><i>Source: http://www.aamspi.com/services/aerial-photogrammetry/</i></small>
  
 A historical overview can be found at https://alicevision.org/#history.
