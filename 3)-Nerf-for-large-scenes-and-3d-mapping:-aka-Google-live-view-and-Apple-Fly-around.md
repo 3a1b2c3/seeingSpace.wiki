@@ -26,12 +26,12 @@ When rendering a target view of a scene, the camera will emit a camera ray for e
 
 #### Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields
 https://jonbarron.info/mipnerf360/
-![image](https://user-images.githubusercontent.com/74843139/205421727-a6e83716-d6df-4768-bbad-566ca1506440.png)
-
+<img src="https://user-images.githubusercontent.com/74843139/205421727-a6e83716-d6df-4768-bbad-566ca1506440.png" width=500>
+ 
 #### Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs 2022
 We explore how to leverage neural radiance fields (NeRFs) to build interactive 3D environments from large-scale visual captures spanning buildings or even multiple city blocks collected primarily from drone data. In contrast to the single object scenes against which NeRFs have been traditionally evaluated, this setting poses multiple challenges including (1) the need to incorporate thousands of images with varying lighting conditions, all of which capture only a small subset of the scene, (2) prohibitively high model capacity and ray sampling requirements beyond what can be naively trained on a single GPU, and (3) an arbitrarily large number of possible viewpoints that make it unfeasible to precompute all relevant information beforehand (as real-time NeRF renderers typically do).
 https://arxiv.org/abs/2112.10703 
-![image](https://user-images.githubusercontent.com/74843139/152052076-e6dd606a-ad0a-4ef9-88b0-a13eccb6a7a1.png)
+<img src="https://user-images.githubusercontent.com/74843139/152052076-e6dd606a-ad0a-4ef9-88b0-a13eccb6a7a1.png" width=500>
 
 https://github.com/cmusatyalab/mega-nerf
 
@@ -53,16 +53,17 @@ As current CityNeRF is built upon static scenes, it cannot handle inconsistency 
 
 #### Urban Radiance Fields
 https://urban-radiance-fields.github.io
-![image](https://user-images.githubusercontent.com/74843139/207987303-638d3113-069a-4929-9423-56ed30bf9d18.png)
+<img src="https://user-images.githubusercontent.com/74843139/207987303-638d3113-069a-4929-9423-56ed30bf9d18.png)
 
 #### LIDAR Constrained NeRF on Outdoor Scenes
 https://www.yigitarastunali.com/project/lidar-constrainted-nerf-on-outdoor-scenes/
-![image](https://user-images.githubusercontent.com/74843139/207987220-74a0a806-1efd-47dc-ba7a-22e2633ca5a3.png)
+![image](https://user-images.githubusercontent.com/74843139/207987220-74a0a806-1efd-47dc-ba7a-22e2633ca5a3.png" width=500>
 
 
 #### Block-NeRF, 2022
 A method that enables large-scale scene reconstruction by representing the environment using multiple compact NeRFs that each fit into memory. At inference time, Block-NeRF seamlessly combines renderings of the relevant NeRFs for the given area. In this example, we reconstruct the Alamo Square neighborhood in San Francisco using data collected over 3 months. Block-NeRF can update individual blocks of the environment without retraining on the entire scene, as demonstrated by the construction on the right.
-![image](https://user-images.githubusercontent.com/74843139/188249310-bc85e5bf-d999-4849-ae5c-a01b31c59f8a.png)
+
+<img src="https://user-images.githubusercontent.com/74843139/188249310-bc85e5bf-d999-4849-ae5c-a01b31c59f8a.png" width=500>
 
 Video results can be found on the project website [waymo.com/research/block-nerf](https://waymo.com/research/block-nerf/).
 
