@@ -20,17 +20,20 @@ Real forward-facing scenes and synthetic bounded scenes
 #### Spatial distortions
 
 If you are trying to reconstruct a scene or object from images, you may wish to consider adding a spatial distortion.
+When rendering a target view of a scene, the camera will emit a camera ray for each pixel and query the scene at points along this ray. We can choose where to query these points using different samplers. 
 
-When rendering a target view of a scene, the camera will emit a camera ray for each pixel and query the scene at points along this ray. We can choose where to query these points using different [samplers](https://docs.nerf.studio/en/latest/nerfology/model_components/visualize_samplers.html). These samplers have some notion of bounds that define where the ray should start and terminate. If you know that everything in your scenes exists within some predefined bounds (ie. a cube that a room fits in) then the sampler will properly sample the entire space. If however the scene is unbounded (ie. an outdoor scene) defining where to stop sampling is challenging. One option to increase the far sampling distance to a large value (ie. 1km). Alternatively we can warp the space into a fixed volume. Below are supported distortions.
+These samplers have some notion of bounds that define where the ray should start and terminate. If you know that everything in your scenes exists within some predefined bounds (ie. a cube that a room fits in) then the sampler will properly sample the entire space. If however the scene is unbounded (ie. an outdoor scene) defining where to stop sampling is challenging. One option to increase the far sampling distance to a large value (ie. 1km). Alternatively we can warp the space into a fixed volume. Below are supported distortions.
 * https://docs.nerf.studio/en/latest/nerfology/model_components/visualize_spatial_distortions.html
 
 #### Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields
 https://jonbarron.info/mipnerf360/
+
 <img src="https://user-images.githubusercontent.com/74843139/205421727-a6e83716-d6df-4768-bbad-566ca1506440.png" width=500>
  
 #### Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs 2022
 We explore how to leverage neural radiance fields (NeRFs) to build interactive 3D environments from large-scale visual captures spanning buildings or even multiple city blocks collected primarily from drone data. In contrast to the single object scenes against which NeRFs have been traditionally evaluated, this setting poses multiple challenges including (1) the need to incorporate thousands of images with varying lighting conditions, all of which capture only a small subset of the scene, (2) prohibitively high model capacity and ray sampling requirements beyond what can be naively trained on a single GPU, and (3) an arbitrarily large number of possible viewpoints that make it unfeasible to precompute all relevant information beforehand (as real-time NeRF renderers typically do).
 https://arxiv.org/abs/2112.10703 
+
 <img src="https://user-images.githubusercontent.com/74843139/152052076-e6dd606a-ad0a-4ef9-88b0-a13eccb6a7a1.png" width=500>
 
 https://github.com/cmusatyalab/mega-nerf
@@ -43,6 +46,7 @@ https://github.com/cmusatyalab/mega-nerf
 Instead of having different pictures a few centimeters apart this approach can handle have pictures from thousands of kilometers apart, ranging from satellites to pictures taken on the road. As you can see, NeRF alone fails to use such drastically different pictures to reconstruct the scenes. CityNeRF is capable of packing city-scale 3D scenes into a unified model, which preserves high-quality details across scales varying from satellite-level to ground-level.
 
  Source:
+
 First trains the neural network successively from distant viewpoints to close-up viewpoints -- and to train the neural network on transitions in between these "levels". This was inspired by "level of detail" systems currently in use by traditional 3D computer rendering systems. "Joint training on all scales results in blurry texture in close views and incomplete geometry in remote views. Separate training on each scale yields inconsistent geometries and textures between successive scales." So the system starts at the most distant level and incorporates more and more information from the next closer level as it progresses from level to level.
 
 Modifies the neural network itself at each level by adding what they call a "block". A block has two separate information flows, one for the more distant and one for the more close up level being trained at that moment. It's designed in such a way that a set of information called "base" information is determined for the more distant level, and then "residual" information (in the form of colors and densities) that modifies the "base" and adds detail is calculated from there.
@@ -53,11 +57,13 @@ As current CityNeRF is built upon static scenes, it cannot handle inconsistency 
 
 #### Urban Radiance Fields
 https://urban-radiance-fields.github.io
-<img src="https://user-images.githubusercontent.com/74843139/207987303-638d3113-069a-4929-9423-56ed30bf9d18.png)
+
+<img src="https://user-images.githubusercontent.com/74843139/207987303-638d3113-069a-4929-9423-56ed30bf9d18.png" width=500>
 
 #### LIDAR Constrained NeRF on Outdoor Scenes
 https://www.yigitarastunali.com/project/lidar-constrainted-nerf-on-outdoor-scenes/
-![image](https://user-images.githubusercontent.com/74843139/207987220-74a0a806-1efd-47dc-ba7a-22e2633ca5a3.png" width=500>
+
+<img src="https://user-images.githubusercontent.com/74843139/207987220-74a0a806-1efd-47dc-ba7a-22e2633ca5a3.png" width=500>
 
 
 #### Block-NeRF, 2022
@@ -90,4 +96,4 @@ https://arxiv.org/pdf/2203.11283.pdf
 ### nerf compositing for avatars 
 https://www.unite.ai/creating-full-body-deepfakes-by-combining-multiple-nerfs/
 
-![image](https://user-images.githubusercontent.com/74843139/196308291-30b3f21e-e87e-41d7-ba0b-7e8cd6313599.png)
+<img src="https://user-images.githubusercontent.com/74843139/196308291-30b3f21e-e87e-41d7-ba0b-7e8cd6313599.png)
