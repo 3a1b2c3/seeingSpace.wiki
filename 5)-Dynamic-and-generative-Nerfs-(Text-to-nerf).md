@@ -28,5 +28,9 @@ Implementation https://github.com/nerfstudio-project/nerfstudio/pull/1008/files
 ### Beyond RGB: Scene-Property Synthesis with Neural Radiance Fields
 * https://arxiv.org/pdf/2206.04669.pdf
 
+### NeRF-Art: Text-Driven Neural Radiance Fields Stylization, 2022
+* https://cassiepython.github.io/nerfart/
+![image](https://user-images.githubusercontent.com/74843139/208082092-19e5bb09-eeb3-4e5f-ae18-6d5773a2ec01.png)
+
 ### Service
 https://captures.lumalabs.ai/imagine
