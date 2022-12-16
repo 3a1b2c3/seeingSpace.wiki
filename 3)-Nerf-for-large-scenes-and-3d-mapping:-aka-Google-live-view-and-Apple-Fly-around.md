@@ -1,3 +1,5 @@
+- [Bounded and Unbounded Neural Radiance Fields](#bounded-and-unbounded-neural-radiance-fields)
+  * [Spatial distortions](#spatial-distortions)
   * [Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields](#mip-nerf-360--unbounded-anti-aliased-neural-radiance-fields)
   * [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs 2022](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs-2022)
 - [Combining multiple Nerfs to a map](#combining-multiple-nerfs-to-a-map)
