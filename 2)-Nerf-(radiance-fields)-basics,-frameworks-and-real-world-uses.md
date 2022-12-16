@@ -18,7 +18,8 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 ## Neural implicit surfaces
-<img src="https://user-images.githubusercontent.com/74843139/208043306-8ec9f672-a77c-4483-a924-e85f2a12e8a4.png width=300>
+
+<img src="https://user-images.githubusercontent.com/74843139/208043306-8ec9f672-a77c-4483-a924-e85f2a12e8a4.png" width=300>
 
 ## Nerf Basics, 2020
 #### The original NERf paper, 2020
