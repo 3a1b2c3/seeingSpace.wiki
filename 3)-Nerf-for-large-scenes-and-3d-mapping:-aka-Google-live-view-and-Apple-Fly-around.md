@@ -13,6 +13,14 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 ### Bounded and Unbounded Neural Radiance Fields
+Real forward-facing scenes and synthetic bounded scenes
+
+#### Spatial distortions
+
+If you are trying to reconstruct a scene or object from images, you may wish to consider adding a spatial distortion.
+
+When rendering a target view of a scene, the camera will emit a camera ray for each pixel and query the scene at points along this ray. We can choose where to query these points using different [samplers](https://docs.nerf.studio/en/latest/nerfology/model_components/visualize_samplers.html). These samplers have some notion of bounds that define where the ray should start and terminate. If you know that everything in your scenes exists within some predefined bounds (ie. a cube that a room fits in) then the sampler will properly sample the entire space. If however the scene is unbounded (ie. an outdoor scene) defining where to stop sampling is challenging. One option to increase the far sampling distance to a large value (ie. 1km). Alternatively we can warp the space into a fixed volume. Below are supported distortions.
+* https://docs.nerf.studio/en/latest/nerfology/model_components/visualize_spatial_distortions.html
 
 #### Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields
 https://jonbarron.info/mipnerf360/
