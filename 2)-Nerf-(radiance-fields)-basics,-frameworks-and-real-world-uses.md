@@ -21,7 +21,7 @@
 
 ## Neural implicit surfaces
 
-<img src="https://user-images.githubusercontent.com/74843139/208043306-8ec9f672-a77c-4483-a924-e85f2a12e8a4.png" width=500>
+<img src="https://user-images.githubusercontent.com/74843139/208043306-8ec9f672-a77c-4483-a924-e85f2a12e8a4.png" width=600>
 
 ## Nerf Basics, 2020
 #### The original NERf paper, 2020
