@@ -62,12 +62,20 @@ The neural network can also be converted to mesh in certain circumstances
 https://github.com/bmild/nerf/blob/master/extract_mesh.ipynb), we need to first infer which locations are occupied by the object. This is done by first create a grid volume in the form of a cuboid covering the whole object, then use the nerf model to predict whether a cell is occupied or not. This is the main reason why mesh construction is only available for 360 inward-facing scenes as forward facing scenes
  
 #### Point-Based Rendering
-ADOP: Approximate Differentiable One-Pixel Point Rendering, https://t.co/npOqsAstAx https://t.co/LE4ZdckQPO
+ADOP: Approximate Differentiable One-Pixel Point Rendering, 
+
+*https://t.co/npOqsAstAx https://t.co/LE4ZdckQPO
+
+#### Baking Neural Radiance Fields for Real-Time View Synthesis
+
+* https://arxiv.org/pdf/2103.14645.pdf
 
 #### PlenOctrees For Real-time Rendering of Neural Radiance Fields, 2021, NeRF-SH
 
-Neural Radiance Fields (NeRFs) in real time using PlenOctrees, an octree-based 3D representation which supports view-dependent effects. Our method can render 800x800 images at more than 150 FPS, which is over 3000 times faster than conventional NeRFs. We do so without sacrificing quality while preserving the ability of NeRFs to perform free-viewpoint rendering of scenes with arbitrary geometry and view-dependent effects. Real-time performance is achieved by pre-tabulating the NeRF into a PlenOctree. In order to preserve view-dependent effects such as specularities, we factorize the appearance via closed-form spherical basis functions. Specifically, we show that it is possible to train NeRFs to predict a spherical harmonic representation of radiance, removing the viewing direction as an input to the neural network. Furthermore, we show that PlenOctrees can be directly optimized to further minimize the reconstruction loss, which leads to equal or better quality compared to competing methods. Moreover, this octree optimization step can be used to reduce the training time, as we no longer need to wait for the NeRF training to converge fully. Our real-time neural rendering approach may potentially enable new applications such as 6-DOF industrial and product visualizations, as well as next generation AR/VR systems. PlenOctrees are amenable to in-browser rendering as well; 
- https://alexyu.net/plenoctrees/  
+Neural Radiance Fields (NeRFs) in real time using PlenOctrees, an octree-based 3D representation which supports view-dependent effects. Our method can render 800x800 images at more than 150 FPS, which is over 3000 times faster than conventional NeRFs. We do so without sacrificing quality while preserving the ability of NeRFs to perform free-viewpoint rendering of scenes with arbitrary geometry and view-dependent effects. Real-time performance is achieved by pre-tabulating the NeRF into a PlenOctree. 
+
+In order to preserve view-dependent effects such as specularities, we factorize the appearance via closed-form spherical basis functions. Specifically, we show that it is possible to train NeRFs to predict a spherical harmonic representation of radiance, removing the viewing direction as an input to the neural network. Furthermore, we show that PlenOctrees can be directly optimized to further minimize the reconstruction loss, which leads to equal or better quality compared to competing methods. Moreover, this octree optimization step can be used to reduce the training time, as we no longer need to wait for the NeRF training to converge fully. Our real-time neural rendering approach may potentially enable new applications such as 6-DOF industrial and product visualizations, as well as next generation AR/VR systems. PlenOctrees are amenable to in-browser rendering as well; 
+* https://alexyu.net/plenoctrees/  
 
  <img src="https://user-images.githubusercontent.com/74843139/149097640-ad95f396-6c55-48cf-880a-90712b40c1f9.png" width=400>  <img src="https://user-images.githubusercontent.com/74843139/149097424-e24176d4-aebe-4085-8e79-460cd2998048.png" width=400>
 Source https://alexyu.net/plenoctrees/
@@ -84,8 +92,10 @@ Proposes a **view-dependent sparse voxel model, Plenoxel (plenoptic volume eleme
  Source https://github.com/sxyu/svox2
  
  Also https://github.com/naruya/VaxNeRF
+https://avishek.net/2022/12/05/pytorch-guide-plenoxels-nerf-part-2.html
 
 https://www.youtube.com/watch?v=nRCOsBHt97E
+
 ### PlenOctrees For Real-time Rendering of Neural Radiance Fields
 * https://alexyu.net/plenoctrees/
 
