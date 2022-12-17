@@ -283,7 +283,7 @@ Also called **Differentiable Rendering** it promises to close the loop between c
 For more about Nerfs go to next chapter https://github.com/3a1b2c3/seeingSpace/wiki/2)-Nerf-(radiance-fields)-basics,-frameworks-and-real-world-uses
 
 
-  ##### Open problems / research topics
+ ## Open problems / research topics
 * Faster Inference and Rendering
 * Faster Training
 * View Synthesis for Dynamic Scenes/ Video
