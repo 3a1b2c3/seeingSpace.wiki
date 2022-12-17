@@ -116,3 +116,87 @@ https://arxiv.org/pdf/2203.11283.pdf
 https://www.unite.ai/creating-full-body-deepfakes-by-combining-multiple-nerfs/
 
 <img src="https://user-images.githubusercontent.com/74843139/196308291-30b3f21e-e87e-41d7-ba0b-7e8cd6313599.png" width=500>
+
+
+  
+####  Unconstrained Images
+###### NeRF in the Wild: Neural Radiance Fields for Unconstrained Photo Collections, Martin-Brualla, 2021
+Can handle inages with variable illumination (not photometrically static) cars and people may move, construction
+may begin or end, seasons and weather may change,
+ 
+
+###### Crowdsampling the Plenoptic Function with NeRF, published 2020
+Given a large number of **tourist photos taken at different times of day**, this machine learning based approach learns to construct a continuous set of light fields and to synthesize novel views capturing all-times-of-day scene appearance. achieve convincing changes across a variety of times of day and lighting conditions.
+mask out transient objects such as people and cars during training and evaluation.
+
+<img src="https://user-images.githubusercontent.com/74843139/134799704-32fd77d0-f71e-47aa-b763-fcef4af17e9d.png" width=500>
+
+<small><i>Source: https://www.semanticscholar.org/paper/Crowdsampling-the-Plenoptic-Function-Li-Xian</i></small>
+ 
+          
+<img src="https://user-images.githubusercontent.com/74843139/135809964-0501661b-2cfa-4ab2-a818-0f60bd6fd152.png" width=500>
+
+
+<small><i>Source: Crowdsampling the Plenoptic Function, 2020</i></small>
+                                                                                                                
+unsupervised manner. The approach takes unstructured Internet photos spanning
+some range of time-varying appearance in a scene and learns how to reconstruct a
+plenoptic slice, a representation of the light field that respects temporal structure
+in the plenoptic function when interpolated over time|for each of the viewing
+conditions captured in our input data. By designing our model to preserve the
+structure of real plenoptic functions, we force it to learn time-varying phenomena
+like the motion of shadows according to sun position. This lets us, for example,
+recover plenoptic slices for images taken at different times of day and interpolate between them to observe how shadows move as
+the day progresses (best seen in our supplemental video).
+ 
+ ![image](https://user-images.githubusercontent.com/74843139/142287041-711bee64-63fe-49b5-922b-f1046733b430.png)
+https://www.pyimagesearch.com/2021/11/17/computer-graphics-and-deep-learning-with-nerf-using-tensorflow-and-keras-part-2/
+ 
+Optimize for **Photometric Loss**: The difference between the predicted color of the pixel (shown in Figure 9) and the actual color of the pixel makes the photometric loss. This eventually allows us to perform backpropagation on the MLP and minimize the loss.
+In effect, we learn a representation of the scene that can produce high-quality views from a continuum
+of viewpoints and viewing conditions that vary with time.
+ 
+ <img src="https://user-images.githubusercontent.com/74843139/135836081-9dacc9ba-0ddb-4665-8e54-359b1e500dfa.png" width=500>
+
+        
+ <small><i>Source: NeRF-W Nerf in the wild</i></small>
+NeRF-W disentangles lighting from the underlying 3D scene geometry. The latter remains consistent even as the former changes.                                                                                                                                                          
+<img src="https://user-images.githubusercontent.com/74843139/135751323-ef8582a0-575d-41fb-9a40-861fbbbd35d3.png" width=500>
+                                                                                                                
+<small><i>Source: nerf in the wild</i></small>
+                                                        
+* Reference implementation (nerf and nerf in the wild using pytorch) https://github.com/kwea123/nerf_pl
+           
+###### NeROIC: Neural Object Capture and Rendering from Online Image Collection, 2022
+https://formyfamily.github.io/NeROIC/ We present a novel method to acquire object representations from online image collections, capturing high-quality geometry and material properties of arbitrary objects from photographs with varying cameras, illumination, and backgrounds. 
+
+                                                                                                     
+#### Towards Instant 3D Capture (with a cell phone): Nerfies
+<img src="https://user-images.githubusercontent.com/74843139/137580135-e9373469-3c76-42ff-b44c-7b11878e776c.png" width=500>
+
+
+ <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
+#### Neural Residual Flow Fields for Efficient Video Representations
+Article:https://lnkd.in/gsMbpD-7
+Code Repo:https://lnkd.in/gRWvhra5
+Implicit neural representation (INR) has emerged as a powerful paradigm for representing signals, such as images, videos, 3D shapes, etc. Although it has shown the ability to represent fine details, its efficiency as a data representation has not been extensively studied. In INR, the data is stored in the form of parameters of a neural network and general purpose optimization algorithms do not generally exploit the spatial and temporal redundancy in signals. In this paper, we suggest a novel INR approach to representing and compressing videos by explicitly removing data redundancy. Instead of storing raw RGB colors, we propose Neural Residual Flow Fields (NRFF), using motion information across video frames and residuals that are necessary to reconstruct a video. Maintaining the motion information, which is usually smoother and less complex than the raw signals, requires far fewer parameters. Furthermore, reusing redundant pixel values further improves the network parameter efficiency. Experimental results have shown that the proposed method outperforms the baseline methods by a significant margin.
+
+###  Multi-resolution Nerfs<a name="multiscale">
+#### MipNerf supersampling, 2021
+The rendering procedure used by neural radiance fields (NeRF) samples a scene with a single ray per pixel and may therefore produce renderings that are excessively blurred or aliased when training or testing images observe scene content at different resolutions. The straightforward solution of **supersampling** by rendering with multiple rays per pixel is impractical for NeRF, because rendering each ray requires querying a multilayer perceptron hundreds of times. 
+https://github.com/google/mipnerf
+
+See also:
+* https://github.com/3a1b2c3/seeingSpace/wiki/Nerf-for-3d-mapping:-aka-Google-live-view-and-Apple-Fly-around
+
+
+#### Semantic-Aware Implicit Neural Audio-Driven Video Portrait Generation,(NeRF), 2022
+Animating high-fidelity **video portrait with speech audio
+is crucial for virtual reality and digital entertainment.
+While most previous studies rely on accurate explicit structural
+information, recent works explore the implicit scene
+representation of Neural Radiance Fields (NeRF) for realistic
+generation.
+
+* https://alvinliu0.github.io/projects/SSP-NeRF
+ 
