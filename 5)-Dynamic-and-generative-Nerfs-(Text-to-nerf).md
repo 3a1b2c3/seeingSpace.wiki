@@ -8,7 +8,10 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-## Dynamic nerf from video with moving subjects
+## Deformable/Animation 
+* https://github.com/hustvl/TiNeuVox
+![image](https://user-images.githubusercontent.com/74843139/171968957-2f07797e-94f1-4fc2-a6c2-ac821229113a.png)
+
 ### D-nerf
 https://github.com/albertpumarola/D-NeRF
 
