@@ -41,6 +41,17 @@ The key idea in NeRF is to represent the entire volume space with a continuous f
 NeRF is good with complex geometries and deals with occlusion well.
 ![image](https://user-images.githubusercontent.com/74843139/192733599-093181d7-4bbb-4d68-8b92-a50b0605f87c.png)
 
+###  Nerf methods in comparison
+<img src="https://user-images.githubusercontent.com/74843139/141678579-c914e43a-b5f7-48a8-b1ea-bd3e35b8e871.png" width=300>
+<img src="https://user-images.githubusercontent.com/74843139/141678596-380bfa7e-495f-43e3-86d4-ec545014d368.png" width=300>
+<img src="https://user-images.githubusercontent.com/74843139/141678625-f08b60c2-0c8f-4a57-a460-4faf7a3470ca.png" width=300>
+
+<small><i>Advances in Neural Rendering, https://arxiv.org/abs/2111.05849</i></small>
+ <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
+
+
+
+
 * **Camera calibration** is often assumed to be a prerequisite, while in practice, this information is rarely accessible, and requires to be pre-computed with conventional techniques, such as  **Structure form motion (SfM) **. 
 * A common SfM frame work is Colmap https://colmap.github.io/
 
