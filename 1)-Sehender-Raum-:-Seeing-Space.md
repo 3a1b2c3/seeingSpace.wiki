@@ -1,4 +1,3 @@
-  * [Notes about capturing, rendering and digitally reconstruction the world](#notes-about-capturing--rendering-and-digitally-reconstruction-the-world)
 - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
@@ -27,9 +26,6 @@
     + [Multi-resolution Nerfs<a name="multiscale">](#multi-resolution-nerfs-a-name--multiscale--)
       - [MipNerf supersampling, 2021](#mipnerf-supersampling--2021)
       - [Semantic-Aware Implicit Neural Audio-Driven Video Portrait Generation,(NeRF), 2022](#semantic-aware-implicit-neural-audio-driven-video-portrait-generation--nerf---2022)
-        * [Learning to Factorize and Relight a City](#learning-to-factorize-and-relight-a-city)
-    + [Nerf methods in comparison](#nerf-methods-in-comparison)
-        * [Deformable/Animation](#deformable-animation)
         * [Open problems / research topics](#open-problems---research-topics)
 - [Conclusion](#conclusion)
 
