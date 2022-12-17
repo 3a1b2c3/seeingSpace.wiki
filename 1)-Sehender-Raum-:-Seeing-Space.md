@@ -401,24 +401,6 @@ generation.
 * https://alvinliu0.github.io/projects/SSP-NeRF
  
 
- 
- ##### Learning to Factorize and Relight a City
-A learning-based framework for disentangling
-outdoor scenes into temporally-varying illumination and permanent scene
-factors imagery from Google Street View, where the same locations are
-captured repeatedly through time.  
-<img src="https://twitter.com/i/status/1292919826726424578" width=500>
- 
- ![image](https://user-images.githubusercontent.com/74843139/139244166-ba465b77-425b-4767-8e76-003046ca24de.png)
-
-<img src="https://user-images.githubusercontent.com/74843139/138553169-1b84b49a-0c6a-4915-a89e-d1ae4a09f803.pngg" width=400><img src="https://user-images.githubusercontent.com/74843139/135739588-00789dba-9ddc-45a8-bc44-5a9f5c0fc7da.png" width=500>
-
-<small><i>Source: https://en.wikipedia.org/wiki/Light_stage</i></small>
- 
-<img src="https://user-images.githubusercontent.com/74843139/137584537-473c169d-bfeb-4f8e-a6ef-a5b80d7e71f1.png" width=500><img src="https://user-images.githubusercontent.com/74843139/137585106-e23fda39-222b-45ae-a3e0-f6bf6b5e6ef0.png" width=500>
- 
-
-
 
   ##### Open problems / research topics
 * Faster Inference and Rendering
