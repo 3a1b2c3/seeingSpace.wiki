@@ -3,6 +3,7 @@
   * [Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields](#mip-nerf-360--unbounded-anti-aliased-neural-radiance-fields)
   * [Mega-NeRF: Scalable Construction of Large-Scale NeRFs for Virtual Fly-Throughs 2022](#mega-nerf--scalable-construction-of-large-scale-nerfs-for-virtual-fly-throughs-2022)
 - [Combining multiple Nerfs to a map](#combining-multiple-nerfs-to-a-map)
+    + [Learning to Factorize and Relight a City, 2020](#learning-to-factorize-and-relight-a-city--2020)
   * [Building NeRF at City Scale, 2021](#building-nerf-at-city-scale--2021)
   * [Urban Radiance Fields](#urban-radiance-fields)
   * [LIDAR Constrained NeRF on Outdoor Scenes](#lidar-constrained-nerf-on-outdoor-scenes)
@@ -41,8 +42,8 @@ https://github.com/cmusatyalab/mega-nerf
 
 ###  Combining multiple Nerfs to a map
 
- 
- ##### Learning to Factorize and Relight a City
+
+ ##### Learning to Factorize and Relight a City, 2020
 A learning-based framework for disentangling
 outdoor scenes into temporally-varying illumination and permanent scene
 factors imagery from Google Street View, where the same locations are
