@@ -1,12 +1,4 @@
-## Notes about capturing, rendering and digitally reconstruction the world
-When I learned about **traditional computer graphics and photogrammetry** I missed the big picture about how all the pieces connect: with hardware, physics and machine learning aspects. It made it harder to understand recent research and its meaning for the field. Rendering 3D models from 2D images remains a challenging problem but incredible progress has been made since I first became interested in the topic 20 years ago (see below)
-
-*  TLDR: <a href="https://docs.google.com/presentation/d/1hnLXteodgoYD5awQpj_6VCiGHh8c5EyJx5-ia629Chs/edit?usp=sharing">Nerf in 10 slides</a>
-
-With neural rendering computer graphics and vision might be heading for its "Charles Darwin" moment where we can see and remove some limiting assumptions form the field. Some disjoint pieces may just fall into place: Computer graphics and vision now have a shared framework. Exciting times.
-
-I love to hear from anybody in the field https://www.linkedin.com/in/katrinschmid/
-   
+  * [Notes about capturing, rendering and digitally reconstruction the world](#notes-about-capturing--rendering-and-digitally-reconstruction-the-world)
 - ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
@@ -20,12 +12,6 @@ I love to hear from anybody in the field https://www.linkedin.com/in/katrinschmi
         * [Encodings comparison](#encodings-comparison)
         * [Input format: Local Light Field Fusion (LLFF)<a name="llff">, 2019](#input-format--local-light-field-fusion--llff--a-name--llff----2019)
         * [Multi Sphere Image, Multi-plane image (MPI)<a name="mpi">, local layered representation format and DeepMPI representation (2.5 D), 2020](#multi-sphere-image--multi-plane-image--mpi--a-name--mpi----local-layered-representation-format-and-deepmpi-representation--25-d---2020)
-        * [Parametric Encoding: Acorn: Adaptive coordinate networks for neural scene representation, 2021](#parametric-encoding--acorn--adaptive-coordinate-networks-for-neural-scene-representation--2021)
-        * [multi-resolution decomposition](#multi-resolution-decomposition)
-        * [Conversion to mesh or voxel](#conversion-to-mesh-or-voxel)
-        * [Point-Based Rendering](#point-based-rendering)
-        * [PlenOctrees For Real-time Rendering of Neural Radiance Fields, 2021, NeRF-SH](#plenoctrees-for-real-time-rendering-of-neural-radiance-fields--2021--nerf-sh)
-        * [Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">](#plenoxels--radiance-fields-without-neural-networks--2021-a-name--plenoxel--)
         * [Point-NeRF: Point-based Neural Radiance Fields, 2022](#point-nerf--point-based-neural-radiance-fields--2022)
     + [Novel (virtual) 2D view synthesis from plenoptic samples](#novel--virtual--2d-view-synthesis-from-plenoptic-samples)
       - [3d scene reconstruction and inverse and differential rendering](#3d-scene-reconstruction-and-inverse-and-differential-rendering)
@@ -48,7 +34,6 @@ I love to hear from anybody in the field https://www.linkedin.com/in/katrinschmi
 - [Conclusion](#conclusion)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 
 # "Classic rendering" in computer graphics
 Classical computer graphics methods approximate the physical process of image formation in the real world: light sources emit photons that interact with the objects in the scene, as a function of their geometry and material properties, before being recorded by a camera. This process is known as **light transport**.
