@@ -1,6 +1,7 @@
 - [Neural implicit surfaces](#neural-implicit-surfaces)
 - [Nerf Basics, 2020](#nerf-basics--2020)
     + [The original NERf paper, 2020](#the-original-nerf-paper--2020)
+  * [Nerf methods in comparison](#nerf-methods-in-comparison)
     + [Instant Neural Graphics Primitives (NGP), 2022](#instant-neural-graphics-primitives--ngp---2022)
 - [Speed optimizations](#speed-optimizations)
   * [Encodings](#encodings)
