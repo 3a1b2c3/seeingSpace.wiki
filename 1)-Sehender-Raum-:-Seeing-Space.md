@@ -419,20 +419,6 @@ captured repeatedly through time.
  
 
 
-###  Nerf methods in comparison
-<img src="https://user-images.githubusercontent.com/74843139/141678579-c914e43a-b5f7-48a8-b1ea-bd3e35b8e871.png" width=300>
-<img src="https://user-images.githubusercontent.com/74843139/141678596-380bfa7e-495f-43e3-86d4-ec545014d368.png" width=300>
-<img src="https://user-images.githubusercontent.com/74843139/141678625-f08b60c2-0c8f-4a57-a460-4faf7a3470ca.png" width=300>
-
-<small><i>Advances in Neural Rendering, https://arxiv.org/abs/2111.05849</i></small>
- <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
-
-
- ##### Deformable/Animation 
-* https://github.com/albertpumarola/D-NeRF
-* https://github.com/hustvl/TiNeuVox
-![image](https://user-images.githubusercontent.com/74843139/171968957-2f07797e-94f1-4fc2-a6c2-ac821229113a.png)
-
 
   ##### Open problems / research topics
 * Faster Inference and Rendering
