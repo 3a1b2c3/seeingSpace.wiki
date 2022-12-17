@@ -16,7 +16,7 @@
         * [Inverse rendering and differential rendering: explicitly reconstructing the scene](#inverse-rendering-and-differential-rendering--explicitly-reconstructing-the-scene)
       - [Novel view synthesis with neural rendering: Volume Rendering with Radiance Fields](#novel-view-synthesis-with-neural-rendering--volume-rendering-with-radiance-fields)
         * [Neural Radiance Fields (NeRF)<a name="nerf"> rendering: Representing Scenes as Neural Radiance Fields, published 2020 Mildenhall](#neural-radiance-fields--nerf--a-name--nerf---rendering--representing-scenes-as-neural-radiance-fields--published-2020-mildenhall)
-        * [Open problems / research topics](#open-problems---research-topics)
+  * [Open problems / research topics](#open-problems---research-topics)
 - [Conclusion](#conclusion)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
