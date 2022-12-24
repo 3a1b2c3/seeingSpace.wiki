@@ -1,4 +1,4 @@
-- ["Classic rendering" in computer graphics](#-classic-rendering--in-computer-graphics)
+- ["Classic rendering" in computer graphics, 1970s](#-classic-rendering--in-computer-graphics--1970s)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
 - [Neural Rendering, ca 1990s](#neural-rendering--ca-1990s)
@@ -21,7 +21,8 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-# "Classic rendering" in computer graphics
+
+# "Classic rendering" in computer graphics, 1970s
 Classical computer graphics methods approximate the physical process of image formation in the real world: light sources emit photons that interact with the objects in the scene, as a function of their geometry and material properties, before being recorded by a camera. This process is known as **light transport**.
 The process of transforming a scene definition including cameras, lights, surface geometry and material into a simulated camera image is known as **rendering**.
 
