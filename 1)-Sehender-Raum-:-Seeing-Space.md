@@ -286,21 +286,21 @@ For more about Nerfs go to next chapter https://github.com/3a1b2c3/seeingSpace/w
 
 * Generalization
   https://factorize-a-city.github.io/weather.html
-** Object Category Modeling
-** Large scale and unconstrained Images (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/3)-Nerf-for-large-scenes-and-3d-mapping:-aka-Google-live-view-and-Apple-Fly-around">3) Nerf for 3d mapping: aka Google live view and Apple Fly around</a>)
-** [Multi-scale and multi-resolution](#multiscale)
+* * Object Category Modeling
+* * Large scale and unconstrained Images (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/3)-Nerf-for-large-scenes-and-3d-mapping:-aka-Google-live-view-and-Apple-Fly-around">3) Nerf for 3d mapping: aka Google live view and Apple Fly around</a>)
+* * [Multi-scale and multi-resolution](#multiscale)
+
 * Geometric Model Reconstruction
-* [Labelling](#labelling) and Depth Estimation (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/4)-Nerf-Editing:-Relighting,-mesh-extraction-and-scene-segmentation">4) Nerf for relighting, mesh extraction, scene segmentation</a>)
+
 
 
 
 * View Synthesis for Dynamic Scenes/ Video (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/5)-Dynamic-and-generative-Nerfs-(Text-to-nerf)">5) Generative and dynamic Nerfs: Text to nerf</a>
-** [Deformable](#deformable)/Animation 
-
-
+* * [Deformable](#deformable)/Animation 
 
 * Compositionality (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/6)-Nerf-rendering,-compositing-and-web-viewing">6) Nerf rendering, compositing and web viewing</a>)
-* Editing / Editable NeRFs (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/6)-Nerf-rendering,-compositing-and-web-viewing">6) Nerf rendering, compositing and web viewing</a>)
+* * [Labelling](#labelling) and Depth Estimation (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/4)-Nerf-Editing:-Relighting,-mesh-extraction-and-scene-segmentation">4) Nerf for relighting, mesh extraction, scene segmentation</a>)
+* * Editing / Editable NeRFs (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/6)-Nerf-rendering,-compositing-and-web-viewing">6) Nerf rendering, compositing and web viewing</a>)
 
   
  
@@ -312,10 +312,7 @@ For more about Nerfs go to next chapter https://github.com/3a1b2c3/seeingSpace/w
  
 <small><i>Source: https://medium.com/@hurmh92/autonomous-driving-slam-and-3d-mapping-robot-e3cca3c52e95</i></small>
 
-<img src="https://user-images.githubusercontent.com/74843139/137446172-b1f57e66-fed8-4e9a-bba0-6ff0e686e54a.png" width=500>
- 
-<small><i>Source: https://medium.com/@hurmh92/autonomous-driving-slam-and-3d-mapping-robot-e3cca3c52e95</i></small>
-
+* 
 
 https://github.com/3a1b2c3/seeingSpace/wiki/Related-fields-(Photogrametry,-LIDAR,-SLAM-etc)
 https://github.com/3a1b2c3/seeingSpace/wiki/Important-concepts
