@@ -213,11 +213,6 @@ Its depth-wise resolution is limited by the number of discrete planes, and thus 
 **DeepMPI (2020)** extends p
 
 
- ##### Point-NeRF: Point-based Neural Radiance Fields, 2022
-Volumetric neural rendering methods like NeRF generate high-quality view synthesis results but are optimized per-scene leading to prohibitive reconstruction time. On the other hand, deep multi-view stereo methods can quickly reconstruct scene geometry via direct network inference. Point-NeRF combines the advantages of these two approaches by using neural 3D point clouds, with associated neural features, to model a radiance field. 
-
-https://arxiv.org/abs/2201.08845
-
  
 ### Novel (virtual) 2D view synthesis from plenoptic samples 
  
