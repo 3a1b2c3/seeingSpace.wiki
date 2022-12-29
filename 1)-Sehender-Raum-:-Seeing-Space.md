@@ -291,14 +291,19 @@ For more about Nerfs go to next chapter https://github.com/3a1b2c3/seeingSpace/w
 * [Labelling](#labelling) and Depth Estimation
 * Object Category Modeling
 
-* View Synthesis for Dynamic Scenes/ Video (see https://github.com/3a1b2c3/seeingSpace/wiki/5)-Dynamic-and-generative-Nerfs-(Text-to-nerf))
+
+
+* View Synthesis for Dynamic Scenes/ Video (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/5)-Dynamic-and-generative-Nerfs-(Text-to-nerf)">5) Generative and dynamic Nerfs: Text to nerf</a>
+
+)
 * [Deformable](#deformable)/Animation 
 
-* Compositionality (see [6) Nerf rendering, compositing and web viewing](https://github.com/3a1b2c3/seeingSpace/wiki/6)-Nerf-rendering,-compositing-and-web-viewing)
-* Editing / Editable NeRFs (see [6) Nerf rendering, compositing and web viewing](https://github.com/3a1b2c3/seeingSpace/wiki/6)-Nerf-rendering,-compositing-and-web-viewing)
+
+
+* Compositionality (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/6)-Nerf-rendering,-compositing-and-web-viewing">6) Nerf rendering, compositing and web viewing</a>)
+* Editing / Editable NeRFs (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/6)-Nerf-rendering,-compositing-and-web-viewing">6) Nerf rendering, compositing and web viewing</a>)
 
   
-
  
 <img src="https://user-images.githubusercontent.com/74843139/137584064-9dc8bd13-8c82-48b2-9733-bc72f8cf11cc.png" width=500><img src="https://user-images.githubusercontent.com/74843139/137584284-dd443eb8-82c3-4628-a518-ab133c5d8a69.png" width=500>
  
