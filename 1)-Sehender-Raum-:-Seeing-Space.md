@@ -280,19 +280,22 @@ For more about Nerfs go to next chapter https://github.com/3a1b2c3/seeingSpace/w
 
 
  ## Open problems / research topics
-* Faster Inference and Rendering
 * Faster Training
-* View Synthesis for Dynamic Scenes/ Video
-* [Deformable](#deformable)/Animation 
-* Editing / Editable NeRFs
+* Faster Inference and Rendering  (see [6) Nerf rendering, compositing and web viewing](https://github.com/3a1b2c3/seeingSpace/wiki/6)-Nerf-rendering,-compositing-and-web-viewing)
+
 * Generalization
   https://factorize-a-city.github.io/weather.html
-* [Unconstrained Images](#unconstraint)
-* Compositionality
-* Object Category Modeling
+* large scale and [unconstrained Images](#unconstraint)
 * [Multi-scale and multi-resolution](#multiscale)
-* Model Reconstruction
+* Geometric Model Reconstruction
 * [Labelling](#labelling) and Depth Estimation
+* Object Category Modeling
+
+* View Synthesis for Dynamic Scenes/ Video (see https://github.com/3a1b2c3/seeingSpace/wiki/5)-Dynamic-and-generative-Nerfs-(Text-to-nerf))
+* [Deformable](#deformable)/Animation 
+
+* Compositionality (see [6) Nerf rendering, compositing and web viewing](https://github.com/3a1b2c3/seeingSpace/wiki/6)-Nerf-rendering,-compositing-and-web-viewing)
+* Editing / Editable NeRFs (see [6) Nerf rendering, compositing and web viewing](https://github.com/3a1b2c3/seeingSpace/wiki/6)-Nerf-rendering,-compositing-and-web-viewing)
 
   
 
