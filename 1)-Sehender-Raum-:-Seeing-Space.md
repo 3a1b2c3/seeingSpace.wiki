@@ -281,21 +281,24 @@ For more about Nerfs go to next chapter https://github.com/3a1b2c3/seeingSpace/w
 
  ## Open problems / research topics
 * Faster Training
-* Faster Inference and Rendering  (see [6) Nerf rendering, compositing and web viewing](https://github.com/3a1b2c3/seeingSpace/wiki/6)-Nerf-rendering,-compositing-and-web-viewing)
+* Faster Inference and Rendering (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/6)-Nerf-rendering,-compositing-and-web-viewing">6) Nerf rendering, compositing and web viewing</a>)
+
 
 * Generalization
   https://factorize-a-city.github.io/weather.html
-* large scale and [unconstrained Images](#unconstraint)
+* Object Category Modeling
+* Large scale and unconstrained Images (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/3)-Nerf-for-large-scenes-and-3d-mapping:-aka-Google-live-view-and-Apple-Fly-around">3) Nerf for 3d mapping: aka Google live view and Apple Fly around</a>)
+
+
+
 * [Multi-scale and multi-resolution](#multiscale)
 * Geometric Model Reconstruction
-* [Labelling](#labelling) and Depth Estimation
-* Object Category Modeling
+* [Labelling](#labelling) and Depth Estimation (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/4)-Nerf-Editing:-Relighting,-mesh-extraction-and-scene-segmentation">4) Nerf for relighting, mesh extraction, scene segmentation</a>)
 
 
 
 * View Synthesis for Dynamic Scenes/ Video (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/5)-Dynamic-and-generative-Nerfs-(Text-to-nerf)">5) Generative and dynamic Nerfs: Text to nerf</a>
 
-)
 * [Deformable](#deformable)/Animation 
 
 
