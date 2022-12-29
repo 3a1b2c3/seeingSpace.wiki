@@ -22,7 +22,7 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-# "Classic rendering" in computer graphics, 1970s
+# "Classic rendering" in computer graphics, since 1970s
 Classical computer graphics methods approximate the physical process of image formation in the real world: light sources emit photons that interact with the objects in the scene, as a function of their geometry and material properties, before being recorded by a camera. This process is known as **light transport**.
 The process of transforming a scene definition including cameras, lights, surface geometry and material into a simulated camera image is known as **rendering**.
 
@@ -58,7 +58,7 @@ a topic of research for some time. However, major breakthroughs
 have only been made in recent years due to improved
 hardware and advancements in deep learning.
  
- # Neural Rendering, ca 1990s
+# Neural Rendering, ca 1990s
 Is a relative new technique that combines **classical or other 3D representation and renderer with deep neural networks** that rerender the classical render into a more complete and realistic views. In contrast to **Neural Image-based Rendering (N-IBR)**, neural rerendering does not use input views at runtime, and instead relies on the deep neural network to recover the missing details.
 **Deepfakes** are an early neural rendering technique in which a person in an existing image or video is replaced with someone else's likeness.
 The original approach is believed to be based on **Korshunova et al (2016)**, which used a convolutional neural network (CNN).
