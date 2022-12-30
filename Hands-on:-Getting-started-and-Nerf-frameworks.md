@@ -1,3 +1,7 @@
+- [NVIDIA Graphics card](#nvidia-graphics-card)
+- [Running on the cloud](#running-on-the-cloud)
+- [On your local machine (or hybrid with cloud)](#on-your-local-machine--or-hybrid-with-cloud-)
+  * [Nerf studios](#nerf-studios)
 - [Instant ngp, nvdiffrec and Kaolin wisp library](#instant-ngp--nvdiffrec-and-kaolin-wisp-library)
   * [Kaolin wisp library on windows](#kaolin-wisp-library-on-windows)
 - [nvdiffrec: mesh and light reconstruction from images](#nvdiffrec--mesh-and-light-reconstruction-from-images)
@@ -11,7 +15,8 @@ So after seeing everybody's cool Nerfs you want to try yourself. Here is your st
 Nerf's are expensive to compute.
 Your options will depend on whether you have a good NVIDIA graphics card available.
 This means a 3 (3060-3090) or 4 series graphics card with at least 8 GB ram in it. 
-Mac's generally wont work with NVIDIA CUDA which is used
+Mac's generally wont work with NVIDIA CUDA which is used to accelerate Nerf computing and rendering
+
 Dont be to disappointed if your  card doesnt fit the bill you can still run on the cloud.
 
 ## Running on the cloud
