@@ -4,6 +4,12 @@
   * [Recovering env maps from unmasked input](#recovering-env-maps-from-unmasked-input)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+So after seeing everybody's cool Nerfs you want to try yourself. Here is your step by step guide to choosing one
+
+## Graphics card
+Your options will depend on wheter you have a good NVIDIA graphics card avaialable
+
 ### Nerf studios
 To build tinycuda on a machine with low ram
 export MAX_JOBS=1 
