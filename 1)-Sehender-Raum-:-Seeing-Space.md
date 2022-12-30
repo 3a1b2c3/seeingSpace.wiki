@@ -330,4 +330,4 @@ Neural computing is very computationally expensive in part because (by design) i
 Many of such closed-form contain infinite integral that are impossible to solve. We then use approximations (like Monte Carlo Markov Chain) but they take a long time to converge. It is really worth it to use a neural network to at list prototype and find the right settings before computing the final version.
  
 
-https://arxiv.org/pdf/2203.01414.pdf ICARUS: A Specialized Architecture for Neural Radiance FieldRendering
+Join Nerf discord at https://discord.gg/bRCMhXBg or the Nerfstudio discord at https://discord.gg/B2wb62hA and build the future with us
