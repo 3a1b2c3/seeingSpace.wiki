@@ -17,9 +17,11 @@ Overview and papers:
 
 <a href="https://github.com/3a1b2c3/seeingSpace/wiki/7)-Related-fields-(Photogrametry,-LIDAR,-SLAM-etc)">7) Related fields (Photogrametry, LIDAR, SLAM etc)</a>
 
+Dont feel like reading but just want to try Nerfs: https://github.com/3a1b2c3/seeingSpace/wiki/Hands-on:-Nerf-frameworks
+
 * Getting hands on: Google colab setup for **NVIDIA Instant Nerf**, 
 so you can  try before buying a new gpu <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">Step by step</a>
-* <a href="https://github.com/3a1b2c3/seeingSpace/wiki/Hands-on:-Representing-plants-as-Nerf">Hands on: Representing plants as Nerfd</a>
+* <a href="https://github.com/3a1b2c3/seeingSpace/wiki/Hands-on:-Representing-plants-as-Nerf">Hands on: Representing plants as Nerfs</a>
 * <a href="https://github.com/3a1b2c3/seeingSpace/wiki/Instant-ngp,-nvdiffrec-and-Kaolin-wisp-library">Code experiments: NVIDIA research libraries and papers</a>
 * <a href="https://github.com/3a1b2c3/seeingSpace/wiki/Hands-on:-Plants-as-Nerf">Hands on: Representing plants as Nerf</a>
 
