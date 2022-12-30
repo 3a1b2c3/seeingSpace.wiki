@@ -1,4 +1,4 @@
--- [Picking a Nerf framework](#picking-a-nerf-framework)
+[Picking a Nerf framework](#picking-a-nerf-framework)
   * [NVIDIA Graphics card](#nvidia-graphics-card)
   * [Running on the cloud](#running-on-the-cloud)
     + [No code](#no-code)
@@ -21,10 +21,11 @@ This means a 3 (3060-3090) or 4 series graphics card with at least 8 GB ram in i
 Mac's generally wont work with NVIDIA CUDA which is used to accelerate Nerf computing and rendering
 
 Dont be to disappointed if your card doesn't fit the bill you can still run on the cloud.
+Join Nerf discord at https://discord.gg/bRCMhXBg or the Nerfstudio discord at https://discord.gg/B2wb62hA and build the future with us
 
 ## Running on the cloud
-### No code
-https://lumalabs.ai/ is a no code und in kostenloser beta. Einfach Anmelden und uploaden. The license situaion is unear at this point
+### No code: https://lumalabs.ai
+Is a no code app in closed free beta. Einfach Anmelden und uploaden. The license situation is unclear at this point
 
 ## On your local machine (or hybrid with cloud)
 ### Nerf studios
