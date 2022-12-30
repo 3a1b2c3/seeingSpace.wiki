@@ -1,26 +1,30 @@
-- [NVIDIA Graphics card](#nvidia-graphics-card)
-- [Running on the cloud](#running-on-the-cloud)
-- [On your local machine (or hybrid with cloud)](#on-your-local-machine--or-hybrid-with-cloud-)
-  * [Nerf studios](#nerf-studios)
-- [Instant ngp, nvdiffrec and Kaolin wisp library](#instant-ngp--nvdiffrec-and-kaolin-wisp-library)
-  * [Kaolin wisp library on windows](#kaolin-wisp-library-on-windows)
-- [nvdiffrec: mesh and light reconstruction from images](#nvdiffrec--mesh-and-light-reconstruction-from-images)
-  * [Recovering env maps from unmasked input](#recovering-env-maps-from-unmasked-input)
+-- [Picking a Nerf framework](#picking-a-nerf-framework)
+  * [NVIDIA Graphics card](#nvidia-graphics-card)
+  * [Running on the cloud](#running-on-the-cloud)
+    + [No code](#no-code)
+  * [On your local machine (or hybrid with cloud)](#on-your-local-machine--or-hybrid-with-cloud-)
+    + [Nerf studios](#nerf-studios)
+  * [NVIDIA Instant ngp, nvdiffrec and Kaolin wisp library](#nvidia-instant-ngp--nvdiffrec-and-kaolin-wisp-library)
+    + [Kaolin wisp library on windows](#kaolin-wisp-library-on-windows)
+  * [nvdiffrec: mesh and light reconstruction from images](#nvdiffrec--mesh-and-light-reconstruction-from-images)
+    + [Recovering env maps from unmasked input](#recovering-env-maps-from-unmasked-input)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 So after seeing everybody's cool Nerfs you want to try yourself. Here is your step by step guide to choosing one:
 
+# Picking a Nerf framework
 ## NVIDIA Graphics card
 Nerf's are expensive to compute.
 Your options will depend on whether you have a good NVIDIA graphics card available.
 This means a 3 (3060-3090) or 4 series graphics card with at least 8 GB ram in it. 
 Mac's generally wont work with NVIDIA CUDA which is used to accelerate Nerf computing and rendering
 
-Dont be to disappointed if your  card doesnt fit the bill you can still run on the cloud.
+Dont be to disappointed if your card doesn't fit the bill you can still run on the cloud.
 
 ## Running on the cloud
-https://lumalabs.ai/ is a no code und in kostenloser beta. Einfach Anmelden und uploaden. Die Lizenzsituation ist noch unklarfuer das Ergebnis(Edited)
+### No code
+https://lumalabs.ai/ is a no code und in kostenloser beta. Einfach Anmelden und uploaden. The license situaion is unear at this point
 
 ## On your local machine (or hybrid with cloud)
 ### Nerf studios
@@ -28,7 +32,7 @@ To build tinycuda on a machine with low ram
 export MAX_JOBS=1 
 Known and unsolved RAM blowout bug building tinyCUDA and cuda 11.3 https://github.com/NVlabs/tiny-cuda-nn/issues/175. I am upgrading to cuda 11.6 again
 
-## Instant ngp, nvdiffrec and Kaolin wisp library
+## NVIDIA Instant ngp, nvdiffrec and Kaolin wisp library
 ### Kaolin wisp library on windows
 
 Kaolin Wisp: A PyTorch Library and Engine for Neural Fields Research. 
