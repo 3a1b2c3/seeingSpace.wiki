@@ -6,13 +6,15 @@
     + [Nerfstudios (Local and cloud)](#nerfstudios--local-and-cloud-)
   * [NVIDIA Instant ngp, nvdiffrec and Kaolin wisp library](#nvidia-instant-ngp--nvdiffrec-and-kaolin-wisp-library)
     + [NVIDIA Instant](#nvidia-instant)
-    + [Kaolin wisp library on windows](#kaolin-wisp-library-on-windows)
-  * [nvdiffrec: mesh and light reconstruction from images](#nvdiffrec--mesh-and-light-reconstruction-from-images)
-    + [Recovering env maps from unmasked input](#recovering-env-maps-from-unmasked-input)
+    + [Kaolin wisp: A PyTorch Library and Engine for Neural Fields Research](#kaolin-wisp--a-pytorch-library-and-engine-for-neural-fields-research)
+    + [nvdiffrec: mesh and light reconstruction from images](#nvdiffrec--mesh-and-light-reconstruction-from-images)
+    + [NeRF-Factory](#nerf-factory)
+  * [Data sets](#data-sets)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 So after seeing everybody's cool Nerfs you want to try yourself. Here is your step by step guide to choosing one:
+TLDR: Lumalabs.ai is your easiest no code option to get started for more control pick one of NVIDIA instant ngp or nerfstudio 
 
 # Picking a Nerf framework
 ## NVIDIA rtx graphics card for local run
@@ -74,10 +76,18 @@ For differentiable marching tetrahedons, we have adapted code from NVIDIA's [Kao
 ### nvdiffrec: mesh and light reconstruction from images
 
 
+
 Joint optimization of topology, materials and lighting from multi-view image observations as described in the paper [Extracting Triangular 3D Models, Materials, and Lighting From Images](https://nvlabs.github.io/nvdiffrec/).
 
+Recovering env maps from unmasked input
+<img src="https://user-images.githubusercontent.com/74843139/176844599-fdc7e08f-e13d-4dc5-823f-f86521c07b61.png" width=450> <img src="https://user-images.githubusercontent.com/74843139/189911550-49cb767b-ddd2-4ba1-a558-665b6b021e20.png" width=450>
 
-<img src="https://user-images.githubusercontent.com/74843139/176844599-fdc7e08f-e13d-4dc5-823f-f86521c07b61.png" width=450>
+### NeRF-Factory
+I haven't looked deeply into it but there is also
+https://github.com/kakaobrain/NeRF-Factory
 
-### Recovering env maps from unmasked input
-<img src="https://user-images.githubusercontent.com/74843139/189911550-49cb767b-ddd2-4ba1-a558-665b6b021e20.png" width=450>
+## Data sets
+If you done want to use your own data here are some proven ones. Lience may vary
+
+* Synthetic/3d data
+* large scale environments: Tanks and temples
