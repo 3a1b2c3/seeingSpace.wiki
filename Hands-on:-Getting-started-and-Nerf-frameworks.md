@@ -14,6 +14,8 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 So after seeing everybody's cool Nerfs you want to try yourself. Here is your step by step guide to choosing one:
+
+
 TLDR: Lumalabs.ai is your easiest no code option to get started for more control pick one of NVIDIA instant ngp or nerfstudio 
 
 # Picking a Nerf framework
