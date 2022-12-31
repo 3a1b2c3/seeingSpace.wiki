@@ -38,12 +38,14 @@ Is a very easy to use no code app in closed free beta. You can sign up
 To build tinycuda on a machine with low ram
 export MAX_JOBS=1 
 https://docs.nerf.studio/en/latest/
+sdf
 
-* Apache license
-* Friendly community Nerfstudio discord at https://discord.gg/B2wb62hA a
-* Native Google colab support
+* Apache license, can be used commercially
+* Great documentation https://docs.nerf.studio/en/latest/
+* Friendly community Nerfstudio discord at https://discord.gg/B2wb62hA
+* Native Cloud/Google colab support
 
-![image](https://user-images.githubusercontent.com/74843139/210121606-2e7b05a2-9a3a-43ec-9d6f-f40a77e14e18.png)
+<img src="https://user-images.githubusercontent.com/74843139/210121606-2e7b05a2-9a3a-43ec-9d6f-f40a77e14e18.png" width=450>
 
 ## NVIDIA Instant ngp, nvdiffrec and Kaolin wisp library
 ### NVIDIA Instant
@@ -62,9 +64,10 @@ https://github.com/NVIDIAGameWorks/kaolin-wisp/commit/ec5ef7b0088899326b368ed49c
 * Some support in their github
 * No Colab/Cloud support
 
-![image](https://user-images.githubusercontent.com/74843139/184026110-c4b4363f-8a97-439f-b3f6-ecb48ed12592.png)
+<img src="https://user-images.githubusercontent.com/74843139/184026110-c4b4363f-8a97-439f-b3f6-ecb48ed12592.png" width=450>
 
-![image](https://user-images.githubusercontent.com/74843139/184026317-d393f453-634d-4098-a6d2-225233c25cbe.png)
+
+<img src="https://user-images.githubusercontent.com/74843139/184026317-d393f453-634d-4098-a6d2-225233c25cbe.png" width=450>
 For differentiable marching tetrahedons, we have adapted code from NVIDIA's [Kaolin: A Pytorch Library for Accelerating 3D Deep Learning Research](https://github.com/NVIDIAGameWorks/kaolin).
 
 
@@ -74,7 +77,7 @@ For differentiable marching tetrahedons, we have adapted code from NVIDIA's [Kao
 Joint optimization of topology, materials and lighting from multi-view image observations as described in the paper [Extracting Triangular 3D Models, Materials, and Lighting From Images](https://nvlabs.github.io/nvdiffrec/).
 
 
-![image](https://user-images.githubusercontent.com/74843139/176844599-fdc7e08f-e13d-4dc5-823f-f86521c07b61.png)
+<img src="https://user-images.githubusercontent.com/74843139/176844599-fdc7e08f-e13d-4dc5-823f-f86521c07b61.png" width=450>
 
 ### Recovering env maps from unmasked input
-![image](https://user-images.githubusercontent.com/74843139/189911550-49cb767b-ddd2-4ba1-a558-665b6b021e20.png)
+<img src="https://user-images.githubusercontent.com/74843139/189911550-49cb767b-ddd2-4ba1-a558-665b6b021e20.png" width=450>
