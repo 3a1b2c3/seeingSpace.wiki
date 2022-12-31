@@ -5,6 +5,9 @@ https://github.com/NVlabs/instant-ngp is probably the first commercial Nerf appl
 
 **Note:** NVIDIA instant Nerf uses a **commercial license**, please check it [here](https://github.com/NVlabs/instant-ngp)
 
+Need advice picking the right Nerf framework: 
+<a href="https://github.com/3a1b2c3/seeingSpace/wiki/Hands-on:-Getting-started-and-Nerf-frameworks">Getting started-and Nerf frameworks</a>
+
 
 ## TLDR: the theory
 
