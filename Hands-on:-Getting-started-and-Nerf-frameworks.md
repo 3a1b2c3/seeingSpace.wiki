@@ -17,10 +17,10 @@ So after seeing everybody's cool Nerfs you want to try yourself. Here is your st
 ## NVIDIA rtx graphics card for local run
 Nerf's are expensive to compute.
 Your options will depend on whether you have a good NVIDIA graphics card available.
-This means a 3 (3060-3090) or 4 series graphics card with at least 8 GB ram in it. 
+This means a rtx **3 series (3060-3090) or 4 series** graphics card with at least 8 GB RAm most commonly found in gaming machines or above.. 
 Mac's generally wont work with NVIDIA CUDA which is used to accelerate Nerf computing and rendering
 
-Dont be to disappointed if your card doesn't fit the bill you can still run on the cloud.
+Don't be to disappointed if your card doesn't fit the bill. You can still run on the cloud.
 Join Nerf discord at https://discord.gg/bRCMhXBg or the Nerfstudio discord at https://discord.gg/B2wb62hA and build the future with us
 
 ## Running on the cloud
@@ -30,6 +30,8 @@ Is a very easy to use no code app in closed free beta. You can sign up
 * Friendly community and discord channel
 * The license situation is unclear at this point
 
+![image](https://user-images.githubusercontent.com/74843139/210122332-7804d253-e34e-42b5-b19d-a35a3ad7fac6.png)
+
 ## On your local machine (or hybrid with cloud)
 ### Nerfstudios (Local and cloud)
 To build tinycuda on a machine with low ram
@@ -37,13 +39,18 @@ export MAX_JOBS=1
 
 * Apache license
 * Friendly community Nerfstudio discord at https://discord.gg/B2wb62hA a
+* Native Google colab support
 
 ![image](https://user-images.githubusercontent.com/74843139/210121606-2e7b05a2-9a3a-43ec-9d6f-f40a77e14e18.png)
 
 ## NVIDIA Instant ngp, nvdiffrec and Kaolin wisp library
-Getting hands on: Google colab setup for **NVIDIA Instant Nerf**, 
-so you can  try before buying a new gpu <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">Step by step</a>
+### NVIDIA Instant
 
+
+* Proprietary license
+* Some support in their github
+* Colab support
+ <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">Step by step</a>
 
 ### Kaolin wisp library on windows
 
@@ -51,7 +58,7 @@ Kaolin Wisp: A PyTorch Library and Engine for Neural Fields Research.
 Nice gui, great speed, fast iterations
 
 https://github.com/NVIDIAGameWorks/kaolin-wisp/commit/ec5ef7b0088899326b368ed49cc61f391fa06f60 i only had to change like 5 lines to make it run on windows.
-Lets see if it can run on colab
+* Proprietary license
 
 ![image](https://user-images.githubusercontent.com/74843139/184026110-c4b4363f-8a97-439f-b3f6-ecb48ed12592.png)
 
