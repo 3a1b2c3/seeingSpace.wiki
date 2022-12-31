@@ -44,33 +44,34 @@ Insta360
 * The license situation is unclear at this point
 * https://lumalabs.ai/
 
-![image](https://user-images.githubusercontent.com/74843139/210122332-7804d253-e34e-42b5-b19d-a35a3ad7fac6.png)
+<img src="https://user-images.githubusercontent.com/74843139/210122332-7804d253-e34e-42b5-b19d-a35a3ad7fac6.png" width=450>
 
 ## On your local machine (or hybrid with cloud/Google colab)
 ### Nerfstudios (Local and cloud)
-
+Nerfstudios is recommendation if you are comfortable with git and running some basic python
 * https://docs.nerf.studio/en/latest/
 
 
 * Apache license, can be used commercially
 * Great documentation https://docs.nerf.studio/en/latest/
-* Friendly community Nerfstudio discord at https://discord.gg/B2wb62hA
+* Friendly discord community Nerfstudio discord at https://discord.gg/B2wb62hA
 * Native Cloud/Google Colab support
-* insta 360
-* https://autonomousvision.github.io/sdfstudio/
+* insta360 support
 * Mesh and point clod export
+* A sdf version is also available https://autonomousvision.github.io/sdfstudio/
 
-<img src="https://user-images.githubusercontent.com/74843139/210121606-2e7b05a2-9a3a-43ec-9d6f-f40a77e14e18.png" width=450>
+<img src="https://user-images.githubusercontent.com/74843139/210121606-2e7b05a2-9a3a-43ec-9d6f-f40a77e14e18.png" width=450> <img src="https://user-images.githubusercontent.com/74843139/210121606-2e7b05a2-9a3a-43ec-9d6f-f40a77e14e18.png" width=450>
 
 ## NVIDIA Instant ngp, nvdiffrec and Kaolin wisp library
 ### NVIDIA Instant nerf
 Is the original paper and comes with a gui. 
-All written in CUDA 
+All written in CUDA, needs modest tech skills to build and not very suitable for custome development.
 
 * NVIDIA instant Nerf uses a commercial license, please check it [here](https://github.com/NVlabs/instant-ngp)
 * Some support in their github
 * Colab support
  <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">Step by step</a>
+<img src="https://user-images.githubusercontent.com/74843139/210157689-da0dff85-6451-4759-9419-fb9e2c9a4252.png" width=450>
 
 ### Kaolin wisp: A PyTorch Library and Engine for Neural Fields Research
 Nice gui, great speed, fast iterations
