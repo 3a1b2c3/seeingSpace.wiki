@@ -1,10 +1,11 @@
-[Picking a Nerf framework](#picking-a-nerf-framework)
-  * [NVIDIA Graphics card](#nvidia-graphics-card)
+- [Picking a Nerf framework](#picking-a-nerf-framework)
+  * [NVIDIA rtx graphics card for local run](#nvidia-rtx-graphics-card-for-local-run)
   * [Running on the cloud](#running-on-the-cloud)
-    + [No code](#no-code)
+    + [No code: Nerf as a service https://lumalabs.ai beta](#no-code--nerf-as-a-service-https---lumalabsai-beta)
   * [On your local machine (or hybrid with cloud)](#on-your-local-machine--or-hybrid-with-cloud-)
-    + [Nerf studios](#nerf-studios)
+    + [Nerfstudios (Local and cloud)](#nerfstudios--local-and-cloud-)
   * [NVIDIA Instant ngp, nvdiffrec and Kaolin wisp library](#nvidia-instant-ngp--nvdiffrec-and-kaolin-wisp-library)
+    + [NVIDIA Instant](#nvidia-instant)
     + [Kaolin wisp library on windows](#kaolin-wisp-library-on-windows)
   * [nvdiffrec: mesh and light reconstruction from images](#nvdiffrec--mesh-and-light-reconstruction-from-images)
     + [Recovering env maps from unmasked input](#recovering-env-maps-from-unmasked-input)
@@ -52,26 +53,27 @@ export MAX_JOBS=1
 * Colab support
  <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">Step by step</a>
 
-### Kaolin wisp library on windows
-
-Kaolin Wisp: A PyTorch Library and Engine for Neural Fields Research. 
+### Kaolin wisp: A PyTorch Library and Engine for Neural Fields Research
 Nice gui, great speed, fast iterations
 
 https://github.com/NVIDIAGameWorks/kaolin-wisp/commit/ec5ef7b0088899326b368ed49cc61f391fa06f60 i only had to change like 5 lines to make it run on windows.
-* Proprietary license
+* Proprietary license, free for non-commercial use
+* Some support in their github
+* No Colab/Cloud support
 
 ![image](https://user-images.githubusercontent.com/74843139/184026110-c4b4363f-8a97-439f-b3f6-ecb48ed12592.png)
 
 ![image](https://user-images.githubusercontent.com/74843139/184026317-d393f453-634d-4098-a6d2-225233c25cbe.png)
+For differentiable marching tetrahedons, we have adapted code from NVIDIA's [Kaolin: A Pytorch Library for Accelerating 3D Deep Learning Research](https://github.com/NVIDIAGameWorks/kaolin).
 
 
-## nvdiffrec: mesh and light reconstruction from images
+### nvdiffrec: mesh and light reconstruction from images
 
-![image](https://user-images.githubusercontent.com/74843139/176844599-fdc7e08f-e13d-4dc5-823f-f86521c07b61.png)
 
 Joint optimization of topology, materials and lighting from multi-view image observations as described in the paper [Extracting Triangular 3D Models, Materials, and Lighting From Images](https://nvlabs.github.io/nvdiffrec/).
 
-For differentiable marching tetrahedons, we have adapted code from NVIDIA's [Kaolin: A Pytorch Library for Accelerating 3D Deep Learning Research](https://github.com/NVIDIAGameWorks/kaolin).
+
+![image](https://user-images.githubusercontent.com/74843139/176844599-fdc7e08f-e13d-4dc5-823f-f86521c07b61.png)
 
 ### Recovering env maps from unmasked input
 ![image](https://user-images.githubusercontent.com/74843139/189911550-49cb767b-ddd2-4ba1-a558-665b6b021e20.png)
