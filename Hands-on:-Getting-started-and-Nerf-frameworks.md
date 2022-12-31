@@ -17,6 +17,7 @@ So after seeing everybody's cool Nerfs you want to try yourself. Here is your st
 
 
 TLDR: Lumalabs.ai is your easiest no code option to get started for more control pick one of NVIDIA instant ngp or nerfstudio 
+Join Nerf discord at https://discord.gg/bRCMhXBg or the Nerfstudio discord at https://discord.gg/B2wb62hA and build the future with us
 
 # Picking a Nerf framework
 ## NVIDIA rtx graphics card for local run
@@ -26,7 +27,6 @@ This means a rtx **3 series (3060-3090) or 4 series** graphics card with at leas
 Mac's generally wont work with NVIDIA CUDA which is used to accelerate Nerf computing and rendering
 
 Don't be to disappointed if your card doesn't fit the bill. You can still run on the cloud.
-Join Nerf discord at https://discord.gg/bRCMhXBg or the Nerfstudio discord at https://discord.gg/B2wb62hA and build the future with us
 
 ## Running on the cloud
 ### No code: Nerf as a service https://lumalabs.ai beta
@@ -34,7 +34,8 @@ Is a very easy to use no code app in closed free beta. You can sign up
 
 * Friendly community and discord channel
 * The license situation is unclear at this point
-* https://docs.nerf.studio/en/latest/
+* https://lumalabs.ai/
+
 ![image](https://user-images.githubusercontent.com/74843139/210122332-7804d253-e34e-42b5-b19d-a35a3ad7fac6.png)
 
 ## On your local machine (or hybrid with cloud)
