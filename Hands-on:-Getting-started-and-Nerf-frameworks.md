@@ -1,15 +1,16 @@
 - [Picking a Nerf framework](#picking-a-nerf-framework)
-  * [NVIDIA rtx graphics card for local run](#nvidia-rtx-graphics-card-for-local-run)
-  * [Running on the cloud](#running-on-the-cloud)
-    + [No code: Nerf as a service https://lumalabs.ai beta](#no-code--nerf-as-a-service-https---lumalabsai-beta)
-  * [On your local machine (or hybrid with cloud)](#on-your-local-machine--or-hybrid-with-cloud-)
+  * [Hardware: NVIDIA rtx graphics card for local run](#hardware--nvidia-rtx-graphics-card-for-local-run)
+  * [Languages and tools](#languages-and-tools)
+  * [Running on the cloud/ Google colab](#running-on-the-cloud--google-colab)
+    + [No code: Nerf as a service https://lumalabs.ai (beta)](#no-code--nerf-as-a-service-https---lumalabsai--beta-)
+  * [On your local machine (or hybrid with cloud/Google colab)](#on-your-local-machine--or-hybrid-with-cloud-google-colab-)
     + [Nerfstudios (Local and cloud)](#nerfstudios--local-and-cloud-)
   * [NVIDIA Instant ngp, nvdiffrec and Kaolin wisp library](#nvidia-instant-ngp--nvdiffrec-and-kaolin-wisp-library)
-    + [NVIDIA Instant](#nvidia-instant)
+    + [NVIDIA Instant nerf](#nvidia-instant-nerf)
     + [Kaolin wisp: A PyTorch Library and Engine for Neural Fields Research](#kaolin-wisp--a-pytorch-library-and-engine-for-neural-fields-research)
     + [nvdiffrec: mesh and light reconstruction from images](#nvdiffrec--mesh-and-light-reconstruction-from-images)
     + [NeRF-Factory](#nerf-factory)
-  * [Data sets](#data-sets)
+  * [Popular NeRF datasets](#popular-nerf-datasets)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -32,7 +33,7 @@ Mac's generally wont work with NVIDIA CUDA which is used to accelerate Nerf comp
 Don't be to disappointed if your card doesn't fit the bill. You can still run on the cloud.
 
 ## Languages and tools
-CUDA Tinycuda python pytorch
+Most of the frameworks use CUDA, specifically Tinycuda and PyTorch. 
 
 ## Running on the cloud/ Google colab
 ### No code: Nerf as a service https://lumalabs.ai (beta)
@@ -95,12 +96,23 @@ Joint optimization of topology, materials and lighting from multi-view image obs
 Recovering env maps from unmasked input
 <img src="https://user-images.githubusercontent.com/74843139/176844599-fdc7e08f-e13d-4dc5-823f-f86521c07b61.png" width=450> <img src="https://user-images.githubusercontent.com/74843139/189911550-49cb767b-ddd2-4ba1-a558-665b6b021e20.png" width=450>
 
-### NeRF-Factory
+## NeRF-Factory
 I haven't looked deeply into it but there is also
 https://github.com/kakaobrain/NeRF-Factory
 
-## Popular NeRF datasets.
-If you done want to use your own data here are some proven ones. Lience may vary
+This contains PyTorch-implementation of 7 popular NeRF models.
+
+    NeRF: [[Project Page]](https://www.matthewtancik.com/nerf) [[Paper]](https://arxiv.org/abs/2003.08934) [[Code]](https://github.com/bmild/nerf)
+    NeRF++: [[Paper]](http://arxiv.org/abs/2010.07492) [[Code]](https://github.com/Kai-46/nerfplusplus)
+    DVGO: [[Project Page]](https://sunset1995.github.io/dvgo/) [[Paper-v1]](https://arxiv.org/abs/2111.11215) [[Paper-v2]](https://arxiv.org/abs/2206.05085) [[Code]](https://github.com/sunset1995/DirectVoxGO)
+    Plenoxels: [[Project Page]](https://alexyu.net/plenoxels/) [[Paper]](https://arxiv.org/abs/2112.05131) [[Code]](https://github.com/sxyu/svox2)
+    Mip-NeRF: [[Project Page]](https://jonbarron.info/mipnerf/) [[Paper]](https://arxiv.org/abs/2103.13415) [[Code]](https://github.com/google/mipnerf)
+    Mip-NeRF360: [[Project Page]](https://jonbarron.info/mipnerf360/) [[Paper]](https://arxiv.org/abs/2111.12077) [[Code]](https://github.com/google-research/multinerf)
+    Ref-NeRF: [[Project Page]](https://dorverbin.github.io/refnerf/) [[Paper]](https://arxiv.org/abs/2112.03907) [[Code]](https://github.com/google-research/multinerf)
+
+
+## Popular NeRF datasets
+If you done want to use your own data here are some proven ones. License may vary
 
 *   NeRF Blender: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
 *    NeRF LLFF: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
