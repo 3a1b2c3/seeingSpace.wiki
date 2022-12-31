@@ -99,8 +99,13 @@ Recovering env maps from unmasked input
 I haven't looked deeply into it but there is also
 https://github.com/kakaobrain/NeRF-Factory
 
-## Data sets
+## Popular NeRF datasets.
 If you done want to use your own data here are some proven ones. Lience may vary
 
-* Synthetic/3d data
-* large scale environments: Tanks and temples
+*   NeRF Blender: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
+*    NeRF LLFF: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
+*    Tanks and Temples: [link](https://drive.google.com/file/d/11KRfN91W1AxAW6lOFs4EeYDbeoQZCi87/view?usp=sharing)
+*     LF: [link](https://drive.google.com/file/d/1gsjDjkbTh4GAR9fFqlIDZ__qR9NYTURQ/view?usp=sharing)
+*      NeRF-360: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
+*      NeRF-360-v2: [link](https://jonbarron.info/mipnerf360/)
+*      Shiny Blender: [link](https://dorverbin.github.io/refnerf/)
