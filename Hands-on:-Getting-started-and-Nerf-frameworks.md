@@ -16,11 +16,14 @@
 So after seeing everybody's cool Nerfs you want to try yourself. Here is your step by step guide to choosing one:
 
 
-TLDR: Lumalabs.ai is your easiest no code option to get started for more control pick one of NVIDIA instant ngp or nerfstudio 
-Join Nerf discord at https://discord.gg/bRCMhXBg or the Nerfstudio discord at https://discord.gg/B2wb62hA and build the future with us
+TLDR: Your choices will depend on your available hardware and ability to run code locally or the cloud (no actual coding required). If you use a fisheye camera your choices are limited as well.
+
+Lumalabs.ai is your easiest no code option to get started for more control pick one of NVIDIA instant ngp or nerfstudio 
+
+Join **Nerf discord** at https://discord.gg/bRCMhXBg or the Nerfstudio discord at https://discord.gg/B2wb62hA and build the future with us
 
 # Picking a Nerf framework
-## NVIDIA rtx graphics card for local run
+## Hardware: NVIDIA rtx graphics card for local run
 Nerf's are expensive to compute.
 Your options will depend on whether you have a good NVIDIA graphics card available.
 This means a rtx **3 series (3060-3090) or 4 series** graphics card with at least 8 GB RAm most commonly found in gaming machines or above.. 
@@ -28,9 +31,13 @@ Mac's generally wont work with NVIDIA CUDA which is used to accelerate Nerf comp
 
 Don't be to disappointed if your card doesn't fit the bill. You can still run on the cloud.
 
-## Running on the cloud
-### No code: Nerf as a service https://lumalabs.ai beta
-Is a very easy to use no code app in closed free beta. You can sign up
+## Languages and tools
+CUDA Tinycuda python pytorch
+
+## Running on the cloud/ Google colab
+### No code: Nerf as a service https://lumalabs.ai (beta)
+A very easy to use no code app in closed free beta. You can sign up and just upload images
+Insta360
 
 * Friendly community and discord channel
 * The license situation is unclear at this point
@@ -38,25 +45,28 @@ Is a very easy to use no code app in closed free beta. You can sign up
 
 ![image](https://user-images.githubusercontent.com/74843139/210122332-7804d253-e34e-42b5-b19d-a35a3ad7fac6.png)
 
-## On your local machine (or hybrid with cloud)
+## On your local machine (or hybrid with cloud/Google colab)
 ### Nerfstudios (Local and cloud)
-To build tinycuda on a machine with low ram
-export MAX_JOBS=1 
-https://docs.nerf.studio/en/latest/
-sdf
+
+* https://docs.nerf.studio/en/latest/
+
 
 * Apache license, can be used commercially
 * Great documentation https://docs.nerf.studio/en/latest/
 * Friendly community Nerfstudio discord at https://discord.gg/B2wb62hA
-* Native Cloud/Google colab support
+* Native Cloud/Google Colab support
+* insta 360
+* https://autonomousvision.github.io/sdfstudio/
+* Mesh and point clod export
 
 <img src="https://user-images.githubusercontent.com/74843139/210121606-2e7b05a2-9a3a-43ec-9d6f-f40a77e14e18.png" width=450>
 
 ## NVIDIA Instant ngp, nvdiffrec and Kaolin wisp library
-### NVIDIA Instant
+### NVIDIA Instant nerf
+Is the original paper and comes with a gui. 
+All written in CUDA 
 
-
-* Proprietary license
+* NVIDIA instant Nerf uses a commercial license, please check it [here](https://github.com/NVlabs/instant-ngp)
 * Some support in their github
 * Colab support
  <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">Step by step</a>
