@@ -30,13 +30,14 @@ Is a very easy to use no code app in closed free beta. You can sign up
 
 * Friendly community and discord channel
 * The license situation is unclear at this point
-
+* https://docs.nerf.studio/en/latest/
 ![image](https://user-images.githubusercontent.com/74843139/210122332-7804d253-e34e-42b5-b19d-a35a3ad7fac6.png)
 
 ## On your local machine (or hybrid with cloud)
 ### Nerfstudios (Local and cloud)
 To build tinycuda on a machine with low ram
 export MAX_JOBS=1 
+https://docs.nerf.studio/en/latest/
 
 * Apache license
 * Friendly community Nerfstudio discord at https://discord.gg/B2wb62hA a
