@@ -17,7 +17,7 @@ Overview and papers:
 
 <a href="https://github.com/3a1b2c3/seeingSpace/wiki/7)-Related-fields-(Photogrametry,-LIDAR,-SLAM-etc)">7) Related fields (Photogrametry, LIDAR, SLAM etc)</a>
 
-Dont feel like reading but just want to try Nerfs: https://github.com/3a1b2c3/seeingSpace/wiki/Hands-on:-Nerf-frameworks
+Dont feel like reading but just want to try Nerfs: https://github.com/3a1b2c3/seeingSpace/wiki/Hands-on:-Getting-started-and-Nerf-frameworks
 
 * Getting hands on: Google colab setup for **NVIDIA Instant Nerf**, 
 so you can  try before buying a new gpu <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">Step by step</a>
