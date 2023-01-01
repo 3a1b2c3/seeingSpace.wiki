@@ -36,12 +36,13 @@ the scene from any viewpoint.
 <img src="https://user-images.githubusercontent.com/74843139/210166868-f167da7c-c6d0-4fbe-800e-f90f650a0f7f.png" width=450>
 <img src="https://user-images.githubusercontent.com/74843139/210168145-02534820-4851-4075-af08-6882e71651ac.png" width=450>
 
-Raytracing vs raymarching
+Raytracing (geometry) vs raymarching (volumes)
 
 <img src="https://theaisummer.com/static/neural-rendering-9426a8c169c8b05ed9970f29d6ba1a26.gif" width=450>
-Ray tracing means analytically determining intersection between a ray and some geometry. What’s that mean? Well lets take the example of a sphere and a ray. Using [math](https://www.scratchapixel.com/lessons/3d-basic-rendering/minimal-ray-tracer-rendering-simple-shapes/ray-sphere-intersection) you can calculate exactly if the ray will hit that sphere and exactly where. The great part is that math **doesn’t involve any iteration**. So what that means is that regardless of where your ray is, where or how far away the sphere is, you will ALWAYS be able to calculate the intersection position (or lack thereof) with a few math operations. 
 
-ray marching works on all sorts of fun SDFs but is iterative and slower. Ray marching is a little different, particularly with signed distance fields (SDF). The marching is an iterative process based on the SDF. What that means is that it’s interactive and that performance WILL change based on your SDF and the position of your sphere. So why do ray marching if it’s so much slower? 
+Ray tracing means analytically determining intersection between a ray and some geometry. Lets take the example of a sphere and a ray. Using [math](https://www.scratchapixel.com/lessons/3d-basic-rendering/minimal-ray-tracer-rendering-simple-shapes/ray-sphere-intersection) you can calculate exactly if the ray will hit that sphere and exactly where. The great part is that math **doesn’t involve any iteration**. So what that means is that regardless of where your ray is, where or how far away the sphere is, you will ALWAYS be able to calculate the intersection position (or lack thereof) with a few math operations. 
+
+ray marching works on all sorts of fun SDFs but is iterative and slower. Ray marching is a little different, particularly with signed distance fields (SDF). The marching is an iterative process based on the SDF. What that means is that it’s interactive and that performance WILL change based on your SDF and the position of your sphere.
 
 #### In Nerfstudio
 <img src="https://user-images.githubusercontent.com/74843139/205427473-b393a6be-ba2e-4c2e-b8e3-79f914b0ba7b.png" width=500><img src="https://user-images.githubusercontent.com/74843139/205427850-cc82ee27-99fc-4cd1-a463-f11390d9636d.png" width=500>
