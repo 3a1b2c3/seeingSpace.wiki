@@ -19,6 +19,7 @@ At the moment a NVIDIA series 3 or 4 rtx graphics card is required severely limi
 
 
 ## Nerf Rendering Basics
+### Ray marching
 <img src="https://user-images.githubusercontent.com/74843139/205427473-b393a6be-ba2e-4c2e-b8e3-79f914b0ba7b.png" width=500><img src="https://user-images.githubusercontent.com/74843139/205427850-cc82ee27-99fc-4cd1-a463-f11390d9636d.png" width=500>
 
 In NeRF we take advantage of a hierarchical sampling scheme that first uses a uniform sampler and is followed by a PDF sampler.
