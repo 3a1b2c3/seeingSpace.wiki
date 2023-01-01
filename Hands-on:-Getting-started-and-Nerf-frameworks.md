@@ -25,7 +25,7 @@
       - [nvdiffrec: mesh and light reconstruction from images](#nvdiffrec--mesh-and-light-reconstruction-from-images-1)
   * [NeRF-Factory](#nerf-factory-1)
 - [NeRF datasets](#nerf-datasets-1)
-- [Popular NeRF datasets](#popular-nerf-datasets-1)
+  * [Popular NeRF datasets](#popular-nerf-datasets-1)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -263,7 +263,7 @@ This contains PyTorch-implementation of 7 popular NeRF models.
 Some tips capturing data
 https://www.linkedin.com/posts/jonathanstephens_how-to-capture-images-for-3d-reconstruction-activity-6979541705494597632-rlRs
 
-# Popular NeRF datasets
+## Popular NeRF datasets
 If you done want to use your own data here are some proven ones. License may vary
 
 *   NeRF Blender: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
