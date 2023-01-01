@@ -3,7 +3,6 @@
   * [Languages and tools](#languages-and-tools)
   * [Running on the cloud](#running-on-the-cloud)
     + [No code cloud app: Nerf as a service Lumalabs.ai (beta)](#no-code-cloud-app--nerf-as-a-service-lumalabsai--beta-)
-    + [Polycam 3d scanner](#polycam-3d-scanner)
   * [On your local machine (or hybrid with cloud/Google Colab)](#on-your-local-machine--or-hybrid-with-cloud-google-colab-)
     + [Nerfstudios (Local and cloud)](#nerfstudios--local-and-cloud-)
     + [NVIDIA Instant ngp, nvdiffrec and Kaolin wisp library](#nvidia-instant-ngp--nvdiffrec-and-kaolin-wisp-library)
@@ -31,6 +30,7 @@
   * [Popular NeRF datasets](#popular-nerf-datasets-1)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 So after seeing everybody's cool Nerfs you want to try yourself. 
 By now we are in the lucky position to have some real choices when it comes to creating Nerf's.
@@ -69,11 +69,6 @@ My recommendation for a quick no code start into Nerfs.
 
 <img src="https://user-images.githubusercontent.com/74843139/210122332-7804d253-e34e-42b5-b19d-a35a3ad7fac6.png" width=450>
 
-### Polycam 3d scanner
-Claims to support nerfs now
-https://twitter.com/polycam3d/status/1593349632872001536?lang=en
-* Free trial 
-* Closed source
 
 ## On your local machine (or hybrid with cloud/Google Colab)
 ### Nerfstudios (Local and cloud)
@@ -90,6 +85,7 @@ Seems the most future proof at this point.
 * Friendly discord community Nerfstudio discord at https://discord.gg/B2wb62hA
 * Native Cloud/Google Colab support with a web gui
 * Fisheye and insta360 camera support
+* Polycam 3d integration
 * Mesh, texture and point cloud export
 * A sdf version is also available https://autonomousvision.github.io/sdfstudio/
 
