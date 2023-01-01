@@ -32,6 +32,8 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 So after seeing everybody's cool Nerfs you want to try yourself. 
 By now we are in the lucky position to have some **real choices when it comes to creating Nerf's***.
