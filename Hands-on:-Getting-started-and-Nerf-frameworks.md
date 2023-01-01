@@ -1,7 +1,7 @@
 - [Picking a Nerf framework](#picking-a-nerf-framework)
   * [Hardware: NVIDIA rtx graphics card for local run](#hardware--nvidia-rtx-graphics-card-for-local-run)
+  * [Clouds options](#clouds-options)
   * [Languages and tools](#languages-and-tools)
-  * [Clouds](#clouds)
   * [Running on the cloud](#running-on-the-cloud)
     + [No code cloud app: Nerf as a service Lumalabs.ai (beta)](#no-code-cloud-app--nerf-as-a-service-lumalabsai--beta-)
   * [On your local machine (or hybrid with cloud/Google Colab)](#on-your-local-machine--or-hybrid-with-cloud-google-colab-)
@@ -33,6 +33,7 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
+
 So after seeing everybody's cool Nerfs you want to try yourself. 
 By now we are in the lucky position to have some real choices when it comes to creating Nerf's.
 
@@ -53,8 +54,11 @@ Mac's or other computer using non NVIDIA brands of gpus generally wont work with
 Don't be to disappointed if your card doesn't fit the bill. You can still run on the cloud.
 
 ## Clouds options
-* Google Colab can be free or a cheap monthly plan. The graphic cards available 
+Most framework can be run on the cloud but do not provide a gui there, Nerfstudio being the exception
+
+* **Google Colab** can be free or a cheap monthly plan with no setup https://colab.research.google.com. The graphic cards available are sufficient to train nerfs
 * Ready-to-run **AWS Cloud Image** pre-installed with Nerfstudio and Instant-NGP: https://aws.amazon.com/marketplace/pp/prodview-j557wovfkxxbk - and Stable Diffusion is included as well ready to run
+Individual framworks have 
 
 ## Languages and tools
 Most of the frameworks use NVIDIA CUDA, specifically Tinycuda and PyTorch and a camera tracker called Colmap.
@@ -66,12 +70,12 @@ Rapid development, but since its a beta **still unclear what the commercial prod
 
 My recommendation for a quick no code start into Nerfs.
 
-* Friendly community and discord channel
+* Friendly community and discord channel (invitation only)
+* The future pricing and **license situation is unclear** at this point
 * Mesh, texture and point cloud export
 * Fisheye and insta360 camera support
 * Closed source, but rest api
-* Web viewer doesnt really show nerfs(but renderings and meshes)
-* The future **license situation is unclear** at this point
+* Web viewer doesn't really show nerfs (but renderings and meshes)
 * https://lumalabs.ai/
 
 <img src="https://user-images.githubusercontent.com/74843139/210122332-7804d253-e34e-42b5-b19d-a35a3ad7fac6.png" width=450>
@@ -82,17 +86,16 @@ My recommendation for a quick no code start into Nerfs.
 Very active development and community.
 Large range of Nerf models Mip-NeRF, Nerfact, Instant-NGP and Semantic[ NeRF](https://docs.nerf.studio/en/latest/nerfology/methods/nerf.html)-W
 
-
 Nerfstudios is **my recommendation if you are comfortable with git and running some python**.
 Seems the most future proof at this point.
 
 
 * Open source, Apache license, can be used commercially
-* Great documentation https://docs.nerf.studio/en/latest/
+* Great documentation: https://docs.nerf.studio/en/latest/
 * Friendly discord community Nerfstudio discord at https://discord.gg/B2wb62hA
 * Native Cloud/Google Colab support with a web gui
 * Fisheye and insta360 camera support
-* Polycam 3d integration
+* Polycam 3d integration, https://poly.cam
 * Mesh, texture and point cloud export
 * A sdf version is also available https://autonomousvision.github.io/sdfstudio/
 
