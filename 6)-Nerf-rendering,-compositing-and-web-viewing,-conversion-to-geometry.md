@@ -7,11 +7,11 @@
   * [Depth, 2022](#depth--2022)
     + [DoF-NeRF: Depth-of-Field Meets Neural Radiance Fields](#dof-nerf--depth-of-field-meets-neural-radiance-fields)
 - [Web rendering](#web-rendering)
-    + [Conversion to mesh or voxel](#conversion-to-mesh-or-voxel)
-      - [Conversion to mesh](#conversion-to-mesh)
-    + [MobileNeRF: Exploiting the Polygon Rasterization Pipeline](#mobilenerf--exploiting-the-polygon-rasterization-pipeline)
-      - [Conversion to Voxel](#conversion-to-voxel)
-    + [Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">](#plenoxels--radiance-fields-without-neural-networks--2021-a-name--plenoxel--)
+  * [Conversion to mesh or voxel](#conversion-to-mesh-or-voxel)
+    + [Conversion to mesh](#conversion-to-mesh)
+      - [MobileNeRF: Exploiting the Polygon Rasterization Pipeline](#mobilenerf--exploiting-the-polygon-rasterization-pipeline)
+    + [Conversion to Voxel](#conversion-to-voxel)
+      - [Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">](#plenoxels--radiance-fields-without-neural-networks--2021-a-name--plenoxel--)
     + [Point-Based Rendering](#point-based-rendering)
     + [Baking Neural Radiance Fields for Real-Time View Synthesis, 2021](#baking-neural-radiance-fields-for-real-time-view-synthesis--2021)
     + [PlenOctrees For Real-time Rendering of Neural Radiance Fields, 2021, NeRF-SH](#plenoctrees-for-real-time-rendering-of-neural-radiance-fields--2021--nerf-sh)
@@ -76,14 +76,15 @@ they are generally based on the pinhole
 
 ## Web rendering 
 
-#### Conversion to mesh or voxel
+### Conversion to mesh or voxel
 
 Neural radiance field (NeRF) techniques from volume
 rendering to accumulate samples of this scene representation along rays to render
 the scene from any viewpoint. 
 
+![image](https://user-images.githubusercontent.com/74843139/210169324-a60bd732-afb7-455e-b540-adf8c96f2638.png)
 
-##### Conversion to mesh
+#### Conversion to mesh
 The neural network can also be converted to mesh in certain circumstances
 https://github.com/bmild/nerf/blob/master/extract_mesh.ipynb), we need to first infer which locations are occupied by the object. This is done by first create a grid volume in the form of a cuboid covering the whole object, then use the nerf model to predict whether a cell is occupied or not. This is the main reason why mesh construction is only available for 360 inward-facing scenes as forward facing scenes.
 
@@ -92,7 +93,7 @@ Mesh based rendering has been around long and gpus are optimized for it.
 <img src="https://user-images.githubusercontent.com/74843139/210167263-4567765a-097a-4769-bbbe-10cb1f0939ee.png " width=450>
 * https://docs.nerf.studio/en/latest/quickstart/export_geometry.html
 
-#### MobileNeRF: Exploiting the Polygon Rasterization Pipeline
+##### MobileNeRF: Exploiting the Polygon Rasterization Pipeline
 for Efficient Neural Field Rendering on Mobile Architectures
 * https://mobile-nerf.github.io/
 
@@ -100,8 +101,8 @@ for Efficient Neural Field Rendering on Mobile Architectures
 <img src="https://user-images.githubusercontent.com/74843139/210168314-7bce5d15-897a-4230-9fb3-ccf38d1db413.png" width=500>
 
 
-##### Conversion to Voxel
-#### Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">
+#### Conversion to Voxel
+##### Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">
 [Plenoptic voxels](https://arxiv.org/abs/2112.05131) (Plenoxels) replace the MLP in the center of NeRF with a sparse 3D grid. Each query point is interpolated from its surrounding voxels. New 2D views are hence rendered without running a neural network, which greatly reduces complexity and computational requirements. Plenoxels provide a similar visual quality to NeRF while being two orders of magnitude faster.
 Proposes a **view-dependent sparse voxel model, Plenoxel (plenoptic volume element)**, that can optimize to the same fidelity as Neural Radiance Fields (NeRFs) without any neural networks. Our typical optimization time is 11 minutes on a single GPU, a speedup of two orders of magnitude compared to NeRF. 
 
