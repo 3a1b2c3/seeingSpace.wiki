@@ -88,24 +88,25 @@ Seems the most future proof at this point.
 
 ### NVIDIA Instant ngp, nvdiffrec and Kaolin wisp library
 #### NVIDIA Instant nerf
-Is the original paper and comes with a gui. Can do some rendering but has little active development and probably wont be a product ever.
-Offers a single nerf model and some sdf.
+Is the original paper and comes with a gui. 
 All written in CUDA, needs modest tech skills to build and not very suitable for custom development.
+Can do some rendering but has **little active development and probably wont be a product ever**.
+Offers a single nerf model and some sdf.
 
 * https://github.com/NVlabs/instant-ngp
 * NVIDIA instant Nerf uses a commercial license, please check it [here](https://github.com/NVlabs/instant-ngp)
 * Some user support in their github
-* No Colab support but its possible torun it there
+* No Colab support but its possible to run it there see my tests
  <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">Step by step</a>
 <img src="https://user-images.githubusercontent.com/74843139/210157689-da0dff85-6451-4759-9419-fb9e2c9a4252.png" width=450>
+* Limited Mesh export and fisheye supprt
 
-* Limited Mesh export
-![image](https://user-images.githubusercontent.com/74843139/210157781-f7680385-6b30-49ca-a443-fdfd7b67685a.png)
+<img src="https://user-images.githubusercontent.com/74843139/210157781-f7680385-6b30-49ca-a443-fdfd7b67685a.png" width=450>
 
 #### Kaolin wisp: A PyTorch Library and Engine for Neural Fields Research
-Setup is a bit involved but it has a nice gui, great speed and fast iterations.
+Setup is a bit involved but it has a **nice gui, great speed and fast iterations**.
 More research than creator oriented.  
-Good for custom coding, library gets some some development.
+Good for custom coding, library gets some active development.
 
 * Proprietary license, free for non-commercial use
 * Some user support in their github https://github.com/NVIDIAGameWorks/kaolin-wisp
