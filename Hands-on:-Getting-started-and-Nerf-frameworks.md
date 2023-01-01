@@ -24,6 +24,8 @@
       - [Kaolin wisp: A PyTorch Library and Engine for Neural Fields Research](#kaolin-wisp--a-pytorch-library-and-engine-for-neural-fields-research-1)
       - [nvdiffrec: mesh and light reconstruction from images](#nvdiffrec--mesh-and-light-reconstruction-from-images-1)
   * [NeRF-Factory](#nerf-factory-1)
+  * [Kornia](#kornia)
+  * [Google research](#google-research)
 - [NeRF datasets](#nerf-datasets-1)
   * [Popular NeRF datasets](#popular-nerf-datasets-1)
 
@@ -261,6 +263,13 @@ This contains PyTorch-implementation of 7 popular NeRF models.
    * Ref-NeRF: [[Project Page]](https://dorverbin.github.io/refnerf/) [[Paper]](https://arxiv.org/abs/2112.03907) [[Code]](https://github.com/google-research/multinerf)
 * Apache License
 
+## Kornia
+Havent tried this yet, let me know if you do
+https://github.com/kornia/kornia/releases/tag/v0.6.8
+
+## Google research
+Havent tried this yet, let me know if you do
+https://github.com/google-research/google-research/blob/master/trainable_grids/Voxel_based_Radiance_Fields.ipynb
 
 # NeRF datasets
 Some tips capturing data
