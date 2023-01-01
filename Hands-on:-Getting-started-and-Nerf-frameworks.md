@@ -24,7 +24,7 @@ So after seeing everybody's cool Nerfs you want to try yourself.
 By now we are in the lucky position to have some **real choices when it comes to creating Nerf's**.
 
 
-TLDR: Your choices will depend on your **available hardware and ability to install and run mostly python code locally or the cloud** (no actual coding required). If you want to use a fish eye camera to capture your choices are more limited as well.
+TLDR: Your choices will depend on your **available hardware and ability to install and run mostly python code locally or the cloud** (no actual coding required). If you want to use a fish eye camera to capture your choices are more limited as well. Mesh, texture and point cloud export are not standard with all implementations if you expect to use these.
 
 <a href="Lumalabs.ai">Lumalabs.ai</a> is an easiest **no code option** to get started for more control pick one of **NVIDIA instant ngp or nerfstudio**. 
 
