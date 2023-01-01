@@ -176,9 +176,10 @@ https://spinnerf3d.github.io/
 
 
 ## Conversion to geometry
-<img src="https://user-images.githubusercontent.com/74843139/210167263-4567765a-097a-4769-bbbe-10cb1f0939ee.png " width=450>
+<img src="https://user-images.githubusercontent.com/74843139/210167263-4567765a-097a-4769-bbbe-10cb1f0939ee.png" width=450>
+<img src="https://user-images.githubusercontent.com/74843139/210169324-a60bd732-afb7-455e-b540-adf8c96f2638.png" width=450>
+
 * https://docs.nerf.studio/en/latest/quickstart/export_geometry.html
-<img src="https://user-images.githubusercontent.com/74843139/210169324-a60bd732-afb7-455e-b540-adf8c96f2638.png  width=450>
 
 The neural network can also be converted to mesh in certain circumstances
 https://github.com/bmild/nerf/blob/master/extract_mesh.ipynb), we need to first infer which locations are occupied by the object. This is done by first create a grid volume in the form of a cuboid covering the whole object, then use the nerf model to predict whether a cell is occupied or not. This is the main reason why mesh construction is only available for 360 inward-facing scenes as forward facing scenes.
