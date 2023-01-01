@@ -107,53 +107,7 @@ The term peak signal-to-noise ratio (PSNR) is an expression for the ratio betwee
 https://github.com/NVlabs/instant-ngp
 
 ## Open Nerf Frameworks
-
-
-### Kaolin Wisp: A PyTorch Library and Engine for Neural Fields Research, 2022
-* https://github.com/NVIDIAGameWorks/kaolin-wisp
-* Nice gui,CUDA accelerated
-* All non-commercial use permitted 
-* SDF and nerf
-No marching cubes. Nerf is generally not great at explicit surface reconstruction, it is light in space. Marching cubes is low quality. Not included in kaolin wisp anyways. I would go with [nvdiffrec](https://github.com/NVlabs/nvdiffrec) if a textured model is your goal.
-
-See also https://github.com/3a1b2c3/seeingSpace/wiki/Code-Experiments:-Nerf-frameworks
-![image](https://user-images.githubusercontent.com/74843139/194696448-9a93646a-d619-4022-951d-2b374b8c851f.png)
-
-### Pytorch3D
-Has some Nerf features planned
-* https://ai.facebook.com/blog/implicitron-a-new-modular-extensible-framework-for-neural-implicit-representations-in-pytorch3d/
-
-* https://pytorch3d.org/
-
-### Nerf Factory, 2022
-* Apache licensed [NeRF](https://kakaobrain.github.io/NeRF-Factory/docs/performance/nerf/)
-*[NeRF++](https://kakaobrain.github.io/NeRF-Factory/docs/performance/nerfpp/)
-*[DVGO](https://kakaobrain.github.io/NeRF-Factory/docs/performance/dvgo/)
-*[Plenoxels](https://kakaobrain.github.io/NeRF-Factory/docs/performance/plenoxel/)
-*[Mip-NeRF](https://kakaobrain.github.io/NeRF-Factory/docs/performance/mipnerf/)
-*[Mip-NeRF 360](https://kakaobrain.github.io/NeRF-Factory/docs/performance/mipnerf360/)
-*[Ref-NeRF](https://kakaobrain.github.io/NeRF-Factory/docs/performance/refnerf/)
-
-* https://kakaobrain.github.io/NeRF-Factory/
-
-### Nerf Studio, 2022
-* Nerfstudio provides a simple API that allows for a simplified end-to-end process of creating, training, and visualizing NeRFs. The library supports an interpretable implementation of NeRFs by modularizing each component.
-* Uses tiny cuda nn for fast MLPs in nerfacto, which uses CUDA under the hood. For our instant-ngp implementation, uses  nerfacc which also had CUDA
-
-* Apache License
-* Nerfacto: our de facto NeRF method combines modules focused on quality with modules focused on faster rendering. Nerfstudio easily lets us experiment with the best of both worlds!
-The `nerfacto` method has two main differences compared to `NGP`, it contracts an unbounded scene into a bounded region (this makes far objects shaper) and is uses a neural network to predict where object surfaces are (NGP stores and occupancy voxel grid)
-
-* NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis
-* Instant NGP: Instant Neural Graphics Primitives with a Multiresolution Hash Encoding
-* Mipnerf: A Multiscale Representation for Anti-Aliasing Neural Radiance Fields
-* NerfW: Neural Radiance Fields for Unconstrained Photo Collections
-* Semantic NeRF: In-Place Scene Labeling and Understanding with Implicit Scene Representation
-
-* https://docs.nerf.studio/en/latest/index.html
-
-### Kornia, 2022
-https://github.com/kornia/kornia/releases/tag/v0.6.8
+https://github.com/3a1b2c3/seeingSpace/wiki/Hands-on:-Getting-started-and-Nerf-frameworks
 
 ## Known real world uses
 ###  3d Mapping
