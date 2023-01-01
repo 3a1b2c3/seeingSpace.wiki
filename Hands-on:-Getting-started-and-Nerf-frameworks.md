@@ -19,9 +19,9 @@ So after seeing everybody's cool Nerfs you want to try yourself. Here is your st
 
 TLDR: Your choices will depend on your **available hardware and ability to run mostly python code locally or the cloud** (no actual coding required). If you use a fisheye camera your choices are limited as well.
 
-<a href="Lumalabs.ai">Lumalabs.ai</a> is your easiest **no code option** to get started for more control pick one of **NVIDIA instant ngp or nerfstudio**. 
+<a href="Lumalabs.ai">Lumalabs.ai</a> is an easiest **no code option** to get started for more control pick one of **NVIDIA instant ngp or nerfstudio**. 
 
-Join **Nerf discord** at https://discord.gg/bRCMhXBg or the Nerfstudio discord at https://discord.gg/B2wb62hA and build the future with us
+Join a **Nerf discord** at https://discord.gg/bRCMhXBg or the Nerfstudio discord at https://discord.gg/B2wb62hA and build the future with us
 
 # Picking a Nerf framework
 ## Hardware: NVIDIA rtx graphics card for local run
