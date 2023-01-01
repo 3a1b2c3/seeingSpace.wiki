@@ -1,6 +1,7 @@
 - [Picking a Nerf framework](#picking-a-nerf-framework)
   * [Hardware: NVIDIA rtx graphics card for local run](#hardware--nvidia-rtx-graphics-card-for-local-run)
   * [Languages and tools](#languages-and-tools)
+  * [Clouds](#clouds)
   * [Running on the cloud](#running-on-the-cloud)
     + [No code cloud app: Nerf as a service Lumalabs.ai (beta)](#no-code-cloud-app--nerf-as-a-service-lumalabsai--beta-)
   * [On your local machine (or hybrid with cloud/Google Colab)](#on-your-local-machine--or-hybrid-with-cloud-google-colab-)
