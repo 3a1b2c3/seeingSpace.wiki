@@ -25,7 +25,8 @@ By now we are in the lucky position to have some **real choices when it comes to
 
 TLDR: Your choices will depend on **available hardware and ability to install and run mostly python code locally or the cloud** (no actual coding required). If you want to use a **fish eye camera** to capture your choices are more limited as well. Mesh, texture and point cloud export are not standard with all implementations if you expect to use these.
 
-<a href="Lumalabs.ai">Lumalabs.ai</a> is an easiest **no code option** to get started for more control pick one of **NVIDIA 
+<a href="Lumalabs.ai">Lumalabs.ai</a> is an easiest **no code option** to get started. 
+For more control pick one of **NVIDIA 
 <a href="https://docs.nerf.studio/en/latest/">instant ngp</a> or 
 <a href="https://github.com/NVlabs/instant-ngp">nerfstudio</a>**. 
 
