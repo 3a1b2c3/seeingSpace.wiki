@@ -146,20 +146,22 @@ This contains PyTorch-implementation of **7 popular NeRF models**
 * Apache License
 
 ## Kornia
+Kornia is a differentiable computer vision library for PyTorch. 
 I haven't tried. Let me know if you do
 
-https://github.com/kornia/kornia/releases
+https://github.com/kornia/kornia/releases/tag/v0.6.8
 * Apache License
+
+## Pytorch3d
+Some work in pytorch3d, i haven't tried. Let me know if you do
+
+https://github.com/facebookresearch/pytorch3d/tree/main/projects/nerf
 
 ## Google research
 I haven't tried. Let me know if you do
 
 https://github.com/google-research/google-research/blob/master/trainable_grids/Voxel_based_Radiance_Fields.ipynb
 
-## Pytorch3d
-Some work in pytorch3d, i haven't tried. Let me know if you do
-
-https://github.com/facebookresearch/pytorch3d/tree/main/projects/nerf
 
 # NeRF datasets
 Some tips capturing Nerf data
