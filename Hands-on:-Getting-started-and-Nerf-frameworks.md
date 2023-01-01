@@ -15,7 +15,7 @@
   * [Google research](#google-research)
   * [Pytorch3d](#pytorch3d)
 - [NeRF datasets](#nerf-datasets)
-- [Popular NeRF datasets](#popular-nerf-datasets)
+  * [Popular NeRF datasets](#popular-nerf-datasets)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
