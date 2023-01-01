@@ -23,10 +23,14 @@
 **Faster Inference and real time rendering**  will be crucial to see Nerf adopted widely.
 
 At the moment a NVIDIA series 3 or 4 rtx graphics card is required severely limiting the number of machines Nerf's can be generated an viewed on on unless cloud computing is used.
-
+https://docs.nerf.studio/en/latest/quickstart/export_geometry.html
 
 ## Nerf Rendering Basics
 ### Ray marching
+
+Neural radiance field (NeRF) techniques from volume
+rendering to accumulate samples of this scene representation along rays to render
+the scene from any viewpoint. 
 
 <img src="https://user-images.githubusercontent.com/74843139/210166868-f167da7c-c6d0-4fbe-800e-f90f650a0f7f.png" width=450>
 <img src="https://user-images.githubusercontent.com/74843139/210168145-02534820-4851-4075-af08-6882e71651ac.png" width=450>
@@ -34,7 +38,7 @@ At the moment a NVIDIA series 3 or 4 rtx graphics card is required severely limi
 Raytracing vs raymarching
 
 <img src="https://theaisummer.com/static/neural-rendering-9426a8c169c8b05ed9970f29d6ba1a26.gif" width=450>
-Ray tracing is a bit of a overloaded term, but in this context I use it to mean analytically determining intersection between a ray and some geometry. What’s that mean? Well lets take the example of a sphere and a ray. Using [math](https://www.scratchapixel.com/lessons/3d-basic-rendering/minimal-ray-tracer-rendering-simple-shapes/ray-sphere-intersection) you can calculate exactly if the ray will hit that sphere and exactly where. The great part is that math doesn’t involve any iteration. So what that means is that regardless of where your ray is, where or how far away the sphere is, you will ALWAYS be able to calculate the intersection position (or lack thereof) with a few math operations. 
+Ray tracing means analytically determining intersection between a ray and some geometry. What’s that mean? Well lets take the example of a sphere and a ray. Using [math](https://www.scratchapixel.com/lessons/3d-basic-rendering/minimal-ray-tracer-rendering-simple-shapes/ray-sphere-intersection) you can calculate exactly if the ray will hit that sphere and exactly where. The great part is that math **doesn’t involve any iteration**. So what that means is that regardless of where your ray is, where or how far away the sphere is, you will ALWAYS be able to calculate the intersection position (or lack thereof) with a few math operations. 
 
 ray marching works on all sorts of fun SDFs but is iterative and slower. Ray marching is a little different, particularly with signed distance fields (SDF). The marching is an iterative process based on the SDF. What that means is that it’s interactive and that performance WILL change based on your SDF and the position of your sphere. So why do ray marching if it’s so much slower? 
 
@@ -72,7 +76,6 @@ they are generally based on the pinhole
 ## Web rendering 
 
 #### Conversion to mesh or voxel
-![image](https://user-images.githubusercontent.com/74843139/210167263-4567765a-097a-4769-bbbe-10cb1f0939ee.png)
 
 Neural radiance field (NeRF) techniques from volume
 rendering to accumulate samples of this scene representation along rays to render
@@ -82,7 +85,10 @@ the scene from any viewpoint.
 The neural network can also be converted to mesh in certain circumstances
 https://github.com/bmild/nerf/blob/master/extract_mesh.ipynb), we need to first infer which locations are occupied by the object. This is done by first create a grid volume in the form of a cuboid covering the whole object, then use the nerf model to predict whether a cell is occupied or not. This is the main reason why mesh construction is only available for 360 inward-facing scenes as forward facing scenes.
 
-Mesh based rendering has been around long and gpus are optimzed for it. 
+Mesh based rendering has been around long and gpus are optimized for it. 
+
+<img src="https://user-images.githubusercontent.com/74843139/210167263-4567765a-097a-4769-bbbe-10cb1f0939ee.png " width=450>
+* https://docs.nerf.studio/en/latest/quickstart/export_geometry.html
 
 #### Point-Based Rendering
 ADOP: Approximate Differentiable One-Pixel Point Rendering, 
