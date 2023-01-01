@@ -268,11 +268,13 @@ This contains PyTorch-implementation of 7 popular NeRF models.
 * Apache License
 
 ## Kornia
-Havent tried this yet, let me know if you do
+Haven't tried this yet, let me know if you do
+
 https://github.com/kornia/kornia/releases/tag/v0.6.8
 
 ## Google research
-Havent tried this yet, let me know if you do
+Haven't tried this yet, let me know if you do
+
 https://github.com/google-research/google-research/blob/master/trainable_grids/Voxel_based_Radiance_Fields.ipynb
 
 # NeRF datasets
