@@ -103,6 +103,9 @@ is a meshing algorithm that uses depth maps to extract a surface as a mesh. This
 
 ##### MobileNeRF: Exploiting the Polygon Rasterization Pipeline, 2022
 for Efficient Neural Field Rendering on Mobile Architectures
+
+The NeRF is represented as a set of polygons with textures representing binary opacities and feature vectors. Traditional rendering of the polygons with a z-buffer yields an image with features at every pixel, which are interpreted by a small, view-dependent MLP running in a fragment shader to produce a final pixel color. This approach enables NeRFs to be rendered with the traditional polygon rasterization pipeline, which provides massive pixel-level parallelism, achieving interactive frame rates on a wide range of compute platforms, including mobile phones. 
+
 * https://mobile-nerf.github.io/
 
 <img src="https://user-images.githubusercontent.com/74843139/205428954-042fe84e-01be-47b5-96de-a962d0cb12ef.png" width=500>
