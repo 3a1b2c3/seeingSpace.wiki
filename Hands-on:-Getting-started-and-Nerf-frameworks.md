@@ -290,16 +290,16 @@ Haven't tried this yet, let me know if you do
 https://github.com/google-research/google-research/blob/master/trainable_grids/Voxel_based_Radiance_Fields.ipynb
 
 # NeRF datasets
-Some tips capturing data
+Some tips capturing Nerf data
 https://www.linkedin.com/posts/jonathanstephens_how-to-capture-images-for-3d-reconstruction-activity-6979541705494597632-rlRs
 
 ## Popular NeRF datasets
 If you done want to use your own data here are some proven ones. License may vary
 
-*  NeRF Blender: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
-*  NeRF LLFF: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
+* NeRF Blender: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
+* NeRF LLFF: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
 * Tanks and Temples: [link](https://drive.google.com/file/d/11KRfN91W1AxAW6lOFs4EeYDbeoQZCi87/view?usp=sharing)
-*  LF: [link](https://drive.google.com/file/d/1gsjDjkbTh4GAR9fFqlIDZ__qR9NYTURQ/view?usp=sharing)
+* LF: [link](https://drive.google.com/file/d/1gsjDjkbTh4GAR9fFqlIDZ__qR9NYTURQ/view?usp=sharing)
 * NeRF-360: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
-*  NeRF-360-v2: [link](https://jonbarron.info/mipnerf360/)
-*  Shiny Blender: [link](https://dorverbin.github.io/refnerf/)
+* NeRF-360-v2: [link](https://jonbarron.info/mipnerf360/)
+* Shiny Blender: [link](https://dorverbin.github.io/refnerf/)
