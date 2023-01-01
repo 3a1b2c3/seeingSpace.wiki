@@ -33,9 +33,8 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-
 So after seeing everybody's cool Nerfs you want to try yourself. 
-By now we are in the lucky position to have some real choices when it comes to creating Nerf's.
+By now we are in the lucky position to have some **real choices when it comes to creating Nerf's***.
 
 
 TLDR: Your choices will depend on your **available hardware and ability to install and run mostly python code locally or the cloud** (no actual coding required). If you use a fisheye camera your choices are limited as well.
@@ -234,21 +233,22 @@ Offers a single nerf model and some sdf.
 All written in CUDA, needs modest tech skills to build and not very suitable for custom development.
 
 * https://github.com/NVlabs/instant-ngp
-* NVIDIA instant Nerf uses a commercial license, please check it [here](https://github.com/NVlabs/instant-ngp)
-* Some support in their github
-* No Colab support but its possible torun it there
+* NVIDIA instant Nerf uses a **commercial license**, please check it [here](https://github.com/NVlabs/instant-ngp)
+* Some user support in their github
+* No offical cloud/Colab support but it is possible to run it there without the gui
  <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">Step by step</a>
 <img src="https://user-images.githubusercontent.com/74843139/210157689-da0dff85-6451-4759-9419-fb9e2c9a4252.png" width=450>
+  * https://github.com/camenduru/instant-ngp-colab
 
 * Limited Mesh export
 ![image](https://user-images.githubusercontent.com/74843139/210157781-f7680385-6b30-49ca-a443-fdfd7b67685a.png)
 
 #### Kaolin wisp: A PyTorch Library and Engine for Neural Fields Research
 Setup is a bit involved but it has a nice gui, great speed and fast iterations.
-Good for custom coding, library gets some some development.
+Good for custom coding, all python, modular, documented and library gets some some development.
 
-* Proprietary license, free for non-commercial use
 * Some support in their github https://github.com/NVIDIAGameWorks/kaolin-wisp
+* **Proprietary license**, free for non-commercial use
 * No Colab/Cloud support
 * No mesh, texture and point cloud export
 
@@ -282,6 +282,7 @@ This contains PyTorch-implementation of 7 popular NeRF models.
 Haven't tried this yet, let me know if you do
 
 https://github.com/kornia/kornia/releases/tag/v0.6.8
+* Apache License
 
 ## Google research
 Haven't tried this yet, let me know if you do
