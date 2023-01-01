@@ -1,8 +1,9 @@
 - [Picking a Nerf framework](#picking-a-nerf-framework)
   * [Hardware: NVIDIA rtx graphics card for local run](#hardware--nvidia-rtx-graphics-card-for-local-run)
   * [Languages and tools](#languages-and-tools)
-  * [Running on the cloud Google colab](#running-on-the-cloud-google-colab)
+  * [Running on the cloud](#running-on-the-cloud)
     + [No code cloud app: Nerf as a service Lumalabs.ai (beta)](#no-code-cloud-app--nerf-as-a-service-lumalabsai--beta-)
+    + [Polycam 3d scanner](#polycam-3d-scanner)
   * [On your local machine (or hybrid with cloud/Google Colab)](#on-your-local-machine--or-hybrid-with-cloud-google-colab-)
     + [Nerfstudios (Local and cloud)](#nerfstudios--local-and-cloud-)
     + [NVIDIA Instant ngp, nvdiffrec and Kaolin wisp library](#nvidia-instant-ngp--nvdiffrec-and-kaolin-wisp-library)
@@ -15,7 +16,7 @@
 - [Picking a Nerf framework](#picking-a-nerf-framework-1)
   * [Hardware: NVIDIA rtx graphics card for local run](#hardware--nvidia-rtx-graphics-card-for-local-run-1)
   * [Languages and tools](#languages-and-tools-1)
-  * [Running on the cloud Google colab](#running-on-the-cloud-google-colab-1)
+  * [Running on the cloud Google colab](#running-on-the-cloud-google-colab)
     + [No code cloud app: Nerf as a service Lumalabs.ai (beta)](#no-code-cloud-app--nerf-as-a-service-lumalabsai--beta--1)
   * [On your local machine (or hybrid with cloud/Google Colab)](#on-your-local-machine--or-hybrid-with-cloud-google-colab--1)
     + [Nerfstudios (Local and cloud)](#nerfstudios--local-and-cloud--1)
@@ -28,6 +29,8 @@
   * [Google research](#google-research)
 - [NeRF datasets](#nerf-datasets-1)
   * [Popular NeRF datasets](#popular-nerf-datasets-1)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -53,7 +56,7 @@ Don't be to disappointed if your card doesn't fit the bill. You can still run on
 ## Languages and tools
 Most of the frameworks use CUDA, specifically Tinycuda and PyTorch and a camera tracker called Colmap.
 
-## Running on the cloud Google colab
+## Running on the cloud
 ### No code cloud app: Nerf as a service Lumalabs.ai (beta)
 A very easy to use no code app in closed free beta. You can sign up and just upload images or use their iOs app.
 Rapid development, but since its a beta **still unclear what the commercial product will be like**...
@@ -63,10 +66,16 @@ My recommendation for a quick no code start into Nerfs.
 * Friendly community and discord channel
 * Fisheye and insta360 camera support
 * Mesh, texture and point cloud export
-* The license situation is unclear at this point
+* Closed source, The future **license situation is unclear** at this point
 * https://lumalabs.ai/
 
 <img src="https://user-images.githubusercontent.com/74843139/210122332-7804d253-e34e-42b5-b19d-a35a3ad7fac6.png" width=450>
+
+### Polycam 3d scanner
+Claims to support nerfs now
+https://twitter.com/polycam3d/status/1593349632872001536?lang=en
+* Free trial 
+* Closed source
 
 ## On your local machine (or hybrid with cloud/Google Colab)
 ### Nerfstudios (Local and cloud)
@@ -78,7 +87,7 @@ Nerfstudios is my recommendation if you are comfortable with git and running som
 Seems the most future proof at this point.
 
 
-* Apache license, can be used commercially
+* Open source, Apache license, can be used commercially
 * Great documentation https://docs.nerf.studio/en/latest/
 * Friendly discord community Nerfstudio discord at https://discord.gg/B2wb62hA
 * Native Cloud/Google Colab support with a web gui
@@ -278,10 +287,10 @@ https://www.linkedin.com/posts/jonathanstephens_how-to-capture-images-for-3d-rec
 ## Popular NeRF datasets
 If you done want to use your own data here are some proven ones. License may vary
 
-*   NeRF Blender: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
-*    NeRF LLFF: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
-*    Tanks and Temples: [link](https://drive.google.com/file/d/11KRfN91W1AxAW6lOFs4EeYDbeoQZCi87/view?usp=sharing)
-*     LF: [link](https://drive.google.com/file/d/1gsjDjkbTh4GAR9fFqlIDZ__qR9NYTURQ/view?usp=sharing)
-*      NeRF-360: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
-*      NeRF-360-v2: [link](https://jonbarron.info/mipnerf360/)
-*      Shiny Blender: [link](https://dorverbin.github.io/refnerf/)
+*  NeRF Blender: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
+*  NeRF LLFF: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
+* Tanks and Temples: [link](https://drive.google.com/file/d/11KRfN91W1AxAW6lOFs4EeYDbeoQZCi87/view?usp=sharing)
+*  LF: [link](https://drive.google.com/file/d/1gsjDjkbTh4GAR9fFqlIDZ__qR9NYTURQ/view?usp=sharing)
+* NeRF-360: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
+*  NeRF-360-v2: [link](https://jonbarron.info/mipnerf360/)
+*  Shiny Blender: [link](https://dorverbin.github.io/refnerf/)
