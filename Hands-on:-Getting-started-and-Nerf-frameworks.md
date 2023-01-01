@@ -51,13 +51,14 @@ Most of the frameworks use NVIDIA CUDA, specifically Tinycuda and PyTorch and a 
 
 ## Running on the cloud
 ### No code cloud app: Nerf as a service Lumalabs.ai (beta)
-A very easy to use no code app in closed free beta. You can sign up and just upload images or use their iOs app.
+A very easy to use no code app in closed free beta. You can sign up and just upload images or use their iOS app.
+
 Rapid development, but since its a beta **still unclear what the commercial product will be like**...
 
 My recommendation for a quick no code start into Nerfs.
 
-* No hardware but a phone or any camera and internet conection required
-* Friendly community and discord channel (invitation only)
+* No hardware but a phone or any camera and internet connection required
+* Friendly community and **discord channel** (invitation only)
 * The future pricing and **license situation is unclear** at this point
 * Mesh, texture and point cloud export
 * Fisheye and insta360 camera support
@@ -79,7 +80,7 @@ Seems the most future proof at this point.
 
 * Open source, Apache license, can be used commercially
 * Great documentation: https://docs.nerf.studio/en/latest/
-* Friendly discord community Nerfstudio discord at https://discord.gg/B2wb62hA
+* Friendly discord community **Nerfstudio discord** at https://discord.gg/B2wb62hA
 * rtx **3 or 4 series** graphics card for local run required but native Cloud/Google Colab support with a web gui
 * Fisheye and insta360 camera support
 * Polycam 3d integration, https://poly.cam
