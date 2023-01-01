@@ -26,6 +26,14 @@ Over the past year (2020), we’ve learned how to make the rendering process dif
 Inverse lighting is a hard and unconstrained problem with ambiguities among shape, reactance, and lighting.
 Nerfs are the combined result of shading and lighting so to recover light from scene we also learn about scene shading.
 
+### The rendering equation<a name="requation"> (published in 1986) 
+Lets go back to the rendering equation, which describes **physical light transport** for a **single camera or the human vision**.
+A point in the scene is imaged by measuring the **emitted and reflected light** that converges on the sensor plane. **Radiance (L)** represents the ray strength, measuring the combined angular and spatial power densities. Radiance can be used to indicate how much of the power emitted by the light source that is reflected, transmitted or absorbed by a surface will be captured by a camera facing that surface from a specified angle of view.
+
+
+<img src="https://user-images.githubusercontent.com/74843139/135806961-3278e761-d91a-4fc7-b3bd-a58b68123fff.png" width=400><img src="https://user-images.githubusercontent.com/74843139/198822215-bcf476e7-2453-4935-a5f1-7b80ea9c0e94.png" width=400>
+
+
 ## Relighting with 4D Incident Light Fields
 It is possible to **re-light and de-light real objects** illuminated by a 4D incident light field, representing the illumination of an environment. By exploiting the richness in angular and spatial variation of the light field, objects can be relit with a high degree of realism.
 
