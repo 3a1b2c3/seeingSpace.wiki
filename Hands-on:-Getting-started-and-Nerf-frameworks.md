@@ -47,17 +47,17 @@ Join a **Nerf discord** at https://discord.gg/bRCMhXBg or the Nerfstudio discord
 ## Hardware: NVIDIA rtx graphics card for local run
 Nerf's are expensive to compute.
 Your options will depend on whether you have a good NVIDIA graphics card available.
-This means a rtx **3 series (3060-3090) or 4 series** graphics card with at least 8 GB RAm most commonly found in gaming machines or above.. 
-Mac's generally wont work with NVIDIA CUDA which is used to accelerate Nerf computing and rendering
+This means a rtx **3 series (3060, 3070,3080 or 3090) or 4 series** graphics card with at least 8 GB RAM is needed. Those cards are most commonly found in gaming machines or above...
+Mac's or other computer using non NVIDIA brands of gpus generally wont work with NVIDIA CUDA at all which is used to accelerate Nerf computing and rendering.
 
 Don't be to disappointed if your card doesn't fit the bill. You can still run on the cloud.
 
-## Languages and tools
-Most of the frameworks use CUDA, specifically Tinycuda and PyTorch and a camera tracker called Colmap.
-
-## Clouds
-* Google Colab can be free or a cheap monthly plan
+## Clouds options
+* Google Colab can be free or a cheap monthly plan. The graphic cards available 
 * Ready-to-run **AWS Cloud Image** pre-installed with Nerfstudio and Instant-NGP: https://aws.amazon.com/marketplace/pp/prodview-j557wovfkxxbk - and Stable Diffusion is included as well ready to run
+
+## Languages and tools
+Most of the frameworks use NVIDIA CUDA, specifically Tinycuda and PyTorch and a camera tracker called Colmap.
 
 ## Running on the cloud
 ### No code cloud app: Nerf as a service Lumalabs.ai (beta)
@@ -69,7 +69,8 @@ My recommendation for a quick no code start into Nerfs.
 * Friendly community and discord channel
 * Mesh, texture and point cloud export
 * Fisheye and insta360 camera support
-* Closed source,but rest api
+* Closed source, but rest api
+* Web viewer doesnt really show nerfs(but renderings and meshes)
 * The future **license situation is unclear** at this point
 * https://lumalabs.ai/
 
@@ -106,10 +107,11 @@ Offers a single nerf model and some sdf, good way to start with Nerfs still.
 
 * https://github.com/NVlabs/instant-ngp
 * NVIDIA instant Nerf uses a commercial license, please check it [here](https://github.com/NVlabs/instant-ngp)
-* Large community, some documentation, ome user support in their github
+* Large community, some documentation, some user support in their github
+* Local rendering and gui require a rtx **3 series (3060-3090) or 4 series** graphics card
 * No Colab support but its possible to run it there. See my tests
  <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">Step by step</a>
-* Limited Mesh export and fisheye support
+* Limited/low res mesh export and fisheye support
 
 <img src="https://user-images.githubusercontent.com/74843139/210157781-f7680385-6b30-49ca-a443-fdfd7b67685a.png" width=450>
 
