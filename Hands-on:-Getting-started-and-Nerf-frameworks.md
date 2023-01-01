@@ -101,7 +101,7 @@ Offers a single nerf model and some sdf.
 * https://github.com/NVlabs/instant-ngp
 * NVIDIA instant Nerf uses a commercial license, please check it [here](https://github.com/NVlabs/instant-ngp)
 * Some user support in their github
-* No Colab support but its possible to run it there see my tests
+* No Colab support but its possible to run it there. See my tests
  <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">Step by step</a>
 * Limited Mesh export and fisheye support
 
@@ -127,6 +127,7 @@ Technically not Nerf but joint optimization of topology, materials and lighting 
 No longer under development
 
 Recovering env maps from unmasked input
+
 <img src="https://user-images.githubusercontent.com/74843139/176844599-fdc7e08f-e13d-4dc5-823f-f86521c07b61.png" width=450> <img src="https://user-images.githubusercontent.com/74843139/189911550-49cb767b-ddd2-4ba1-a558-665b6b021e20.png" width=450>
 https://github.com/NVlabs/nvdiffrec
 
