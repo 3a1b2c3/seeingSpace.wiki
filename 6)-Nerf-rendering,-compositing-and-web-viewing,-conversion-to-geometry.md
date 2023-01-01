@@ -8,15 +8,16 @@
     + [DoF-NeRF: Depth-of-Field Meets Neural Radiance Fields](#dof-nerf--depth-of-field-meets-neural-radiance-fields)
 - [Web rendering](#web-rendering)
     + [Conversion to mesh or voxel](#conversion-to-mesh-or-voxel)
-    + [Point-Based Rendering](#point-based-rendering)
-    + [Baking Neural Radiance Fields for Real-Time View Synthesis](#baking-neural-radiance-fields-for-real-time-view-synthesis)
-    + [PlenOctrees For Real-time Rendering of Neural Radiance Fields, 2021, NeRF-SH](#plenoctrees-for-real-time-rendering-of-neural-radiance-fields--2021--nerf-sh)
+      - [Conversion to mesh](#conversion-to-mesh)
+    + [MobileNeRF: Exploiting the Polygon Rasterization Pipeline](#mobilenerf--exploiting-the-polygon-rasterization-pipeline)
+      - [Conversion to Voxel](#conversion-to-voxel)
     + [Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">](#plenoxels--radiance-fields-without-neural-networks--2021-a-name--plenoxel--)
-  * [PlenOctrees For Real-time Rendering of Neural Radiance Fields](#plenoctrees-for-real-time-rendering-of-neural-radiance-fields)
-  * [MobileNeRF: Exploiting the Polygon Rasterization Pipeline](#mobilenerf--exploiting-the-polygon-rasterization-pipeline)
+    + [Point-Based Rendering](#point-based-rendering)
+    + [Baking Neural Radiance Fields for Real-Time View Synthesis, 2021](#baking-neural-radiance-fields-for-real-time-view-synthesis--2021)
+    + [PlenOctrees For Real-time Rendering of Neural Radiance Fields, 2021, NeRF-SH](#plenoctrees-for-real-time-rendering-of-neural-radiance-fields--2021--nerf-sh)
   * [Real-Time Neural Light Field on Mobile Devices, 2022](#real-time-neural-light-field-on-mobile-devices--2022)
 - [Compression](#compression)
-  * [Compressing Volumetric Radiance Fields to 1 MB](#compressing-volumetric-radiance-fields-to-1-mb)
+  * [Compressing Volumetric Radiance Fields to 1 MB, 2022](#compressing-volumetric-radiance-fields-to-1-mb--2022)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -82,6 +83,7 @@ rendering to accumulate samples of this scene representation along rays to rende
 the scene from any viewpoint. 
 
 
+##### Conversion to mesh
 The neural network can also be converted to mesh in certain circumstances
 https://github.com/bmild/nerf/blob/master/extract_mesh.ipynb), we need to first infer which locations are occupied by the object. This is done by first create a grid volume in the form of a cuboid covering the whole object, then use the nerf model to predict whether a cell is occupied or not. This is the main reason why mesh construction is only available for 360 inward-facing scenes as forward facing scenes.
 
@@ -90,14 +92,37 @@ Mesh based rendering has been around long and gpus are optimized for it.
 <img src="https://user-images.githubusercontent.com/74843139/210167263-4567765a-097a-4769-bbbe-10cb1f0939ee.png " width=450>
 * https://docs.nerf.studio/en/latest/quickstart/export_geometry.html
 
+#### MobileNeRF: Exploiting the Polygon Rasterization Pipeline
+for Efficient Neural Field Rendering on Mobile Architectures
+* https://mobile-nerf.github.io/
+
+<img src="https://user-images.githubusercontent.com/74843139/205428954-042fe84e-01be-47b5-96de-a962d0cb12ef.png" width=500>
+<img src="https://user-images.githubusercontent.com/74843139/210168314-7bce5d15-897a-4230-9fb3-ccf38d1db413.png" width=500>
+
+
+##### Conversion to Voxel
+#### Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">
+[Plenoptic voxels](https://arxiv.org/abs/2112.05131) (Plenoxels) replace the MLP in the center of NeRF with a sparse 3D grid. Each query point is interpolated from its surrounding voxels. New 2D views are hence rendered without running a neural network, which greatly reduces complexity and computational requirements. Plenoxels provide a similar visual quality to NeRF while being two orders of magnitude faster.
+Proposes a **view-dependent sparse voxel model, Plenoxel (plenoptic volume element)**, that can optimize to the same fidelity as Neural Radiance Fields (NeRFs) without any neural networks. Our typical optimization time is 11 minutes on a single GPU, a speedup of two orders of magnitude compared to NeRF. 
+
+ <img src="https://user-images.githubusercontent.com/74843139/145987706-63c6d595-e8d2-47bb-bd8d-dfdf2a4674b8.png" width=400>
+
+ Source https://github.com/sxyu/svox2
+ 
+ Also https://github.com/naruya/VaxNeRF
+https://avishek.net/2022/12/05/pytorch-guide-plenoxels-nerf-part-2.html
+
+https://www.youtube.com/watch?v=nRCOsBHt97E
+
+
 #### Point-Based Rendering
 ADOP: Approximate Differentiable One-Pixel Point Rendering, 
 
 *https://t.co/npOqsAstAx https://t.co/LE4ZdckQPO
 
-#### Baking Neural Radiance Fields for Real-Time View Synthesis
+#### Baking Neural Radiance Fields for Real-Time View Synthesis, 2021
 <img src="https://user-images.githubusercontent.com/74843139/208053984-5ec0944d-420e-42d4-acf7-98bf25f6905d.png" width=400>
-
+Precompute and store (i.e. "bake") it as a novel representation called a Sparse Neural Radiance Grid (SNeRG) that enables real-time rendering on commodity hardware.
 * https://arxiv.org/pdf/2103.14645.pdf
 
 #### PlenOctrees For Real-time Rendering of Neural Radiance Fields, 2021, NeRF-SH
@@ -113,34 +138,14 @@ Source https://alexyu.net/plenoctrees/
 **Realtime online demo**:
 https://alexyu.net/plenoctrees/demo/?load=https://angjookanazawa.com/plenoctree_data/ficus_cams.draw.npz;https://angjookanazawa.com/plenoctree_data/ficus.npz&hide_layers=1
 
-#### Plenoxels: Radiance Fields without Neural Networks, 2021<a name="plenoxel">
 
-Proposes a **view-dependent sparse voxel model, Plenoxel (plenoptic volume element)**, that can optimize to the same fidelity as Neural Radiance Fields (NeRFs) without any neural networks. Our typical optimization time is 11 minutes on a single GPU, a speedup of two orders of magnitude compared to NeRF. 
-
- <img src="https://user-images.githubusercontent.com/74843139/145987706-63c6d595-e8d2-47bb-bd8d-dfdf2a4674b8.png" width=400>
-
- Source https://github.com/sxyu/svox2
- 
- Also https://github.com/naruya/VaxNeRF
-https://avishek.net/2022/12/05/pytorch-guide-plenoxels-nerf-part-2.html
-
-https://www.youtube.com/watch?v=nRCOsBHt97E
-
-### PlenOctrees For Real-time Rendering of Neural Radiance Fields
-* https://alexyu.net/plenoctrees/
-
-### MobileNeRF: Exploiting the Polygon Rasterization Pipeline
-for Efficient Neural Field Rendering on Mobile Architectures
-* https://mobile-nerf.github.io/
-
-<img src="https://user-images.githubusercontent.com/74843139/205428954-042fe84e-01be-47b5-96de-a962d0cb12ef.png" width=500>
-<img src="https://user-images.githubusercontent.com/74843139/210168314-7bce5d15-897a-4230-9fb3-ccf38d1db413.png" width=500>
 
 ### Real-Time Neural Light Field on Mobile Devices, 2022
 
 (https://arxiv.org/abs/2212.08057v1)
 
+![image](https://user-images.githubusercontent.com/74843139/210168987-637645c8-f480-47d3-a810-36f9288602a2.png)
 
 ## Compression
-### Compressing Volumetric Radiance Fields to 1 MB
+### Compressing Volumetric Radiance Fields to 1 MB, 2022
 https://github.com/AlgoHunt/VQRF
