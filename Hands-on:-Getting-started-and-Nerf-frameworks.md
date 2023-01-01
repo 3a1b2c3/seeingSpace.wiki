@@ -98,8 +98,7 @@ Offers a single nerf model and some sdf.
 * Some user support in their github
 * No Colab support but its possible to run it there see my tests
  <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">Step by step</a>
-<img src="https://user-images.githubusercontent.com/74843139/210157689-da0dff85-6451-4759-9419-fb9e2c9a4252.png" width=450>
-* Limited Mesh export and fisheye supprt
+* Limited Mesh export and fisheye support
 
 <img src="https://user-images.githubusercontent.com/74843139/210157781-f7680385-6b30-49ca-a443-fdfd7b67685a.png" width=450>
 
