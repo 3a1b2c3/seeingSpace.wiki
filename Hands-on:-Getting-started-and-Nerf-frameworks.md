@@ -38,7 +38,7 @@ Most of the frameworks use CUDA, specifically Tinycuda and PyTorch.
 ## Running on the cloud/ Google colab
 ### No code: Nerf as a service https://lumalabs.ai (beta)
 A very easy to use no code app in closed free beta. You can sign up and just upload images
-Rapid development, since its a beta still unclear what the commercial product will be like.
+Rapid development, since its a beta still unclear what the commercial product will be like...
 My recommendation for a quick no code start into Nerfs.
 
 * Friendly community and discord channel
@@ -50,12 +50,9 @@ My recommendation for a quick no code start into Nerfs.
 ## On your local machine (or hybrid with cloud/Google Colab)
 ### Nerfstudios (Local and cloud)
 Very active development and community.
-    Mip-NeRF
-    Nerfacto
-    Instant-NGP
-    Semantic[ NeRF](https://docs.nerf.studio/en/latest/nerfology/methods/nerf.html)-W
+Large range of Nerf models Mip-NeRF, Nerfact, Instant-NGP and Semantic[ NeRF](https://docs.nerf.studio/en/latest/nerfology/methods/nerf.html)-W
 Nerfstudios is my recommendation if you are comfortable with git and running some basic python
-Seems the most future proof
+Seems the most future proof at thispoint.
 
 * https://docs.nerf.studio/en/latest/
 
@@ -73,6 +70,7 @@ Seems the most future proof
 ### NVIDIA Instant ngp, nvdiffrec and Kaolin wisp library
 #### NVIDIA Instant nerf
 Is the original paper and comes with a gui. 
+Single nerf model and some sdf.
 All written in CUDA, needs modest tech skills to build and not very suitable for custome development.
 
 * NVIDIA instant Nerf uses a commercial license, please check it [here](https://github.com/NVlabs/instant-ngp)
@@ -84,11 +82,11 @@ All written in CUDA, needs modest tech skills to build and not very suitable for
 ![image](https://user-images.githubusercontent.com/74843139/210157781-f7680385-6b30-49ca-a443-fdfd7b67685a.png)
 
 #### Kaolin wisp: A PyTorch Library and Engine for Neural Fields Research
-Nice gui, great speed and fast iterations.
-Good for coding, some development.
+Setup is a bit involved but it has a nice gui, great speed and fast iterations.
+Good for custom coding, library gets some some development.
 
 * Proprietary license, free for non-commercial use
-* Some support in their github
+* Some support in their github https://github.com/NVIDIAGameWorks/kaolin-wisp
 * No Colab/Cloud support
 
 <img src="https://user-images.githubusercontent.com/74843139/184026110-c4b4363f-8a97-439f-b3f6-ecb48ed12592.png" width=450><img src="https://user-images.githubusercontent.com/74843139/184026317-d393f453-634d-4098-a6d2-225233c25cbe.png" width=450>
@@ -97,12 +95,14 @@ Good for coding, some development.
 
 ####  nvdiffrec: mesh and light reconstruction from images
 Technically not Nerf but joint optimization of topology, materials and lighting from multi-view image observations as described in the paper [Extracting Triangular 3D Models, Materials, and Lighting From Images](https://nvlabs.github.io/nvdiffrec/).
+No longer under development
 
 Recovering env maps from unmasked input
 <img src="https://user-images.githubusercontent.com/74843139/176844599-fdc7e08f-e13d-4dc5-823f-f86521c07b61.png" width=450> <img src="https://user-images.githubusercontent.com/74843139/189911550-49cb767b-ddd2-4ba1-a558-665b6b021e20.png" width=450>
+https://github.com/NVlabs/nvdiffrec
 
 ## NeRF-Factory
-I haven't looked deeply into it but there is also
+I haven't looked deeply into it but there is also 
 https://github.com/kakaobrain/NeRF-Factory
 
 This contains PyTorch-implementation of 7 popular NeRF models.
@@ -113,7 +113,7 @@ This contains PyTorch-implementation of 7 popular NeRF models.
    * Mip-NeRF: [[Project Page]](https://jonbarron.info/mipnerf/) [[Paper]](https://arxiv.org/abs/2103.13415) [[Code]](https://github.com/google/mipnerf)
    *  Mip-NeRF360: [[Project Page]](https://jonbarron.info/mipnerf360/) [[Paper]](https://arxiv.org/abs/2111.12077) [[Code]](https://github.com/google-research/multinerf)
    * Ref-NeRF: [[Project Page]](https://dorverbin.github.io/refnerf/) [[Paper]](https://arxiv.org/abs/2112.03907) [[Code]](https://github.com/google-research/multinerf)
-
+* Apache License
 
 ## Popular NeRF datasets
 If you done want to use your own data here are some proven ones. License may vary
