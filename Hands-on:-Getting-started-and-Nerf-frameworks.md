@@ -132,7 +132,7 @@ I haven't looked deeply into it but there is also
 https://github.com/kakaobrain/NeRF-Factory
 Seems more research than creator oriented.  
 
-This contains PyTorch-implementation of 7 popular NeRF models.
+This contains PyTorch-implementation of **7 popular NeRF models**
     * NeRF: [[Project Page]](https://www.matthewtancik.com/nerf) [[Paper]](https://arxiv.org/abs/2003.08934) [[Code]](https://github.com/bmild/nerf)
    *  NeRF++: [[Paper]](http://arxiv.org/abs/2010.07492) [[Code]](https://github.com/Kai-46/nerfplusplus)
    * DVGO: [[Project Page]](https://sunset1995.github.io/dvgo/) [[Paper-v1]](https://arxiv.org/abs/2111.11215) [[Paper-v2]](https://arxiv.org/abs/2206.05085) [[Code]](https://github.com/sunset1995/DirectVoxGO)
@@ -142,6 +142,16 @@ This contains PyTorch-implementation of 7 popular NeRF models.
    * Ref-NeRF: [[Project Page]](https://dorverbin.github.io/refnerf/) [[Paper]](https://arxiv.org/abs/2112.03907) [[Code]](https://github.com/google-research/multinerf)
 * Apache License
 
+## Kornia
+I haven't tried. Let me know if you do
+https://github.com/kornia/kornia/releases
+
+## Google research
+I haven't tried. Let me know if you do
+
+## Pytorch3d
+Some work in pytorch3d, i haven't tried. Let me know if you do
+https://github.com/facebookresearch/pytorch3d/tree/main/projects/nerf
 
 # NeRF datasets
 Some tips capturing Nerf data
