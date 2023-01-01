@@ -54,7 +54,8 @@ Most of the frameworks use CUDA, specifically Tinycuda and PyTorch and a camera 
 ## Running on the cloud Google colab
 ### No code cloud app: Nerf as a service Lumalabs.ai (beta)
 A very easy to use no code app in closed free beta. You can sign up and just upload images or use their iOs app.
-Rapid development, but since its a beta **still unclear what the commercial product will be like***...
+Rapid development, but since its a beta **still unclear what the commercial product will be like**...
+
 My recommendation for a quick no code start into Nerfs.
 
 * Friendly community and discord channel
@@ -69,7 +70,9 @@ My recommendation for a quick no code start into Nerfs.
 ### Nerfstudios (Local and cloud)
 Very active development and community.
 Large range of Nerf models Mip-NeRF, Nerfact, Instant-NGP and Semantic[ NeRF](https://docs.nerf.studio/en/latest/nerfology/methods/nerf.html)-W
-Nerfstudios is my recommendation if you are comfortable with git and running some basic python
+
+
+Nerfstudios is my recommendation if you are comfortable with git and running some basic python.
 Seems the most future proof at this point.
 
 
