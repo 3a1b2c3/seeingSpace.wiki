@@ -1,6 +1,6 @@
 - [Nerf Rendering Basics](#nerf-rendering-basics)
   * [Ray marching](#ray-marching)
-  * [In Nerfstudio](#in-nerfstudio)
+     * [In Nerfstudio](#in-nerfstudio)
   * [Resolution](#resolution)
   * [NeRF-SR: High Quality Neural Radiance Fields using Supersampling, 2022](#nerf-sr--high-quality-neural-radiance-fields-using-supersampling--2022)
   * [4K-NeRF: High Fidelity Neural Radiance Fields at Ultra High Resolutions, 2022](#4k-nerf--high-fidelity-neural-radiance-fields-at-ultra-high-resolutions--2022)
@@ -31,8 +31,9 @@ At the moment a NVIDIA series 3 or 4 rtx graphics card is required severely limi
 <img src="https://user-images.githubusercontent.com/74843139/210166868-f167da7c-c6d0-4fbe-800e-f90f650a0f7f.png" width=450>
 <img src="https://user-images.githubusercontent.com/74843139/210166868-f167da7c-c6d0-4fbe-800e-f90f650a0f7f.png" width=450>
 Raytracing vs raymarching
+![image](https://user-images.githubusercontent.com/74843139/210167183-005222be-3b59-4864-a862-62d5fd45220b.png)
 
-### In Nerfstudio
+#### In Nerfstudio
 <img src="https://user-images.githubusercontent.com/74843139/205427473-b393a6be-ba2e-4c2e-b8e3-79f914b0ba7b.png" width=500><img src="https://user-images.githubusercontent.com/74843139/205427850-cc82ee27-99fc-4cd1-a463-f11390d9636d.png" width=500>
 
 In NeRF we take advantage of a hierarchical sampling scheme that first uses a uniform sampler and is followed by a PDF sampler.
@@ -52,7 +53,6 @@ For all sampling, we use Stratified samples during optimization and unmodified s
 
 ### 4K-NeRF: High Fidelity Neural Radiance Fields at Ultra High Resolutions, 2022
 https://github.com/frozoul/4K-NeRF\
-
 <img src="https://user-images.githubusercontent.com/74843139/207790064-a84ee079-dbc3-44f6-ab2e-27795c91dca1.png" width=500>
 
 ### Depth, 2022
@@ -67,6 +67,8 @@ they are generally based on the pinhole
 ## Web rendering 
 
 #### Conversion to mesh or voxel
+![image](https://user-images.githubusercontent.com/74843139/210167263-4567765a-097a-4769-bbbe-10cb1f0939ee.png)
+
 Neural radiance field (NeRF) techniques from volume
 rendering to accumulate samples of this scene representation along rays to render
 the scene from any viewpoint. 
@@ -125,9 +127,7 @@ for Efficient Neural Field Rendering on Mobile Architectures
 ### Real-Time Neural Light Field on Mobile Devices, 2022
 
 (https://arxiv.org/abs/2212.08057v1)
-Recent efforts in Neural Rendering Fields (NeRF) have shown impressive
-results on novel view synthesis by utilizing implicit neural representation to
-represent 3D scenes.
+
 
 ### Compression
 #### Compressing Volumetric Radiance Fields to 1 MB
