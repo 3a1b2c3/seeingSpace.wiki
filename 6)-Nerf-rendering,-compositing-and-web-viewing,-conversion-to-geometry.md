@@ -95,8 +95,13 @@ Mesh based rendering has been around long and gpus are optimized for it.
 
 <img src="https://user-images.githubusercontent.com/74843139/210167263-4567765a-097a-4769-bbbe-10cb1f0939ee.png " width=450>
 * https://docs.nerf.studio/en/latest/quickstart/export_geometry.html
+1. TSDF Fusion
 
-##### MobileNeRF: Exploiting the Polygon Rasterization Pipeline
+##### TSDF (truncated signed distance function) Fusion 
+is a meshing algorithm that uses depth maps to extract a surface as a mesh. This method works for all models.
+##### Poisson surface reconstruction
+
+##### MobileNeRF: Exploiting the Polygon Rasterization Pipeline, 2022
 for Efficient Neural Field Rendering on Mobile Architectures
 * https://mobile-nerf.github.io/
 
@@ -148,7 +153,7 @@ https://alexyu.net/plenoctrees/demo/?load=https://angjookanazawa.com/plenoctree_
 
 (https://arxiv.org/abs/2212.08057v1)
 
-![image](https://user-images.githubusercontent.com/74843139/210168987-637645c8-f480-47d3-a810-36f9288602a2.png)
+<img src="https://user-images.githubusercontent.com/74843139/210168987-637645c8-f480-47d3-a810-36f9288602a2.png" width=500>
 
 ## Compression
 ### Compressing Volumetric Radiance Fields to 1 MB, 2022
