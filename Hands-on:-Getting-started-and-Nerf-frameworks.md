@@ -69,7 +69,8 @@ My recommendation for a quick no code start into Nerfs.
 * Friendly community and discord channel
 * Mesh, texture and point cloud export
 * Fisheye and insta360 camera support
-* Closed source, The future **license situation is unclear** at this point
+* Closed source,but rest api
+* The future **license situation is unclear** at this point
 * https://lumalabs.ai/
 
 <img src="https://user-images.githubusercontent.com/74843139/210122332-7804d253-e34e-42b5-b19d-a35a3ad7fac6.png" width=450>
@@ -105,7 +106,7 @@ Offers a single nerf model and some sdf, good way to start with Nerfs still.
 
 * https://github.com/NVlabs/instant-ngp
 * NVIDIA instant Nerf uses a commercial license, please check it [here](https://github.com/NVlabs/instant-ngp)
-* Some user support in their github
+* Large community, some documentation, ome user support in their github
 * No Colab support but its possible to run it there. See my tests
  <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">Step by step</a>
 * Limited Mesh export and fisheye support
