@@ -1,11 +1,11 @@
 - [Nerf Rendering Basics](#nerf-rendering-basics)
   * [Ray marching](#ray-marching)
-     * [In Nerfstudio](#in-nerfstudio)
+    + [In Nerfstudio](#in-nerfstudio)
   * [Resolution](#resolution)
-  * [NeRF-SR: High Quality Neural Radiance Fields using Supersampling, 2022](#nerf-sr--high-quality-neural-radiance-fields-using-supersampling--2022)
-  * [4K-NeRF: High Fidelity Neural Radiance Fields at Ultra High Resolutions, 2022](#4k-nerf--high-fidelity-neural-radiance-fields-at-ultra-high-resolutions--2022)
+    + [NeRF-SR: High Quality Neural Radiance Fields using Supersampling, 2022](#nerf-sr--high-quality-neural-radiance-fields-using-supersampling--2022)
+    + [4K-NeRF: High Fidelity Neural Radiance Fields at Ultra High Resolutions, 2022](#4k-nerf--high-fidelity-neural-radiance-fields-at-ultra-high-resolutions--2022)
   * [Depth, 2022](#depth--2022)
-  * [DoF-NeRF: Depth-of-Field Meets Neural Radiance Fields](#dof-nerf--depth-of-field-meets-neural-radiance-fields)
+    + [DoF-NeRF: Depth-of-Field Meets Neural Radiance Fields](#dof-nerf--depth-of-field-meets-neural-radiance-fields)
 - [Web rendering](#web-rendering)
     + [Conversion to mesh or voxel](#conversion-to-mesh-or-voxel)
     + [Point-Based Rendering](#point-based-rendering)
@@ -15,8 +15,8 @@
   * [PlenOctrees For Real-time Rendering of Neural Radiance Fields](#plenoctrees-for-real-time-rendering-of-neural-radiance-fields)
   * [MobileNeRF: Exploiting the Polygon Rasterization Pipeline](#mobilenerf--exploiting-the-polygon-rasterization-pipeline)
   * [Real-Time Neural Light Field on Mobile Devices, 2022](#real-time-neural-light-field-on-mobile-devices--2022)
-  * [Compression](#compression)
-    + [Compressing Volumetric Radiance Fields to 1 MB](#compressing-volumetric-radiance-fields-to-1-mb)
+- [Compression](#compression)
+  * [Compressing Volumetric Radiance Fields to 1 MB](#compressing-volumetric-radiance-fields-to-1-mb)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -135,6 +135,6 @@ for Efficient Neural Field Rendering on Mobile Architectures
 (https://arxiv.org/abs/2212.08057v1)
 
 
-### Compression
-#### Compressing Volumetric Radiance Fields to 1 MB
+## Compression
+### Compressing Volumetric Radiance Fields to 1 MB
 https://github.com/AlgoHunt/VQRF
