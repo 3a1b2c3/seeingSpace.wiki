@@ -32,14 +32,11 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
-
 So after seeing everybody's cool Nerfs you want to try yourself. 
 By now we are in the lucky position to have some **real choices when it comes to creating Nerf's***.
 
 
-TLDR: Your choices will depend on your **available hardware and ability to install and run mostly python code locally or the cloud** (no actual coding required). If you use a fisheye camera your choices are limited as well.
+TLDR: Your choices will depend on your **available hardware and ability to install and run mostly python code locally or the cloud** (no actual coding required). If you want to use a fish eye camera to capture your choices are more limited as well.
 
 <a href="Lumalabs.ai">Lumalabs.ai</a> is an easiest **no code option** to get started for more control pick one of **NVIDIA instant ngp or nerfstudio**. 
 
