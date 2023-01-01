@@ -10,7 +10,7 @@
       - [Kaolin wisp: A PyTorch Library and Engine for Neural Fields Research](#kaolin-wisp--a-pytorch-library-and-engine-for-neural-fields-research)
       - [nvdiffrec: mesh and light reconstruction from images](#nvdiffrec--mesh-and-light-reconstruction-from-images)
   * [NeRF-Factory](#nerf-factory)
-  * [Popular NeRF datasets](#popular-nerf-datasets)
+- [Popular NeRF datasets](#popular-nerf-datasets)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -33,12 +33,12 @@ Mac's generally wont work with NVIDIA CUDA which is used to accelerate Nerf comp
 Don't be to disappointed if your card doesn't fit the bill. You can still run on the cloud.
 
 ## Languages and tools
-Most of the frameworks use CUDA, specifically Tinycuda and PyTorch. 
+Most of the frameworks use CUDA, specifically Tinycuda and PyTorch and a camera tracker called Colmap.
 
-## Running on the cloud/ Google colab
-### No code: Nerf as a service https://lumalabs.ai (beta)
-A very easy to use no code app in closed free beta. You can sign up and just upload images
-Rapid development, since its a beta still unclear what the commercial product will be like...
+## Running on the cloud Google colab
+### No code cloud app: Nerf as a service Lumalabs.ai (beta)
+A very easy to use no code app in closed free beta. You can sign up and just upload images or use their iOs app.
+Rapid development, but since its a beta **still unclear what the commercial product will be like***...
 My recommendation for a quick no code start into Nerfs.
 
 * Friendly community and discord channel
@@ -114,6 +114,11 @@ This contains PyTorch-implementation of 7 popular NeRF models.
    *  Mip-NeRF360: [[Project Page]](https://jonbarron.info/mipnerf360/) [[Paper]](https://arxiv.org/abs/2111.12077) [[Code]](https://github.com/google-research/multinerf)
    * Ref-NeRF: [[Project Page]](https://dorverbin.github.io/refnerf/) [[Paper]](https://arxiv.org/abs/2112.03907) [[Code]](https://github.com/google-research/multinerf)
 * Apache License
+
+
+# NeRF datasets
+Some tips capturing data
+https://www.linkedin.com/posts/jonathanstephens_how-to-capture-images-for-3d-reconstruction-activity-6979541705494597632-rlRs
 
 # Popular NeRF datasets
 If you done want to use your own data here are some proven ones. License may vary
