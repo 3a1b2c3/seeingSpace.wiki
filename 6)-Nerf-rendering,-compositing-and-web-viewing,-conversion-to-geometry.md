@@ -24,7 +24,6 @@
 
 At the moment a NVIDIA series 3 or 4 rtx graphics card is required severely limiting the number of machines Nerf's can be generated an viewed on on unless cloud computing is used.
 
-![image](https://user-images.githubusercontent.com/74843139/210167866-da1c1269-6452-4fee-8f33-0d160463cbdf.png)
 
 ## Nerf Rendering Basics
 ### Ray marching
@@ -35,6 +34,9 @@ At the moment a NVIDIA series 3 or 4 rtx graphics card is required severely limi
 Raytracing vs raymarching
 
 <img src="https://theaisummer.com/static/neural-rendering-9426a8c169c8b05ed9970f29d6ba1a26.gif" width=450>
+Ray tracing is a bit of a overloaded term, but in this context I use it to mean analytically determining intersection between a ray and some geometry. What’s that mean? Well lets take the example of a sphere and a ray. Using [math](https://www.scratchapixel.com/lessons/3d-basic-rendering/minimal-ray-tracer-rendering-simple-shapes/ray-sphere-intersection) you can calculate exactly if the ray will hit that sphere and exactly where. The great part is that math doesn’t involve any iteration. So what that means is that regardless of where your ray is, where or how far away the sphere is, you will ALWAYS be able to calculate the intersection position (or lack thereof) with a few math operations. 
+
+ray marching works on all sorts of fun SDFs but is iterative and slower. Ray marching is a little different, particularly with signed distance fields (SDF). The marching is an iterative process based on the SDF. What that means is that it’s interactive and that performance WILL change based on your SDF and the position of your sphere. So why do ray marching if it’s so much slower? 
 
 #### In Nerfstudio
 <img src="https://user-images.githubusercontent.com/74843139/205427473-b393a6be-ba2e-4c2e-b8e3-79f914b0ba7b.png" width=500><img src="https://user-images.githubusercontent.com/74843139/205427850-cc82ee27-99fc-4cd1-a463-f11390d9636d.png" width=500>
@@ -126,6 +128,7 @@ for Efficient Neural Field Rendering on Mobile Architectures
 * https://mobile-nerf.github.io/
 
 <img src="https://user-images.githubusercontent.com/74843139/205428954-042fe84e-01be-47b5-96de-a962d0cb12ef.png" width=500>
+<img src="https://user-images.githubusercontent.com/74843139/210168314-7bce5d15-897a-4230-9fb3-ccf38d1db413.png" width=500>
 
 ### Real-Time Neural Light Field on Mobile Devices, 2022
 
