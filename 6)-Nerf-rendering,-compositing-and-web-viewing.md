@@ -13,7 +13,10 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-Faster Inference and realtime rendering will be crucial to see Nerf adopted widely, at the moment a NVIDIA rtx graphics card is required severely limiting the number of machines nerf's can be generated on  
+**Faster Inference and real time rendering**  will be crucial to see Nerf adopted widely.
+
+At the moment a NVIDIA series 3 or 4 rtx graphics card is required severely limiting the number of machines Nerf's can be generated an viewed on on unless cloud computing is used.
+
 
 ## Nerf Rendering Basics
 <img src="https://user-images.githubusercontent.com/74843139/205427473-b393a6be-ba2e-4c2e-b8e3-79f914b0ba7b.png" width=500><img src="https://user-images.githubusercontent.com/74843139/205427850-cc82ee27-99fc-4cd1-a463-f11390d9636d.png" width=500>
@@ -46,23 +49,20 @@ Neural Radiance Field (NeRF) and its variants have exhibited great success on
 representing 3D scenes and synthesizing photo-realistic novel views. However,
 they are generally based on the pinhole
 
-### DINER: Depth-aware Image-based NEural Radiance Fields
-
- Given a sparse set of RGB input views, we predict depth and feature maps to guide the reconstruction of a volumetric scene representation that allows us to render 3D objects under novel views. Specifically, we propose novel techniques to incorporate depth information into feature fusion and efficient scene sampling. In comparison to the previous state of the art, DINER achieves higher synthesis quality and can process input views with greater disparity. This allows us to capture scenes more completely without changing capturing hardware requirements and ultimately enables larger viewpoint changes during novel view synthesis
-
-https://malteprinzler.github.io/projects/diner/diner.html
- 
-<img src="https://user-images.githubusercontent.com/74843139/204990474-027f8583-9021-4a96-9d65-f374e5f77c1c.png" width=500>
 
 ## Web rendering 
+
 #### Conversion to mesh or voxel
 Neural radiance field (NeRF) techniques from volume
 rendering to accumulate samples of this scene representation along rays to render
-the scene from any viewpoint
+the scene from any viewpoint. 
+
 
 The neural network can also be converted to mesh in certain circumstances
-https://github.com/bmild/nerf/blob/master/extract_mesh.ipynb), we need to first infer which locations are occupied by the object. This is done by first create a grid volume in the form of a cuboid covering the whole object, then use the nerf model to predict whether a cell is occupied or not. This is the main reason why mesh construction is only available for 360 inward-facing scenes as forward facing scenes
- 
+https://github.com/bmild/nerf/blob/master/extract_mesh.ipynb), we need to first infer which locations are occupied by the object. This is done by first create a grid volume in the form of a cuboid covering the whole object, then use the nerf model to predict whether a cell is occupied or not. This is the main reason why mesh construction is only available for 360 inward-facing scenes as forward facing scenes.
+
+Mesh based rendering has been around long and gpus are optimzed for it. 
+
 #### Point-Based Rendering
 ADOP: Approximate Differentiable One-Pixel Point Rendering, 
 
