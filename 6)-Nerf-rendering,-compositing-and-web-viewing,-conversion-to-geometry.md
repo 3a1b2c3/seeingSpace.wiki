@@ -23,15 +23,15 @@
 
 **Faster Inference and real time rendering**  will be crucial to see Nerf adopted widely.
 
-At the moment a NVIDIA series 3 or 4 rtx graphics card is required severely limiting the number of machines Nerf's can be generated an viewed on on unless cloud computing is used.
-https://docs.nerf.studio/en/latest/quickstart/export_geometry.html
+At the moment a high end NVIDIA graphics card is required severely limiting the number of machines Nerf's can be generated an viewed on on unless cloud computing is used.
+
 
 ## Nerf Rendering Basics
 ### Ray marching
 
-Neural radiance field (NeRF) techniques from volume
+Neural radiance field (NeRF) use techniques from volume
 rendering to accumulate samples of this scene representation along rays to render
-the scene from any viewpoint. 
+the scene from any viewpoint called raymarching. 
 
 <img src="https://user-images.githubusercontent.com/74843139/210166868-f167da7c-c6d0-4fbe-800e-f90f650a0f7f.png" width=450>
 <img src="https://user-images.githubusercontent.com/74843139/210168145-02534820-4851-4075-af08-6882e71651ac.png" width=450>
@@ -82,6 +82,8 @@ they are generally based on the pinhole
 Neural radiance field (NeRF) techniques from volume
 rendering to accumulate samples of this scene representation along rays to render
 the scene from any viewpoint. 
+
+While its possible to convert Nerfs to more traditional geometry its hard to preserve view dependent effects that make them interesting in first place.
 
 ![image](https://user-images.githubusercontent.com/74843139/210169324-a60bd732-afb7-455e-b540-adf8c96f2638.png)
 
