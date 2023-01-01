@@ -54,6 +54,10 @@ Don't be to disappointed if your card doesn't fit the bill. You can still run on
 ## Languages and tools
 Most of the frameworks use CUDA, specifically Tinycuda and PyTorch and a camera tracker called Colmap.
 
+## Clouds
+* Google Colab can be free or a cheap monthly plan
+* Ready-to-run **AWS Cloud Image** pre-installed with Nerfstudio and Instant-NGP: https://aws.amazon.com/marketplace/pp/prodview-j557wovfkxxbk - and Stable Diffusion is included as well ready to run
+
 ## Running on the cloud
 ### No code cloud app: Nerf as a service Lumalabs.ai (beta)
 A very easy to use no code app in closed free beta. You can sign up and just upload images or use their iOs app.
