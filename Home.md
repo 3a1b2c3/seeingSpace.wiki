@@ -1,5 +1,9 @@
 With neural rendering computer graphics and vision might be heading for the moment where we can see and remove some limiting assumptions about what it is about. Some disjoint pieces just fall into place: Computer graphics and vision now have a shared framework.
 
+Dont feel like reading but just want to try Nerfs yourself: 
+<a href="https://github.com/3a1b2c3/seeingSpace/wiki/Hands-on:-Getting-started-and-Nerf-frameworks">Getting started-and Nerf frameworks</a>
+
+
 Overview and papers:
 * TLDR: <a href="https://docs.google.com/presentation/d/1eXI6p4hGbzW6OoX3S7gc-nZbHLf5bjqtqY36pFTXLOc/edit?usp=sharing">Nerf in 10 slides</a>
 
