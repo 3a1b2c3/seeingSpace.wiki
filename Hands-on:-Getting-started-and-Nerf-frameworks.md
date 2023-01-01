@@ -101,7 +101,7 @@ Seems the most future proof at this point.
 Is the original paper and comes with a gui. **Fast and easy to use**.
 All written in CUDA, needs modest tech skills to build and not very suitable for custom development.
 Can do some rendering but has **little active development now and probably wont be a product ever**.
-Offers a single nerf model and some sdf, good way to start with Nerfs still.
+Offers a single nerf model and some sdf, not really a frame work but still a **good way to start with Nerfs**.
 
 * https://github.com/NVlabs/instant-ngp
 * NVIDIA instant Nerf uses a commercial license, please check it [here](https://github.com/NVlabs/instant-ngp)
