@@ -11,15 +11,17 @@
       - [Kaolin wisp: A PyTorch Library and Engine for Neural Fields Research](#kaolin-wisp--a-pytorch-library-and-engine-for-neural-fields-research)
       - [nvdiffrec: mesh and light reconstruction from images](#nvdiffrec--mesh-and-light-reconstruction-from-images)
   * [NeRF-Factory](#nerf-factory)
+  * [Kornia](#kornia)
+  * [Google research](#google-research)
+  * [Pytorch3d](#pytorch3d)
 - [NeRF datasets](#nerf-datasets)
 - [Popular NeRF datasets](#popular-nerf-datasets)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-
 So after seeing everybody's cool Nerfs you want to try yourself. 
-By now we are in the lucky position to have some **real choices when it comes to creating Nerf's***.
+By now we are in the lucky position to have some **real choices when it comes to creating Nerf's**.
 
 
 TLDR: Your choices will depend on your **available hardware and ability to install and run mostly python code locally or the cloud** (no actual coding required). If you want to use a fish eye camera to capture your choices are more limited as well.
@@ -144,13 +146,18 @@ This contains PyTorch-implementation of **7 popular NeRF models**
 
 ## Kornia
 I haven't tried. Let me know if you do
+
 https://github.com/kornia/kornia/releases
+* Apache License
 
 ## Google research
 I haven't tried. Let me know if you do
 
+https://github.com/google-research/google-research/blob/master/trainable_grids/Voxel_based_Radiance_Fields.ipynb
+
 ## Pytorch3d
 Some work in pytorch3d, i haven't tried. Let me know if you do
+
 https://github.com/facebookresearch/pytorch3d/tree/main/projects/nerf
 
 # NeRF datasets
