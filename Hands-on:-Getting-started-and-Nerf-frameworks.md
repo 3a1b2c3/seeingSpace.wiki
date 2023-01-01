@@ -17,7 +17,6 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 So after seeing everybody's cool Nerfs you want to try yourself. 
 By now we are in the lucky position to have some **real choices when it comes to creating Nerf's***.
@@ -33,13 +32,13 @@ Join a **Nerf discord** at https://discord.gg/bRCMhXBg or the Nerfstudio discord
 ## Hardware: NVIDIA rtx graphics card for local run
 Nerf's are expensive to compute.
 Your options will depend on whether you have a good NVIDIA graphics card available.
-This means a rtx **3 series (3060, 3070,3080 or 3090) or 4 series** graphics card with at least 8 GB RAM is needed. Those cards are most commonly found in gaming machines or above...
-Mac's or other computer using non NVIDIA brands of gpus generally wont work with NVIDIA CUDA at all which is used to accelerate Nerf computing and rendering.
+An rtx **3 series (3060, 3070, 3080 or 3090) or 4 series** graphics card with at least 8 GB RAM is needed. Those cards are most commonly found in gaming machines or above...
+Mac's or other computer using non NVIDIA brands of gpus generally won't work with NVIDIA CUDA at all which is used to accelerate Nerf computing and rendering.
 
 Don't be to disappointed if your card doesn't fit the bill. You can still run on the cloud.
 
 ## Clouds options
-Most framework can be run on the cloud but do not provide a gui there, Nerfstudio being the exception
+Most framework can be run on the cloud but do not provide a gui there, Nerfstudio being the exception.
 
 * **Google Colab** can be free or a cheap monthly plan with no setup https://colab.research.google.com. The graphic cards available are sufficient to train nerfs
 * Ready-to-run **AWS Cloud Image** pre-installed with Nerfstudio and Instant-NGP: https://aws.amazon.com/marketplace/pp/prodview-j557wovfkxxbk - and Stable Diffusion is included as well ready to run
@@ -55,6 +54,7 @@ Rapid development, but since its a beta **still unclear what the commercial prod
 
 My recommendation for a quick no code start into Nerfs.
 
+* No hardware but a phone or any camera and internet conection required
 * Friendly community and discord channel (invitation only)
 * The future pricing and **license situation is unclear** at this point
 * Mesh, texture and point cloud export
@@ -78,7 +78,7 @@ Seems the most future proof at this point.
 * Open source, Apache license, can be used commercially
 * Great documentation: https://docs.nerf.studio/en/latest/
 * Friendly discord community Nerfstudio discord at https://discord.gg/B2wb62hA
-* Native Cloud/Google Colab support with a web gui
+* rtx **3 or 4 series** graphics card for local run required but native Cloud/Google Colab support with a web gui
 * Fisheye and insta360 camera support
 * Polycam 3d integration, https://poly.cam
 * Mesh, texture and point cloud export
