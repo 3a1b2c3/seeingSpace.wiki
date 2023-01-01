@@ -43,7 +43,7 @@ Rapid development, but since its a beta **still unclear what the commercial prod
 My recommendation for a quick no code start into Nerfs.
 
 * Friendly community and discord channel
-* Fisheye and insta360 support
+* Fisheye and insta360 camera support
 * Mesh, texture and point cloud export
 * The license situation is unclear at this point
 * https://lumalabs.ai/
@@ -62,12 +62,11 @@ Seems the most future proof at this point.
 * Great documentation https://docs.nerf.studio/en/latest/
 * Friendly discord community Nerfstudio discord at https://discord.gg/B2wb62hA
 * Native Cloud/Google Colab support with a web gui
-* Fisheye and insta360 support
+* Fisheye and insta360 camera support
 * Mesh, texture and point cloud export
 * A sdf version is also available https://autonomousvision.github.io/sdfstudio/
 
-<img src="https://user-images.githubusercontent.com/74843139/210121606-2e7b05a2-9a3a-43ec-9d6f-f40a77e14e18.png" width=450> <img src="https://user-images.githubusercontent.com/74843139/210121606-2e7b05a2-9a3a-43ec-9d6f-f40a77e14e18.png" width=450>
-![image](https://user-images.githubusercontent.com/74843139/210158127-7d5ddd04-498e-4bd5-a3c1-85865b8a0349.png)
+<img src="https://user-images.githubusercontent.com/74843139/210121606-2e7b05a2-9a3a-43ec-9d6f-f40a77e14e18.png" width=450> <img src="https://user-images.githubusercontent.com/74843139/210158127-7d5ddd04-498e-4bd5-a3c1-85865b8a0349.png" width=450>
 
 ### NVIDIA Instant ngp, nvdiffrec and Kaolin wisp library
 #### NVIDIA Instant nerf
@@ -77,7 +76,7 @@ All written in CUDA, needs modest tech skills to build and not very suitable for
 
 * https://github.com/NVlabs/instant-ngp
 * NVIDIA instant Nerf uses a commercial license, please check it [here](https://github.com/NVlabs/instant-ngp)
-* Some support in their github
+* Some user support in their github
 * No Colab support but its possible torun it there
  <a href="https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu">Step by step</a>
 <img src="https://user-images.githubusercontent.com/74843139/210157689-da0dff85-6451-4759-9419-fb9e2c9a4252.png" width=450>
@@ -87,12 +86,14 @@ All written in CUDA, needs modest tech skills to build and not very suitable for
 
 #### Kaolin wisp: A PyTorch Library and Engine for Neural Fields Research
 Setup is a bit involved but it has a nice gui, great speed and fast iterations.
+More research than creator oriented.  
 Good for custom coding, library gets some some development.
 
 * Proprietary license, free for non-commercial use
-* Some support in their github https://github.com/NVIDIAGameWorks/kaolin-wisp
+* Some user support in their github https://github.com/NVIDIAGameWorks/kaolin-wisp
 * No Colab/Cloud support
 * No mesh, texture and point cloud export
+* No Fisheye and insta360 camera support
 
 <img src="https://user-images.githubusercontent.com/74843139/184026110-c4b4363f-8a97-439f-b3f6-ecb48ed12592.png" width=450><img src="https://user-images.githubusercontent.com/74843139/184026317-d393f453-634d-4098-a6d2-225233c25cbe.png" width=450>
 
@@ -109,6 +110,7 @@ https://github.com/NVlabs/nvdiffrec
 ## NeRF-Factory
 I haven't looked deeply into it but there is also 
 https://github.com/kakaobrain/NeRF-Factory
+Seems more research than creator oriented.  
 
 This contains PyTorch-implementation of 7 popular NeRF models.
     * NeRF: [[Project Page]](https://www.matthewtancik.com/nerf) [[Paper]](https://arxiv.org/abs/2003.08934) [[Code]](https://github.com/bmild/nerf)
