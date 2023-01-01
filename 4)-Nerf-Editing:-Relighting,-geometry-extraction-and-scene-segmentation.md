@@ -41,7 +41,7 @@ A point in the scene is imaged by measuring the **emitted and reflected light** 
 
 <img src="https://user-images.githubusercontent.com/74843139/135806961-3278e761-d91a-4fc7-b3bd-a58b68123fff.png" width=400><img src="https://user-images.githubusercontent.com/74843139/198822215-bcf476e7-2453-4935-a5f1-7b80ea9c0e94.png" width=400>
 
-If we solve inverse lighting we automatically know about inverse shading (the BRDF).
+If we solve inverse lighting we automatically know about inverse shading (called the BRDF).
 
 ## Relighting with 4D Incident Light Fields
 It is possible to **re-light and de-light real objects** illuminated by a 4D incident light field, representing the illumination of an environment. By exploiting the richness in angular and spatial variation of the light field, objects can be relit with a high degree of realism.
