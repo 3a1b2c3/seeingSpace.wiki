@@ -30,7 +30,7 @@ At the moment a NVIDIA series 3 or 4 rtx graphics card is required severely limi
 ### Ray marching
 
 <img src="https://user-images.githubusercontent.com/74843139/210166868-f167da7c-c6d0-4fbe-800e-f90f650a0f7f.png" width=450>
-<img src="https://user-images.githubusercontent.com/74843139/210167183-005222be-3b59-4864-a862-62d5fd45220b.png" width=450>
+<img src="https://user-images.githubusercontent.com/74843139/210168145-02534820-4851-4075-af08-6882e71651ac.png" width=450>
 
 Raytracing vs raymarching
 
@@ -51,15 +51,15 @@ For all sampling, we use Stratified samples during optimization and unmodified s
 * Source https://docs.nerf.studio/en/latest/nerfology/model_components/visualize_samplers.html
 
 ### Resolution
-### NeRF-SR: High Quality Neural Radiance Fields using Supersampling, 2022
+#### NeRF-SR: High Quality Neural Radiance Fields using Supersampling, 2022
 *https://arxiv.org/pdf/2112.01759.pdf
 
-### 4K-NeRF: High Fidelity Neural Radiance Fields at Ultra High Resolutions, 2022
+#### 4K-NeRF: High Fidelity Neural Radiance Fields at Ultra High Resolutions, 2022
 https://github.com/frozoul/4K-NeRF\
 <img src="https://user-images.githubusercontent.com/74843139/207790064-a84ee079-dbc3-44f6-ab2e-27795c91dca1.png" width=500>
 
 ### Depth, 2022
-### DoF-NeRF: Depth-of-Field Meets Neural Radiance Fields
+#### DoF-NeRF: Depth-of-Field Meets Neural Radiance Fields
 
 * https://arxiv.org/abs/2208.00945
 Neural Radiance Field (NeRF) and its variants have exhibited great success on
