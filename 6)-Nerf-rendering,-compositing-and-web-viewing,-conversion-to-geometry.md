@@ -24,14 +24,17 @@
 
 At the moment a NVIDIA series 3 or 4 rtx graphics card is required severely limiting the number of machines Nerf's can be generated an viewed on on unless cloud computing is used.
 
+![image](https://user-images.githubusercontent.com/74843139/210167866-da1c1269-6452-4fee-8f33-0d160463cbdf.png)
 
 ## Nerf Rendering Basics
 ### Ray marching
 
 <img src="https://user-images.githubusercontent.com/74843139/210166868-f167da7c-c6d0-4fbe-800e-f90f650a0f7f.png" width=450>
-<img src="https://user-images.githubusercontent.com/74843139/210166868-f167da7c-c6d0-4fbe-800e-f90f650a0f7f.png" width=450>
+<img src="https://user-images.githubusercontent.com/74843139/210167183-005222be-3b59-4864-a862-62d5fd45220b.png" width=450>
+
 Raytracing vs raymarching
-![image](https://user-images.githubusercontent.com/74843139/210167183-005222be-3b59-4864-a862-62d5fd45220b.png)
+
+<img src="https://theaisummer.com/static/neural-rendering-9426a8c169c8b05ed9970f29d6ba1a26.gif" width=450>
 
 #### In Nerfstudio
 <img src="https://user-images.githubusercontent.com/74843139/205427473-b393a6be-ba2e-4c2e-b8e3-79f914b0ba7b.png" width=500><img src="https://user-images.githubusercontent.com/74843139/205427850-cc82ee27-99fc-4cd1-a463-f11390d9636d.png" width=500>
