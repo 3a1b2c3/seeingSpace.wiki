@@ -84,6 +84,7 @@ rendering to accumulate samples of this scene representation along rays to rende
 the scene from any viewpoint. 
 
 While its possible to convert Nerfs to more traditional geometry its hard to preserve view dependent effects that make them interesting in first place.
+https://github.com/3a1b2c3/seeingSpace/wiki/4%29-Nerf-Editing%3A-Relighting%2C-mesh-extraction-and-scene-segmentation/_edit
 
 ![image](https://user-images.githubusercontent.com/74843139/210169324-a60bd732-afb7-455e-b540-adf8c96f2638.png)
 
@@ -93,13 +94,6 @@ https://github.com/bmild/nerf/blob/master/extract_mesh.ipynb), we need to first 
 
 Mesh based rendering has been around long and gpus are optimized for it. 
 
-<img src="https://user-images.githubusercontent.com/74843139/210167263-4567765a-097a-4769-bbbe-10cb1f0939ee.png " width=450>
-* https://docs.nerf.studio/en/latest/quickstart/export_geometry.html
-1. TSDF Fusion
-
-##### TSDF (truncated signed distance function) Fusion 
-is a meshing algorithm that uses depth maps to extract a surface as a mesh. This method works for all models.
-##### Poisson surface reconstruction
 
 ##### MobileNeRF: Exploiting the Polygon Rasterization Pipeline, 2022
 for Efficient Neural Field Rendering on Mobile Architectures
