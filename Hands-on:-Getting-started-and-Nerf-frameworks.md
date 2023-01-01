@@ -5,22 +5,19 @@
   * [Running on the cloud](#running-on-the-cloud)
     + [No code cloud app: Nerf as a service Lumalabs.ai (beta)](#no-code-cloud-app--nerf-as-a-service-lumalabsai--beta-)
   * [On your local machine (or hybrid with cloud/Google Colab)](#on-your-local-machine--or-hybrid-with-cloud-google-colab-)
-    + [Nerfstudios (Local and cloud), 2022](#nerfstudios--local-and-cloud---2022)
+    + [Nerfstudios (Local and cloud)](#nerfstudios--local-and-cloud-)
     + [NVIDIA Instant ngp, nvdiffrec and Kaolin wisp library](#nvidia-instant-ngp--nvdiffrec-and-kaolin-wisp-library)
-      - [NVIDIA Instant nerf, 2022](#nvidia-instant-nerf--2022)
-      - [Kaolin wisp: A PyTorch Library and Engine for Neural Fields Research, 2022](#kaolin-wisp--a-pytorch-library-and-engine-for-neural-fields-research--2022)
-      - [nvdiffrec: mesh and light reconstruction from images, 2022](#nvdiffrec--mesh-and-light-reconstruction-from-images--2022)
+      - [NVIDIA Instant nerf](#nvidia-instant-nerf)
+      - [Kaolin wisp: A PyTorch Library and Engine for Neural Fields Research](#kaolin-wisp--a-pytorch-library-and-engine-for-neural-fields-research)
+      - [nvdiffrec: mesh and light reconstruction from images](#nvdiffrec--mesh-and-light-reconstruction-from-images)
   * [NeRF-Factory](#nerf-factory)
-  * [Kornia, 2022](#kornia--2022)
-    + [Kaolin Wisp: A PyTorch Library and Engine for Neural Fields Research, 2022](#kaolin-wisp--a-pytorch-library-and-engine-for-neural-fields-research--2022)
-    + [Pytorch3D](#pytorch3d)
+  * [Kornia](#kornia)
   * [Pytorch3d](#pytorch3d)
   * [Google research](#google-research)
 - [NeRF datasets](#nerf-datasets)
   * [Popular NeRF datasets](#popular-nerf-datasets)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 
 So after seeing everybody's cool Nerfs you want to try yourself. 
 By now we are in the lucky position to have some **real choices when it comes to creating Nerf's**.
@@ -139,7 +136,7 @@ https://github.com/NVlabs/nvdiffrec
 ## NeRF-Factory
 I haven't looked deeply into it but there is also 
 https://github.com/kakaobrain/NeRF-Factory
-Seems more research than creator oriented.  
+Also seems more research than creator oriented.  
 
 This contains PyTorch-implementation of **7 popular NeRF models**
     * NeRF: [[Project Page]](https://www.matthewtancik.com/nerf) [[Paper]](https://arxiv.org/abs/2003.08934) [[Code]](https://github.com/bmild/nerf)
