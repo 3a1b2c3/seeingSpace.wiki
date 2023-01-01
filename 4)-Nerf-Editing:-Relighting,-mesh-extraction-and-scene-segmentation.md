@@ -145,8 +145,9 @@ Same authors as Nerd paper above
 
 <img src="https://user-images.githubusercontent.com/74843139/194207365-9ffe1686-9876-4090-9ca8-37f4e9f9e18e.png" width=500>
 
-### 2022 nvdiffrecmc: Textured meshes form scenes
+### 2022 nvdiffrec: Textured meshes form scenes
 https://github.com/NVlabs/nvdiffrecmc
+See https://github.com/3a1b2c3/seeingSpace/wiki/Hands-on:-Getting-started-and-Nerf-frameworks#nvdiffrec--mesh-and-light-reconstruction-from-images
 
 ## Editing and In painting
 ### Samsung SPIn-NeRF: Multiview Segmentation and Perceptual Inpainting with Neural Radiance Fields
