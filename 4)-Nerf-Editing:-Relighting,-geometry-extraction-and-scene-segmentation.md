@@ -15,13 +15,16 @@
     + [NVIDIA Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022](#nvidia-nvdiffrast---modular-primitives-for-high-performance-differentiable-rendering--2022)
     + [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections--2022)
     + [IntrinsicNeRF: Learning Intrinsic Neural Radiance Fields for Editable Novel View Synthesis, 2022](#intrinsicnerf--learning-intrinsic-neural-radiance-fields-for-editable-novel-view-synthesis--2022)
-    + [2022 nvdiffrecmc: Textured meshes form scenes](#2022-nvdiffrecmc--textured-meshes-form-scenes)
+    + [2022 nvdiffrec: Textured meshes form scenes](#2022-nvdiffrec--textured-meshes-form-scenes)
   * [Editing and In painting](#editing-and-in-painting)
     + [Samsung SPIn-NeRF: Multiview Segmentation and Perceptual Inpainting with Neural Radiance Fields](#samsung-spin-nerf--multiview-segmentation-and-perceptual-inpainting-with-neural-radiance-fields)
   * [Segmentation of 3D Scenes](#segmentation-of-3d-scenes)
     + [NeSF: Neural Semantic Fields for Generalizable Semantic Segmentation of 3D Scenes](#nesf--neural-semantic-fields-for-generalizable-semantic-segmentation-of-3d-scenes)
     + [Fine-Grained Entity Segmentation](#fine-grained-entity-segmentation)
     + [Palett Nerf, 2022](#palett-nerf--2022)
+  * [Conversion to geometry](#conversion-to-geometry)
+        * [TSDF (truncated signed distance function) Fusion](#tsdf--truncated-signed-distance-function--fusion)
+        * [Poisson surface reconstruction](#poisson-surface-reconstruction)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -170,3 +173,13 @@ https://spinnerf3d.github.io/
 
 ![image](https://user-images.githubusercontent.com/74843139/209113379-c2e8f61b-8643-4a09-9c7c-dc467d8bfad7.png)
 
+
+
+## Conversion to geometry
+<img src="https://user-images.githubusercontent.com/74843139/210167263-4567765a-097a-4769-bbbe-10cb1f0939ee.png " width=450>
+* https://docs.nerf.studio/en/latest/quickstart/export_geometry.html
+1. TSDF Fusion
+
+##### TSDF (truncated signed distance function) Fusion 
+is a meshing algorithm that uses depth maps to extract a surface as a mesh. This method works for all models.
+##### Poisson surface reconstruction
