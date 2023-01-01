@@ -1,4 +1,5 @@
 - [Shading/BRDF and light extraction](#shading-brdf-and-light-extraction)
+    + [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
   * [Relighting with 4D Incident Light Fields](#relighting-with-4d-incident-light-fields)
     + [NeRD: Neural Reflectance Decomposition from Image Collections, 2021](#nerd--neural-reflectance-decomposition-from-image-collections--2021)
     + [Neural PIL, 2022](#neural-pil--2022)
@@ -14,9 +15,13 @@
     + [NVIDIA Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022](#nvidia-nvdiffrast---modular-primitives-for-high-performance-differentiable-rendering--2022)
     + [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections--2022)
     + [IntrinsicNeRF: Learning Intrinsic Neural Radiance Fields for Editable Novel View Synthesis, 2022](#intrinsicnerf--learning-intrinsic-neural-radiance-fields-for-editable-novel-view-synthesis--2022)
-    + [2022 nvdiffrecmc](#2022-nvdiffrecmc)
+    + [2022 nvdiffrecmc: Textured meshes form scenes](#2022-nvdiffrecmc--textured-meshes-form-scenes)
   * [Editing and In painting](#editing-and-in-painting)
     + [Samsung SPIn-NeRF: Multiview Segmentation and Perceptual Inpainting with Neural Radiance Fields](#samsung-spin-nerf--multiview-segmentation-and-perceptual-inpainting-with-neural-radiance-fields)
+  * [Segmentation of 3D Scenes](#segmentation-of-3d-scenes)
+    + [NeSF: Neural Semantic Fields for Generalizable Semantic Segmentation of 3D Scenes](#nesf--neural-semantic-fields-for-generalizable-semantic-segmentation-of-3d-scenes)
+    + [Fine-Grained Entity Segmentation](#fine-grained-entity-segmentation)
+    + [Palett Nerf, 2022](#palett-nerf--2022)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -33,6 +38,7 @@ A point in the scene is imaged by measuring the **emitted and reflected light** 
 
 <img src="https://user-images.githubusercontent.com/74843139/135806961-3278e761-d91a-4fc7-b3bd-a58b68123fff.png" width=400><img src="https://user-images.githubusercontent.com/74843139/198822215-bcf476e7-2453-4935-a5f1-7b80ea9c0e94.png" width=400>
 
+If we solve inverse lighting we automatically know about inverse shading (the BRDF).
 
 ## Relighting with 4D Incident Light Fields
 It is possible to **re-light and de-light real objects** illuminated by a 4D incident light field, representing the illumination of an environment. By exploiting the richness in angular and spatial variation of the light field, objects can be relit with a high degree of realism.
