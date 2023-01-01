@@ -63,7 +63,8 @@ For all sampling, we use Stratified samples during optimization and unmodified s
 *https://arxiv.org/pdf/2112.01759.pdf
 
 #### 4K-NeRF: High Fidelity Neural Radiance Fields at Ultra High Resolutions, 2022
-https://github.com/frozoul/4K-NeRF\
+https://github.com/frozoul/4K-NeRF
+
 <img src="https://user-images.githubusercontent.com/74843139/207790064-a84ee079-dbc3-44f6-ab2e-27795c91dca1.png" width=500>
 
 ### Depth, 2022
@@ -86,7 +87,7 @@ the scene from any viewpoint.
 While its possible to convert Nerfs to more traditional geometry its hard to preserve view dependent effects that make them interesting in first place.
 https://github.com/3a1b2c3/seeingSpace/wiki/4%29-Nerf-Editing%3A-Relighting%2C-mesh-extraction-and-scene-segmentation/_edit
 
-![image](https://user-images.githubusercontent.com/74843139/210169324-a60bd732-afb7-455e-b540-adf8c96f2638.png)
+<img src="https://user-images.githubusercontent.com/74843139/210169324-a60bd732-afb7-455e-b540-adf8c96f2638.png  width=450>
 
 #### Conversion to mesh
 The neural network can also be converted to mesh in certain circumstances
