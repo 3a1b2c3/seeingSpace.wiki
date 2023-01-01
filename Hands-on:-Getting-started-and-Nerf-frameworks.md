@@ -115,7 +115,7 @@ This contains PyTorch-implementation of 7 popular NeRF models.
    * Ref-NeRF: [[Project Page]](https://dorverbin.github.io/refnerf/) [[Paper]](https://arxiv.org/abs/2112.03907) [[Code]](https://github.com/google-research/multinerf)
 * Apache License
 
-## Popular NeRF datasets
+# Popular NeRF datasets
 If you done want to use your own data here are some proven ones. License may vary
 
 *   NeRF Blender: [link](https://drive.google.com/drive/folders/128yBriW1IG_3NJ5Rp7APSTZsJqdJdfc1)
