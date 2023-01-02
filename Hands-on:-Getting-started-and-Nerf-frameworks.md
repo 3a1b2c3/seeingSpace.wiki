@@ -130,16 +130,20 @@ Good for custom coding, library gets some active development.
 
 ####  nvdiffrec: mesh and light reconstruction from images
 Technically not Nerf but joint optimization of topology, materials and lighting from multi-view image observations as described in the paper [Extracting Triangular 3D Models, Materials, and Lighting From Images](https://nvlabs.github.io/nvdiffrec/).
+
 No longer under development
 
 Recovering env maps from unmasked input
+
+https://nvlabs.github.io/nvdiffrec/
 
 <img src="https://user-images.githubusercontent.com/74843139/176844599-fdc7e08f-e13d-4dc5-823f-f86521c07b61.png" width=450> <img src="https://user-images.githubusercontent.com/74843139/189911550-49cb767b-ddd2-4ba1-a558-665b6b021e20.png" width=450>
 https://github.com/NVlabs/nvdiffrec
 
 ## NeRF-Factory
-I haven't looked deeply into it but there is also 
+I haven't looked deeply into it but there is also pytorch based
 https://github.com/kakaobrain/NeRF-Factory
+
 Also seems more research than creator oriented.  
 
 This contains PyTorch-implementation of **7 popular NeRF models**
