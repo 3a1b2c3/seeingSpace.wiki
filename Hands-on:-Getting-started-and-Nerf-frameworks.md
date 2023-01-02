@@ -167,6 +167,8 @@ https://github.com/facebookresearch/pytorch3d/tree/main/projects/nerf
 ## Google research
 I haven't tried. Let me know if you do
 
+Colab notebook about **Voxel-Based Radiance Fields using JAX and FLAX**
+ 
 https://github.com/google-research/google-research/blob/master/trainable_grids/Voxel_based_Radiance_Fields.ipynb
 
 
