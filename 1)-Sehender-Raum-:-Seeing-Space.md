@@ -2,6 +2,7 @@
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
 - [Neural Rendering, ca 1990s](#neural-rendering--ca-1990s)
+    + [Generalization](#generalization)
 - [Image-based rendering (IBR): Plenoptic function and capture](#image-based-rendering--ibr---plenoptic-function-and-capture)
   * [The plenoptic function 8D, Gabriel Lippmann, 1908](#the-plenoptic-function-8d--gabriel-lippmann--1908)
     + [The plenoptic function is also inspired by multi-faceted **insect eyes or lens arrays**](#the-plenoptic-function-is-also-inspired-by-multi-faceted---insect-eyes-or-lens-arrays--)
@@ -15,7 +16,6 @@
         * [Inverse rendering and differential rendering: explicitly reconstructing the scene](#inverse-rendering-and-differential-rendering--explicitly-reconstructing-the-scene)
       - [Novel view synthesis with neural rendering: Volume Rendering with Radiance Fields](#novel-view-synthesis-with-neural-rendering--volume-rendering-with-radiance-fields)
         * [Neural Radiance Fields (NeRF)<a name="nerf"> rendering: Representing Scenes as Neural Radiance Fields, published 2020 Mildenhall](#neural-radiance-fields--nerf--a-name--nerf---rendering--representing-scenes-as-neural-radiance-fields--published-2020-mildenhall)
-  * [Generalization](#generalization)
   * [Open problems / research topics](#open-problems---research-topics)
 - [Conclusion](#conclusion)
 
@@ -77,6 +77,15 @@ Artifacts such as ghosting, blur, holes, or seams can arise due to view-dependen
  
 <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
  
+### Generalization
+Media of any dimension can be learned by neural networks, in some cases more space efficient than with traditional storage formats.  
+
+<img src="https://user-images.githubusercontent.com/74843139/210286773-bb8fab63-2f4a-41d3-ab42-6e5cdc540f1a.png" width=500>
+
+https://twitter.com/dougblee
+
+
+
 # Image-based rendering (IBR): Plenoptic function and capture
 Computational imaging (CI) is a class of imaging systems that, starting from an imperfect physical measurement and prior
 knowledge about the class of objects or scenes being imaged, deliver estimates of a specific object or scene presented to the imaging system.
@@ -276,13 +285,6 @@ Also called **Differentiable Rendering** it promises to close the loop between c
  <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
  
 For more about Nerfs go to next chapter https://github.com/3a1b2c3/seeingSpace/wiki/2)-Nerf-(radiance-fields)-basics,-frameworks-and-real-world-uses
-
- ## Generalization
-Media of any dimension can be learned by neural networks. 
-
-<img src="https://user-images.githubusercontent.com/74843139/210286773-bb8fab63-2f4a-41d3-ab42-6e5cdc540f1a.png" width=500>
-
-https://twitter.com/dougblee
 
 
  ## Open problems / research topics
