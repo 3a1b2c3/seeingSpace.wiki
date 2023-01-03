@@ -1,4 +1,4 @@
-- ["Classic rendering" in computer graphics, 1970s](#-classic-rendering--in-computer-graphics--1970s)
+- ["Classic rendering" in computer graphics, since 1970s](#-classic-rendering--in-computer-graphics--since-1970s)
   * [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
 - [Inverse and Differential rendering (aka "Computervision")](#inverse-and-differential-rendering--aka--computervision--)
 - [Neural Rendering, ca 1990s](#neural-rendering--ca-1990s)
@@ -10,7 +10,6 @@
       - [Implicit neural scene representations](#implicit-neural-scene-representations)
         * [Input format: Local Light Field Fusion (LLFF)<a name="llff">, 2019](#input-format--local-light-field-fusion--llff--a-name--llff----2019)
         * [Multi Sphere Image, Multi-plane image (MPI)<a name="mpi">, local layered representation format and DeepMPI representation (2.5 D), 2020](#multi-sphere-image--multi-plane-image--mpi--a-name--mpi----local-layered-representation-format-and-deepmpi-representation--25-d---2020)
-        * [Point-NeRF: Point-based Neural Radiance Fields, 2022](#point-nerf--point-based-neural-radiance-fields--2022)
     + [Novel (virtual) 2D view synthesis from plenoptic samples](#novel--virtual--2d-view-synthesis-from-plenoptic-samples)
       - [3d scene reconstruction and inverse and differential rendering](#3d-scene-reconstruction-and-inverse-and-differential-rendering)
         * [Inverse rendering and differential rendering: explicitly reconstructing the scene](#inverse-rendering-and-differential-rendering--explicitly-reconstructing-the-scene)
@@ -20,7 +19,6 @@
 - [Conclusion](#conclusion)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 
 # "Classic rendering" in computer graphics, since 1970s
 Classical computer graphics methods approximate the physical process of image formation in the real world: light sources emit photons that interact with the objects in the scene, as a function of their geometry and material properties, before being recorded by a camera. This process is known as **light transport**.
@@ -278,20 +276,20 @@ Also called **Differentiable Rendering** it promises to close the loop between c
  
 For more about Nerfs go to next chapter https://github.com/3a1b2c3/seeingSpace/wiki/2)-Nerf-(radiance-fields)-basics,-frameworks-and-real-world-uses
 
+<img src="https://user-images.githubusercontent.com/74843139/210286773-bb8fab63-2f4a-41d3-ab42-6e5cdc540f1a.png" width=500>
 
+https://twitter.com/dougblee
  ## Open problems / research topics
 * Faster Training
 * Faster Inference and Rendering (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/6)-Nerf-rendering,-compositing-and-web-viewing">6) Nerf rendering, compositing and web viewing</a>)
 
 
 * Generalization
-  https://factorize-a-city.github.io/weather.html
-* * Object Category Modeling
-* * Large scale and unconstrained Images (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/3)-Nerf-for-large-scenes-and-3d-mapping:-aka-Google-live-view-and-Apple-Fly-around">3) Nerf for 3d mapping: aka Google live view and Apple Fly around</a>)
-* * [Multi-scale and multi-resolution](#multiscale)
+Media of any dimension can be learned by neural networks. 
 
-* Geometric Model Reconstruction
+<img src="https://user-images.githubusercontent.com/74843139/210286773-bb8fab63-2f4a-41d3-ab42-6e5cdc540f1a.png" width=500>
 
+https://twitter.com/dougblee
 
 
 
@@ -329,7 +327,5 @@ A lot of computer vision and graphics algorithms can be defined in a closed form
 Neural computing is very computationally expensive in part because (by design) it can’t be reduced to a closed form solution in the same way.
 Many of such closed-form contain infinite integral that are impossible to solve. We then use approximations (like Monte Carlo Markov Chain) but they take a long time to converge. It is really worth it to use a neural network to at list prototype and find the right settings before computing the final version.
  
-<img src="https://user-images.githubusercontent.com/74843139/210286773-bb8fab63-2f4a-41d3-ab42-6e5cdc540f1a.png" width=500>
 
-https://twitter.com/dougblee
 Join Nerf discord at https://discord.gg/bRCMhXBg or the Nerfstudio discord at https://discord.gg/B2wb62hA and build the future with us
