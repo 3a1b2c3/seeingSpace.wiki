@@ -329,5 +329,7 @@ A lot of computer vision and graphics algorithms can be defined in a closed form
 Neural computing is very computationally expensive in part because (by design) it can’t be reduced to a closed form solution in the same way.
 Many of such closed-form contain infinite integral that are impossible to solve. We then use approximations (like Monte Carlo Markov Chain) but they take a long time to converge. It is really worth it to use a neural network to at list prototype and find the right settings before computing the final version.
  
+<img src="https://user-images.githubusercontent.com/74843139/210286773-bb8fab63-2f4a-41d3-ab42-6e5cdc540f1a.png" width=500>
 
+https://twitter.com/dougblee
 Join Nerf discord at https://discord.gg/bRCMhXBg or the Nerfstudio discord at https://discord.gg/B2wb62hA and build the future with us
