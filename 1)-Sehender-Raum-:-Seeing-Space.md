@@ -15,6 +15,7 @@
         * [Inverse rendering and differential rendering: explicitly reconstructing the scene](#inverse-rendering-and-differential-rendering--explicitly-reconstructing-the-scene)
       - [Novel view synthesis with neural rendering: Volume Rendering with Radiance Fields](#novel-view-synthesis-with-neural-rendering--volume-rendering-with-radiance-fields)
         * [Neural Radiance Fields (NeRF)<a name="nerf"> rendering: Representing Scenes as Neural Radiance Fields, published 2020 Mildenhall](#neural-radiance-fields--nerf--a-name--nerf---rendering--representing-scenes-as-neural-radiance-fields--published-2020-mildenhall)
+  * [Generalization](#generalization)
   * [Open problems / research topics](#open-problems---research-topics)
 - [Conclusion](#conclusion)
 
@@ -276,15 +277,7 @@ Also called **Differentiable Rendering** it promises to close the loop between c
  
 For more about Nerfs go to next chapter https://github.com/3a1b2c3/seeingSpace/wiki/2)-Nerf-(radiance-fields)-basics,-frameworks-and-real-world-uses
 
-<img src="https://user-images.githubusercontent.com/74843139/210286773-bb8fab63-2f4a-41d3-ab42-6e5cdc540f1a.png" width=500>
-
-https://twitter.com/dougblee
- ## Open problems / research topics
-* Faster Training
-* Faster Inference and Rendering (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/6)-Nerf-rendering,-compositing-and-web-viewing">6) Nerf rendering, compositing and web viewing</a>)
-
-
-* Generalization
+ ## Generalization
 Media of any dimension can be learned by neural networks. 
 
 <img src="https://user-images.githubusercontent.com/74843139/210286773-bb8fab63-2f4a-41d3-ab42-6e5cdc540f1a.png" width=500>
@@ -292,7 +285,10 @@ Media of any dimension can be learned by neural networks.
 https://twitter.com/dougblee
 
 
-
+ ## Open problems / research topics
+* Faster Training
+* Faster Inference and Rendering (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/6)-Nerf-rendering,-compositing-and-web-viewing">6) Nerf rendering, compositing and web viewing</a>)
+* Generalization, learning classes of objects
 * View Synthesis for Dynamic Scenes/ Video (see <a href="https://github.com/3a1b2c3/seeingSpace/wiki/5)-Dynamic-and-generative-Nerfs-(Text-to-nerf)">5) Generative and dynamic Nerfs: Text to nerf</a>
 * * [Deformable](#deformable)/Animation 
 
