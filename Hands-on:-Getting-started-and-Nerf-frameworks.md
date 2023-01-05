@@ -22,15 +22,21 @@
 So after seeing everybody's cool Nerfs you want to try yourself. 
 By now we are in the lucky position to have some **real choices when it comes to creating Nerf's**.
 
+I will understand a framework as code base that has multiple nerf models rather than just one kind.
+
 
 TLDR: Your choices will depend on **available hardware and ability to install and run mostly python code locally or the cloud** (no actual coding required). If you want to use a **fish eye camera** to capture your choices are more limited as well. Mesh, texture and point cloud export are not standard with all implementations if you expect to use these.
-I will understand a code base that has multiple nerf models.
+
+
 
 <a href="Lumalabs.ai">Lumalabs.ai</a> is an easiest **no code option** to get started. 
 For more control pick one of **NVIDIA 
 <a href="https://docs.nerf.studio/en/latest/">instant ngp</a> or 
 <a href="https://github.com/NVlabs/instant-ngp">nerfstudio</a>**. 
 
+There is now a **Windows binary version of NVIDIA instant NGP** which should be quite starter friendly. 
+
+This is more fun with other users:
 Join a **Nerf discord** at https://discord.gg/bRCMhXBg or the Nerfstudio discord at https://discord.gg/B2wb62hA and build the future with us.
 
 # Picking a Nerf framework
@@ -102,6 +108,10 @@ Is the original paper and comes with a gui. **Fast and easy to use**.
 All written in CUDA, needs modest tech skills to build and not very suitable for custom development.
 Can do some rendering but has **little active development now and probably wont be a product ever**.
 Offers a single nerf model and some sdf, not really a frame work but still a **good way to start with Nerfs**.
+
+
+* There is now a Windows binary version of instant NGP. Just unzip and start training
+https://youtu.be/TA14yYBIRP8
 
 * https://github.com/NVlabs/instant-ngp
 * NVIDIA instant Nerf uses a commercial license, please check it [here](https://github.com/NVlabs/instant-ngp)
