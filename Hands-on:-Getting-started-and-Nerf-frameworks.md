@@ -33,10 +33,10 @@ Your choices will depend on **available hardware and ability to install and run 
 
 <a href="Lumalabs.ai">Lumalabs.ai</a> is an easiest **no code option** to get started. 
 For more control pick one of **NVIDIA 
-<a href="https://docs.nerf.studio/en/latest/">instant ngp</a> or 
+<a href="https://docs.nerf.studio/en/latest/">instant ngp</a> or open source 
 <a href="https://github.com/NVlabs/instant-ngp">nerfstudio</a>**. 
 
-There is now a **Windows binary version of NVIDIA instant NGP** which should be quite starter friendly. 
+There is now a **Windows binary version of NVIDIA <a href="https://docs.nerf.studio/en/latest/">instant ngp</a>* which should be quite starter friendly. 
 
 This is more fun with other users:
 Join a **Nerf discord** at https://discord.gg/bRCMhXBg or the Nerfstudio discord at https://discord.gg/B2wb62hA and build the future with us.
