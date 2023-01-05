@@ -37,7 +37,7 @@ For more control pick one of **NVIDIA
 <a href="https://github.com/NVlabs/instant-ngp">nerfstudio</a>**. 
 
 There is now a **Windows binary version of NVIDIA <a href="https://docs.nerf.studio/en/latest/">instant ngp</a>**.
-Should be a beginner friendly option for people with a **rtx card***. 
+Should be a beginner friendly option for people with a **rtx card**. 
 
 This is more fun with other users:
 Join a **Nerf discord** at https://discord.gg/bRCMhXBg or the Nerfstudio discord at https://discord.gg/B2wb62hA and build the future with us.
@@ -113,7 +113,7 @@ Can do some rendering but has **little active development now and probably wont 
 Offers a single nerf model and some sdf, not really a frame work but still a **good way to start with Nerfs**.
 
 
-* There is now a Windows binary version of instant NGP. Just unzip and start training
+* There is now a **Windows binary version of instant NGP**. Just unzip and start training
 https://youtu.be/TA14yYBIRP8
 
 * https://github.com/NVlabs/instant-ngp
