@@ -25,7 +25,9 @@ By now we are in the lucky position to have some **real choices when it comes to
 I will understand a framework as code base that has multiple nerf models rather than just one kind.
 
 
-TLDR: Your choices will depend on **available hardware and ability to install and run mostly python code locally or the cloud** (no actual coding required). If you want to use a **fish eye camera** to capture your choices are more limited as well. Mesh, texture and point cloud export are not standard with all implementations if you expect to use these.
+#TLDR
+
+Your choices will depend on **available hardware and ability to install and run mostly python code locally or the cloud** (no actual coding required). If you want to use a **fish eye camera** to capture your choices are more limited as well. Mesh, texture and point cloud export are not standard with all implementations if you expect to use these.
 
 
 
