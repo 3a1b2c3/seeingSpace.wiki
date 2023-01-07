@@ -40,7 +40,7 @@ There is now a **Windows binary version of NVIDIA <a href="https://docs.nerf.stu
 Should be a beginner friendly option for people with a **rtx card**. 
 
 This is more fun with other users:
-Join a **Nerf discord** at https://discord.gg/bRCMhXBg or the Nerfstudio discord at https://discord.gg/B2wb62hA and build the future with us.
+Join a **Nerf discord** at https://discord.gg/Mkp2zKzd or the Nerfstudio discord at https://discord.gg/CB2PwjBh and build the future with us.
 
 # Picking a Nerf framework
 ## Hardware: NVIDIA rtx graphics card for local run
