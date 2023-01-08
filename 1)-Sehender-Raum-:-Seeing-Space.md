@@ -169,6 +169,7 @@ While **special cameras and cameras arrangements** have been build to capture li
     
 <small><i>Source: Stanford light field camera; Right: Adobe (large) lens array, source https://cs.brown.edu/courses/csci1290/labs/lab_lightfields, "Lytro Illum", a discontinued commercially available light field camera</i></small>
  
+Newer work on those kind of hardware setups by meta https://robust-dynrf.github.io/.
 
 #### Implicit neural scene representations
 <a href="https://github.com/3a1b2c3/seeingSpace/wiki/2)-Nerf-(radiance-fields)-basics,-encodings-and-frameworks"> See also 2) Nerf (radiance fields) basics, encodings and frameworks</a>
