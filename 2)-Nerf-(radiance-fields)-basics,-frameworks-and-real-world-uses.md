@@ -119,6 +119,14 @@ https://github.com/3a1b2c3/seeingSpace/wiki/Hands-on:-Getting-started-and-Nerf-f
 ###  Product visualization
 * https://lumalabs.ai/
 
+![image](https://user-images.githubusercontent.com/74843139/213903386-f9c42cac-817d-4413-8a39-1810b752435b.png)
+
+
+* https://csm.ai/commonsim-1-generating-3d-worlds/ 
+
+![image](https://user-images.githubusercontent.com/74843139/213903613-21c7c3dd-25ab-4055-878b-b2fa7301ebbb.png)
+
+
 Result https://captures.lumalabs.ai/me
 Texture 
 ![image](https://user-images.githubusercontent.com/74843139/198239136-d1d7e141-7929-4b5c-af6a-17898165de1b.png)
