@@ -77,11 +77,10 @@ As current CityNeRF is built upon static scenes, it cannot handle inconsistency 
 #### Urban Radiance Fields
 https://urban-radiance-fields.github.io
 
+Now implemented in nerfstudio https://github.com/nerfstudio-project/nerfstudio/pull/1173
+
 <img src="https://user-images.githubusercontent.com/74843139/207987303-638d3113-069a-4929-9423-56ed30bf9d18.png" width=500>
 
-Now implemented in nerfstudio https://github.com/nerfstudio-project/nerfstudio/pull/1173
- 
-![image](https://user-images.githubusercontent.com/74843139/214010466-df1a7d8f-319e-4fd5-8727-689217eedfb5.png)
 
 #### LIDAR Constrained NeRF on Outdoor Scenes
 https://www.yigitarastunali.com/project/lidar-constrainted-nerf-on-outdoor-scenes/
