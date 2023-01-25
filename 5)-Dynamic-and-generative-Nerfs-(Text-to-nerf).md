@@ -15,6 +15,9 @@
 ### D-nerf
 https://github.com/albertpumarola/D-NeRF
 
+### K-Planes: Explicit Radiance Fields in Space, Time, and Appearance
+https://sarafridov.github.io/K-Planes/
+
 ### NeuS2
 https://vcai.mpi-inf.mpg.de/projects/NeuS2/
 
