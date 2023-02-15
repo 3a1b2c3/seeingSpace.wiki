@@ -33,9 +33,4 @@ so you can  try before buying a new gpu <a href="https://github.com/3a1b2c3/seei
 
 Join Nerf discord at https://discord.gg/bRCMhXBg or the Nerfstudio discord at https://discord.gg/B2wb62hA and build the future with us
 
-  <img
-        height="36"
-        src="https://storage.ko-fi.com/cdn/kofi2.png?v=3"
-        border="0"
-        alt="Buy Me a Coffee at ko-fi.com"
-      />
+<a href="https://ko-fi.com/G2G3IGW5P" target="_blank"> <img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" height="36" />  </a>
