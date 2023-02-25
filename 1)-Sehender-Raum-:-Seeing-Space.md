@@ -21,6 +21,12 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
+* A 1800 century analogous version of nerfs https://hackaday.com/2022/10/02/in-a-way-3d-scanning-is-over-a-century-old/
+
+<img src="https://user-images.githubusercontent.com/74843139/194728253-6328df50-9f28-4f1a-98c7-fa63d0cf68e4.png" width=450>
+<img src="https://user-images.githubusercontent.com/74843139/194728560-f87a2426-1440-4a5c-972e-f8b075530fab.png" width=250>
+
+
 # "Classic rendering" in computer graphics, since 1970s
 Classical computer graphics methods approximate the physical process of image formation in the real world: light sources emit photons that interact with the objects in the scene, as a function of their geometry and material properties, before being recorded by a camera. This process is known as **light transport**.
 The process of transforming a scene definition including cameras, lights, surface geometry and material into a simulated camera image is known as **rendering**.
@@ -115,11 +121,6 @@ Light has the properties of waves. Like ocean waves, light waves have crests and
 * **Irradiance** is the amount of light energy from one thing hitting a square meter of another each second. Photons that carry this energy have wavelengths from energetic X-rays and gamma rays to visible light to the infrared and radio. The unit of irradiance is the watt per square meter.
 * **Polarization** and **Bounce** are often omitted for simplicity
 * The full equation is also **time dependent**.
-
-* A 1800 century analogous version of this idea https://hackaday.com/2022/10/02/in-a-way-3d-scanning-is-over-a-century-old/
-
-<img src="https://user-images.githubusercontent.com/74843139/194728253-6328df50-9f28-4f1a-98c7-fa63d0cf68e4.png" width=450>
-<img src="https://user-images.githubusercontent.com/74843139/194728560-f87a2426-1440-4a5c-972e-f8b075530fab.png" width=250>
 
 
 ## Static 5D and 4D Lightfields: capture and rendering (Gabriel Lippmann, 1908)
