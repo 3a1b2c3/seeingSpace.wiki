@@ -153,6 +153,9 @@ https://alexyu.net/plenoctrees/demo/?load=https://angjookanazawa.com/plenoctree_
 
 <img src="https://user-images.githubusercontent.com/74843139/210168987-637645c8-f480-47d3-a810-36f9288602a2.png" width=500>
 
+### MERF: Memory-Efficient Radiance Fields for Real-time View Synthesis in Unbounded Scenes, 2023
+* https://merf42.github.io/ has live demos
+
 ## Compression
 ### Compressing Volumetric Radiance Fields to 1 MB, 2022
 https://github.com/AlgoHunt/VQRF
