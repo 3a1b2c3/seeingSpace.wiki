@@ -1,0 +1,14 @@
+#Chatgtp like interfaces will make generative vastly more accessible
+
+* LERF: Language Embedded Radiance Fields
+
+TL;DR: Grounding CLIP vectors volumetrically inside a NeRF allows flexible natural language queries in 3D
+
+abs: https://buff.ly/42nMomv
+project page: https://buff.ly/42nMpXB
+
+
+
+[Jina AI](https://www.linkedin.com/company/jinaai/) have created AgentChain, it can help you automate a wide range of tasks, across different modalities, has access to internet information and can also call you! Check out what else it can do here:
+
+GitHub - jina-ai/agentchain: Use Large Language Models (LLMs) for reasoning, and orchestrate multiple large models for accomplishing sophisticated tasks
