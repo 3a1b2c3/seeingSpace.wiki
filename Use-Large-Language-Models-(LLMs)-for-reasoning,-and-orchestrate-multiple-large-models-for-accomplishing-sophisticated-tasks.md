@@ -8,6 +8,9 @@ abs: https://buff.ly/42nMomv
 project page: https://buff.ly/42nMpXB
 
 ## Visual ChatGPT: Talking, Drawing and Editing with Visual Foundation Models
+demo: https://lnkd.in/eX8fKsiu
+
+## https://interconnected.org/home/2023/03/16/singularity
 
 build a system called Visual ChatGPT, incorporating different Visual Foundation Models, to enable the user to interact with ChatGPT by 1) sending and receiving not only languages but also images 2) providing complex visual questions or visual editing instructions that require the collaboration of multiple AI models with multi-steps. 3) providing feedback and asking for corrected results
 
