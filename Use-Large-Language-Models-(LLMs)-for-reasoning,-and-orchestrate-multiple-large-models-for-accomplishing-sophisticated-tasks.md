@@ -1,4 +1,5 @@
-#Chatgtp like interfaces will make generative vastly more accessible
+# Chatgtp like interfaces will make generative vastly more accessible
+Everything, everywhere all at once...
 
 ##  LERF: Language Embedded Radiance Fields
 
