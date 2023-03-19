@@ -173,7 +173,13 @@ https://spinnerf3d.github.io/
 
 ![image](https://user-images.githubusercontent.com/74843139/209113379-c2e8f61b-8643-4a09-9c7c-dc467d8bfad7.png)
 
+### LERF: Language Embedded Radiance Fields
+* Grounding CLIP vectors volumetrically inside a NeRF allows flexible natural language queries in 3D
 
+abs: https://buff.ly/42nMomv
+project page: https://buff.ly/42nMpXB
+
+![image](https://user-images.githubusercontent.com/74843139/226216682-ce095ee4-9151-4ea7-9d8f-9fa797074459.png)
 
 ## Conversion to geometry
 
