@@ -22,6 +22,7 @@
     + [NeSF: Neural Semantic Fields for Generalizable Semantic Segmentation of 3D Scenes](#nesf--neural-semantic-fields-for-generalizable-semantic-segmentation-of-3d-scenes)
     + [Fine-Grained Entity Segmentation](#fine-grained-entity-segmentation)
     + [Palett Nerf, 2022](#palett-nerf--2022)
+    + [LERF: Language Embedded Radiance Fields](#lerf--language-embedded-radiance-fields)
   * [Conversion to geometry](#conversion-to-geometry)
         * [TSDF (truncated signed distance function) Fusion](#tsdf--truncated-signed-distance-function--fusion)
         * [Poisson surface reconstruction](#poisson-surface-reconstruction)
