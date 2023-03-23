@@ -38,5 +38,9 @@ Implementation https://github.com/nerfstudio-project/nerfstudio/pull/1008/files
 * https://cassiepython.github.io/nerfart/
 ![image](https://user-images.githubusercontent.com/74843139/208082092-19e5bb09-eeb3-4e5f-ae18-6d5773a2ec01.png)
 
+###Instruct-NeRF2NeRF: Editing 3D Scenes with Instructions
+* https://instruct-nerf2nerf.github.io/
+* https://instruct-nerf2nerf.github.io/data/videos/body_transform.mp4
+
 ### Service
 https://captures.lumalabs.ai/imagine
