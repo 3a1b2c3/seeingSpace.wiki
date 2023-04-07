@@ -112,10 +112,14 @@ https://support.apple.com/en-au/guide/iphone/iph81a3f978/ios
 
 <img src="https://user-images.githubusercontent.com/74843139/188246245-493b40bf-1d5b-48f2-b79c-dbc8600433a4.png" width=500>
 
-####  NeRFusion: Fusing Radiance Fields for Large-Scale Scene Reconstruction, 2022
+#### NeRFusion: Fusing Radiance Fields for Large-Scale Scene Reconstruction, 2022
 https://arxiv.org/pdf/2203.11283.pdf
 
-### nerf compositing for avatars 
+#### Neural Fields meet Explicit Geometric Representations for Inverse Rendering of Urban Scenes, 2023
+
+abs: https://buff.ly/3KfDtLH
+project page: https://buff.ly/3m7VUdr
+### Nerf compositing for avatars 
 https://www.unite.ai/creating-full-body-deepfakes-by-combining-multiple-nerfs/
 
 <img src="https://user-images.githubusercontent.com/74843139/196308291-30b3f21e-e87e-41d7-ba0b-7e8cd6313599.png" width=500>
