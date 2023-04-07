@@ -11,7 +11,17 @@
   * [Google live view, 2022](#google-live-view--2022)
   * [Apple fly around, 2022](#apple-fly-around--2022)
   * [NeRFusion: Fusing Radiance Fields for Large-Scale Scene Reconstruction, 2022](#nerfusion--fusing-radiance-fields-for-large-scale-scene-reconstruction--2022)
-- [nerf compositing for avatars](#nerf-compositing-for-avatars)
+  * [Neural Fields meet Explicit Geometric Representations for Inverse Rendering of Urban Scenes, 2023](#neural-fields-meet-explicit-geometric-representations-for-inverse-rendering-of-urban-scenes--2023)
+- [Nerf compositing for avatars](#nerf-compositing-for-avatars)
+  * [Unconstrained Images](#unconstrained-images)
+      - [NeRF in the Wild: Neural Radiance Fields for Unconstrained Photo Collections, Martin-Brualla, 2021](#nerf-in-the-wild--neural-radiance-fields-for-unconstrained-photo-collections--martin-brualla--2021)
+      - [Crowdsampling the Plenoptic Function with NeRF, published 2020](#crowdsampling-the-plenoptic-function-with-nerf--published-2020)
+      - [NeROIC: Neural Object Capture and Rendering from Online Image Collection, 2022](#neroic--neural-object-capture-and-rendering-from-online-image-collection--2022)
+  * [Towards Instant 3D Capture (with a cell phone): Nerfies](#towards-instant-3d-capture--with-a-cell-phone---nerfies)
+  * [Neural Residual Flow Fields for Efficient Video Representations](#neural-residual-flow-fields-for-efficient-video-representations)
+- [Multi-resolution Nerfs<a name="multiscale">](#multi-resolution-nerfs-a-name--multiscale--)
+  * [MipNerf supersampling, 2021](#mipnerf-supersampling--2021)
+  * [Semantic-Aware Implicit Neural Audio-Driven Video Portrait Generation,(NeRF), 2022](#semantic-aware-implicit-neural-audio-driven-video-portrait-generation--nerf---2022)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
