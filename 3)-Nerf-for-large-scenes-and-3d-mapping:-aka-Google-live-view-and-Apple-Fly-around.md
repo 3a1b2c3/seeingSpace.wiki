@@ -11,6 +11,7 @@
   * [Google live view, 2022](#google-live-view--2022)
   * [Apple fly around, 2022](#apple-fly-around--2022)
   * [NeRFusion: Fusing Radiance Fields for Large-Scale Scene Reconstruction, 2022](#nerfusion--fusing-radiance-fields-for-large-scale-scene-reconstruction--2022)
+- [Hybrid large scale rendering](#hybrid-large-scale-rendering)
   * [Neural Fields meet Explicit Geometric Representations for Inverse Rendering of Urban Scenes, 2023](#neural-fields-meet-explicit-geometric-representations-for-inverse-rendering-of-urban-scenes--2023)
 - [Nerf compositing for avatars](#nerf-compositing-for-avatars)
   * [Unconstrained Images](#unconstrained-images)
