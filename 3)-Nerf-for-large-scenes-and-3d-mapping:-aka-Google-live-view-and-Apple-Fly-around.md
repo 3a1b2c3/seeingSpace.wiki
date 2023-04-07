@@ -53,7 +53,6 @@ https://github.com/cmusatyalab/mega-nerf
 
 ###  Combining multiple Nerfs to a map
 
-
  ##### Learning to Factorize and Relight a City, 2020
 A learning-based framework for disentangling
 outdoor scenes into temporally-varying illumination and permanent scene
@@ -133,7 +132,7 @@ https://arxiv.org/pdf/2203.11283.pdf
 abs: https://buff.ly/3KfDtLH
 project page: https://buff.ly/3m7VUdr
 
-![image](https://user-images.githubusercontent.com/74843139/230531573-2e127135-00a4-4517-81b6-eb2e97f426df.png
+![image](https://user-images.githubusercontent.com/74843139/230531820-f2d02fe2-17cb-46d4-ac42-7608750fc9e1.png)
 
 
 ### Nerf compositing for avatars 
