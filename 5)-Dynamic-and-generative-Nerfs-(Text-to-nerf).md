@@ -42,5 +42,9 @@ Implementation https://github.com/nerfstudio-project/nerfstudio/pull/1008/files
 * https://instruct-nerf2nerf.github.io/
 * https://instruct-nerf2nerf.github.io/data/videos/body_transform.mp4
 
+### DITTO-NeRF: Diffusion-based Iterative Text To Omni-directional 3D Model
+* https://janeyeon.github.io/ditto-nerf/
+![image](https://user-images.githubusercontent.com/74843139/230520904-5d5a7b92-60ca-478a-a723-d4cdd79ab030.png)
+
 ### Service
 https://captures.lumalabs.ai/imagine
