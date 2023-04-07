@@ -1,10 +1,17 @@
-- [Dynamic nerf from video with moving subjects](#dynamic-nerf-from-video-with-moving-subjects)
+- [Deformable/Animation](#deformable-animation)
   * [D-nerf](#d-nerf)
+  * [K-Planes: Explicit Radiance Fields in Space, Time, and Appearance](#k-planes--explicit-radiance-fields-in-space--time--and-appearance)
   * [NeuS2](#neus2)
 - [Text to nerf](#text-to-nerf)
   * [Dreamfusion, 2022](#dreamfusion--2022)
   * [NVIDIA magic 3d, 2022](#nvidia-magic-3d--2022)
   * [Beyond RGB: Scene-Property Synthesis with Neural Radiance Fields](#beyond-rgb--scene-property-synthesis-with-neural-radiance-fields)
+  * [NeRF-Art: Text-Driven Neural Radiance Fields Stylization, 2022](#nerf-art--text-driven-neural-radiance-fields-stylization--2022)
+  * [Instruct-NeRF2NeRF: Editing 3D Scenes with Instructions](#instruct-nerf2nerf--editing-3d-scenes-with-instructions)
+  * [DITTO-NeRF: Diffusion-based Iterative Text To Omni-directional 3D Model](#ditto-nerf--diffusion-based-iterative-text-to-omni-directional-3d-model)
+  * [Service](#service)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
