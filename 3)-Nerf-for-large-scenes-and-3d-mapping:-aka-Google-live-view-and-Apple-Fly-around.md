@@ -124,11 +124,17 @@ https://support.apple.com/en-au/guide/iphone/iph81a3f978/ios
 
 #### NeRFusion: Fusing Radiance Fields for Large-Scale Scene Reconstruction, 2022
 https://arxiv.org/pdf/2203.11283.pdf
+![image](https://user-images.githubusercontent.com/74843139/230531528-8f54e278-5709-4d3e-9246-e526664d2454.png)
 
-#### Neural Fields meet Explicit Geometric Representations for Inverse Rendering of Urban Scenes, 2023
+### Hybrid large scale rendering
+####  Neural Fields meet Explicit Geometric Representations for Inverse Rendering of Urban Scenes, 2023
 
 abs: https://buff.ly/3KfDtLH
 project page: https://buff.ly/3m7VUdr
+
+![image](https://user-images.githubusercontent.com/74843139/230531573-2e127135-00a4-4517-81b6-eb2e97f426df.png
+
+
 ### Nerf compositing for avatars 
 https://www.unite.ai/creating-full-body-deepfakes-by-combining-multiple-nerfs/
 
