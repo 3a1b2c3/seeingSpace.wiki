@@ -144,6 +144,11 @@ insertion with cast shadows.
 
 Neural G-buffer rendering To perform volume rendering
 *contains a normal map, a base color map, a material map and a depth map
+* to predict the normal
+direction for any 3D location, and estimate the normal
+vectors through volume rendering of the normal field. We
+further regularize the predicted normal directions to be consistent
+with normals computed from the gradient of SD Field
 
 abs: https://buff.ly/3KfDtLH
 project page: https://buff.ly/3m7VUdr
