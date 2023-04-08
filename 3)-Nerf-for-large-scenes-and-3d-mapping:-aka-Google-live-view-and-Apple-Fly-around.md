@@ -142,6 +142,9 @@ scene, making our representation well suited for downstream
 applications such as relighting and virtual object
 insertion with cast shadows.
 
+Neural G-buffer rendering To perform volume rendering
+*contains a normal map, a base color map, a material map and a depth map
+
 abs: https://buff.ly/3KfDtLH
 project page: https://buff.ly/3m7VUdr
 
