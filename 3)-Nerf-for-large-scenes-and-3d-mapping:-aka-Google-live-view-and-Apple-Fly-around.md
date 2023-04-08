@@ -128,6 +128,19 @@ https://arxiv.org/pdf/2203.11283.pdf
 
 ### Hybrid large scale rendering
 ####  Neural Fields meet Explicit Geometric Representations for Inverse Rendering of Urban Scenes, 2023
+our contributions as follows:
+* We propose a novel neural field representation that decomposes
+scene into geometry, spatially varying materials,
+and HDR lighting.
+* To achieve efficient ray-tracing within a neural scene representation,
+we introduce a hybrid renderer that renders
+primary rays through volumetric rendering, and models
+the secondary rays using physics-based rendering. This enables
+high-quality inverse rendering of large urban scenes.
+*We model the HDR lighting and material properties of the
+scene, making our representation well suited for downstream
+applications such as relighting and virtual object
+insertion with cast shadows.
 
 abs: https://buff.ly/3KfDtLH
 project page: https://buff.ly/3m7VUdr
