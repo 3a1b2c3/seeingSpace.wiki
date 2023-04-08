@@ -150,6 +150,11 @@ vectors through volume rendering of the normal field. We
 further regularize the predicted normal directions to be consistent
 with normals computed from the gradient of SD Field
 
+Given the G-buffer, we can now perform
+the shading pass. To this end, we first extract an explicit
+mesh S of the scene from the optimized SD field using
+marching cubes
+
 abs: https://buff.ly/3KfDtLH
 project page: https://buff.ly/3m7VUdr
 
