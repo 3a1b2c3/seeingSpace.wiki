@@ -142,6 +142,9 @@ scene, making our representation well suited for downstream
 applications such as relighting and virtual object
 insertion with cast shadows.
 
+
+<img src="https://user-images.githubusercontent.com/74843139/230715504-dc95b632-989b-4c51-9657-8dc2410fd623.png" width=500>
+
 Neural G-buffer rendering To perform volume rendering
 *contains a normal map, a base color map, a material map and a depth map
 * to predict the normal
@@ -158,7 +161,7 @@ marching cubes
 abs: https://buff.ly/3KfDtLH
 project page: https://buff.ly/3m7VUdr
 
-![image](https://user-images.githubusercontent.com/74843139/230531820-f2d02fe2-17cb-46d4-ac42-7608750fc9e1.png)
+<img src="https://user-images.githubusercontent.com/74843139/230531820-f2d02fe2-17cb-46d4-ac42-7608750fc9e1.png" width=500>
 
 
 ### Nerf compositing for avatars 
