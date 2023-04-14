@@ -22,6 +22,7 @@
   * [Neural Residual Flow Fields for Efficient Video Representations](#neural-residual-flow-fields-for-efficient-video-representations)
 - [Multi-resolution Nerfs<a name="multiscale">](#multi-resolution-nerfs-a-name--multiscale--)
   * [MipNerf supersampling, 2021](#mipnerf-supersampling--2021)
+  * [Zip-NeRF: Anti-Aliased Grid-Based Neural Radiance Fields](#zip-nerf--anti-aliased-grid-based-neural-radiance-fields)
   * [Semantic-Aware Implicit Neural Audio-Driven Video Portrait Generation,(NeRF), 2022](#semantic-aware-implicit-neural-audio-driven-video-portrait-generation--nerf---2022)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
@@ -241,6 +242,12 @@ https://github.com/google/mipnerf
 See also:
 * https://github.com/3a1b2c3/seeingSpace/wiki/Nerf-for-3d-mapping:-aka-Google-live-view-and-Apple-Fly-around
 
+#### Zip-NeRF: Anti-Aliased Grid-Based Neural Radiance Fields
+
+abs: https://buff.ly/3zZnHQm
+project page: https://buff.ly/3mw97wG
+
+![image](https://user-images.githubusercontent.com/74843139/232167328-89b58927-1462-4882-a2ef-07e7f6ef615f.png)
 
 #### Semantic-Aware Implicit Neural Audio-Driven Video Portrait Generation,(NeRF), 2022
 Animating high-fidelity **video portrait with speech audio
