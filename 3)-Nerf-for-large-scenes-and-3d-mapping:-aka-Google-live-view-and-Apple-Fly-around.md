@@ -242,12 +242,17 @@ https://github.com/google/mipnerf
 See also:
 * https://github.com/3a1b2c3/seeingSpace/wiki/Nerf-for-3d-mapping:-aka-Google-live-view-and-Apple-Fly-around
 
-#### Zip-NeRF: Anti-Aliased Grid-Based Neural Radiance Fields
+#### Zip-NeRF: Anti-Aliased Grid-Based Neural Radiance Fields, 2023
 
 abs: https://buff.ly/3zZnHQm
 project page: https://buff.ly/3mw97wG
 
 ![image](https://user-images.githubusercontent.com/74843139/232167328-89b58927-1462-4882-a2ef-07e7f6ef615f.png)
+
+#### SUDS: Scalable Urban Dynamic Scenes, 2023
+
+https://haithemturki.com/suds/
+![image](https://user-images.githubusercontent.com/74843139/232171716-90907416-a7e2-4d33-914d-3b109c977012.png)
 
 #### Semantic-Aware Implicit Neural Audio-Driven Video Portrait Generation,(NeRF), 2022
 Animating high-fidelity **video portrait with speech audio
