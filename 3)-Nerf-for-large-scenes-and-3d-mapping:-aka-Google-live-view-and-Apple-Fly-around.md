@@ -250,6 +250,13 @@ project page: https://buff.ly/3mw97wG
 ![image](https://user-images.githubusercontent.com/74843139/232167328-89b58927-1462-4882-a2ef-07e7f6ef615f.png)
 
 #### SUDS: Scalable Urban Dynamic Scenes, 2023
+two key innovations: (a) we factorize the scene
+into three separate hash table data structures to efficiently
+encode static, dynamic, and far-field radiance fields, and
+(b) we make use of unlabeled target signals consisting of
+RGB images, sparse LiDAR, off-the-shelf self-supervised
+2D descriptors, and most importantly, 2D optical flow
+
 3 components: a static branch
 that models stationary topography that is consistent across
 videos, a dynamic branch that handles both transient (e.g.,
@@ -260,6 +267,11 @@ table with scene partitioning, allowing SUDS to scale to an
 entire city spanning over 100 km2.
 
 * https://haithemturki.com/suds/
+![image](https://user-images.githubusercontent.com/74843139/232184879-e66898ac-ccf5-45a5-a728-d08ac310d5e6.png)
+
+We learn an explicit shadow field (a) as a
+pointwise reduction on static color, enabling better depth reconstruction
+and static/dynamic factorization than without (
 ![image](https://user-images.githubusercontent.com/74843139/232171716-90907416-a7e2-4d33-914d-3b109c977012.png)
 
 #### Semantic-Aware Implicit Neural Audio-Driven Video Portrait Generation,(NeRF), 2022
