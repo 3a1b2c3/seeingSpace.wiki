@@ -250,8 +250,16 @@ project page: https://buff.ly/3mw97wG
 ![image](https://user-images.githubusercontent.com/74843139/232167328-89b58927-1462-4882-a2ef-07e7f6ef615f.png)
 
 #### SUDS: Scalable Urban Dynamic Scenes, 2023
+3 components: a static branch
+that models stationary topography that is consistent across
+videos, a dynamic branch that handles both transient (e.g.,
+parked cars) and truly dynamic objects (e.g., pedestrians),
+and an environment map that handles far-field objects and
+sky. We model each branch using a multi-resolution hash
+table with scene partitioning, allowing SUDS to scale to an
+entire city spanning over 100 km2.
 
-https://haithemturki.com/suds/
+* https://haithemturki.com/suds/
 ![image](https://user-images.githubusercontent.com/74843139/232171716-90907416-a7e2-4d33-914d-3b109c977012.png)
 
 #### Semantic-Aware Implicit Neural Audio-Driven Video Portrait Generation,(NeRF), 2022
