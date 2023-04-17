@@ -26,6 +26,8 @@
   * [Conversion to geometry](#conversion-to-geometry)
         * [TSDF (truncated signed distance function) Fusion](#tsdf--truncated-signed-distance-function--fusion)
         * [Poisson surface reconstruction](#poisson-surface-reconstruction)
+        * [Poisson surface reconstruction](#poisson-surface-reconstruction-1)
+  * [nerf2mesh 2023](#nerf2mesh-2023)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
