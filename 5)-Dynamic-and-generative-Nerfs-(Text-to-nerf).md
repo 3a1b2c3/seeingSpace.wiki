@@ -7,11 +7,10 @@
   * [NVIDIA magic 3d, 2022](#nvidia-magic-3d--2022)
   * [Beyond RGB: Scene-Property Synthesis with Neural Radiance Fields](#beyond-rgb--scene-property-synthesis-with-neural-radiance-fields)
   * [NeRF-Art: Text-Driven Neural Radiance Fields Stylization, 2022](#nerf-art--text-driven-neural-radiance-fields-stylization--2022)
-  * [Instruct-NeRF2NeRF: Editing 3D Scenes with Instructions](#instruct-nerf2nerf--editing-3d-scenes-with-instructions)
+  * [Instruct-NeRF2NeRF: Editing 3D Scenes with Instructions, 2023](#instruct-nerf2nerf--editing-3d-scenes-with-instructions--2023)
+  * [NeuralField-LDM: Scene Generation with Hierarchical Latent Diffusion Models, 2023](#neuralfield-ldm--scene-generation-with-hierarchical-latent-diffusion-models--2023)
   * [DITTO-NeRF: Diffusion-based Iterative Text To Omni-directional 3D Model](#ditto-nerf--diffusion-based-iterative-text-to-omni-directional-3d-model)
   * [Service](#service)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
