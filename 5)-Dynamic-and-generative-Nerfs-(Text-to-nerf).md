@@ -45,9 +45,16 @@ Implementation https://github.com/nerfstudio-project/nerfstudio/pull/1008/files
 * https://cassiepython.github.io/nerfart/
 ![image](https://user-images.githubusercontent.com/74843139/208082092-19e5bb09-eeb3-4e5f-ae18-6d5773a2ec01.png)
 
-### Instruct-NeRF2NeRF: Editing 3D Scenes with Instructions
+### Instruct-NeRF2NeRF: Editing 3D Scenes with Instructions, 2023
 * https://instruct-nerf2nerf.github.io/
 * https://instruct-nerf2nerf.github.io/data/videos/body_transform.mp4
+Now part of Nerdfstudio 2.0
+
+### NeuralField-LDM: Scene Generation with Hierarchical Latent Diffusion Models, 2023
+https://research.nvidia.com/labs/toronto-ai/NFLDM/?=&linkId=100000199325886
+
+![image](https://user-images.githubusercontent.com/74843139/233214494-8563412a-d16c-440a-b42a-e45171d8772f.png)
+
 
 ### DITTO-NeRF: Diffusion-based Iterative Text To Omni-directional 3D Model
 * https://janeyeon.github.io/ditto-nerf/
