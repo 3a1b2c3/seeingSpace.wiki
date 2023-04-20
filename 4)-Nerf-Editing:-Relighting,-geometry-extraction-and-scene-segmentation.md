@@ -146,6 +146,13 @@ Same authors as Nerd paper above
 <img src="https://user-images.githubusercontent.com/74843139/192761239-77516cc4-d364-4de1-ba91-9e808fdf4699.png" width=500>
 
 
+###  NeAI: A Pre-convoluted Representation for Plug-and-Play Neural Ambient Illumination, 2023
+
+abs: https://buff.ly/41JfMmh
+project page: https://buff.ly/43NImF0
+![image](https://user-images.githubusercontent.com/74843139/233356671-2bdf9f32-1f62-4acb-a648-2e35acba71ed.png)
+
+
 ### IntrinsicNeRF: Learning Intrinsic Neural Radiance Fields for Editable Novel View Synthesis, 2022
 
 * https://zju3dv.github.io/intrinsic_nerf/
@@ -209,6 +216,8 @@ Mesh based rendering has been around long and gpus are optimized for it.
 <img src="https://user-images.githubusercontent.com/74843139/210167263-4567765a-097a-4769-bbbe-10cb1f0939ee.png" width=450>
 
 * https://docs.nerf.studio/en/latest/quickstart/export_geometry.html
+
+
 
 ##### TSDF (truncated signed distance function) Fusion 
 is a meshing algorithm that uses depth maps to extract a surface as a mesh. This method works for all models.
