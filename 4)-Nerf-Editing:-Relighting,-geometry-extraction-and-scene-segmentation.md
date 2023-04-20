@@ -184,6 +184,19 @@ project page: https://buff.ly/42nMpXB
 
 ![image](https://user-images.githubusercontent.com/74843139/226216682-ce095ee4-9151-4ea7-9d8f-9fa797074459.png)
 
+
+Reference-guided Controllable Inpainting of Neural Radiance Fields
+
+abs: https://buff.ly/3KVoUNX
+project page: https://buff.ly/3UPwjmq
+
+
+## Reference-guided Controllable Inpainting of Neural Radiance Fields, 2023
+abs: https://buff.ly/3KVoUNX
+project page: https://buff.ly/3UPwjmq
+![image](https://user-images.githubusercontent.com/74843139/233330900-645f0a4b-ab44-4f00-af03-c58765eac3f4.png)
+
+
 ## Conversion to geometry
 
 The neural network can also be converted to mesh in certain circumstances
