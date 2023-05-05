@@ -159,6 +159,10 @@ https://alexyu.net/plenoctrees/demo/?load=https://angjookanazawa.com/plenoctree_
 
 <img src="https://user-images.githubusercontent.com/74843139/221346615-e24d922c-6299-4f42-9b5d-3e35e7d4bb45.png" width=500>
 
+### Real-Time Neural Appearance Models, 2023
+https://research.nvidia.com/labs/rtr/neural_appearance_models
+![image](https://user-images.githubusercontent.com/74843139/236577000-d0a0daa8-1ece-4211-80a0-bcc8a811f2ff.png)
+
 
 ## Compression
 ### Compressing Volumetric Radiance Fields to 1 MB, 2022
