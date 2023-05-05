@@ -17,6 +17,7 @@
     + [PlenOctrees For Real-time Rendering of Neural Radiance Fields, 2021, NeRF-SH](#plenoctrees-for-real-time-rendering-of-neural-radiance-fields--2021--nerf-sh)
   * [Real-Time Neural Light Field on Mobile Devices, 2022](#real-time-neural-light-field-on-mobile-devices--2022)
   * [MERF: Memory-Efficient Radiance Fields for Real-time View Synthesis in Unbounded Scenes, 2023](#merf--memory-efficient-radiance-fields-for-real-time-view-synthesis-in-unbounded-scenes--2023)
+  * [Real-Time Neural Appearance Models, 2023](#real-time-neural-appearance-models--2023)
 - [Compression](#compression)
   * [Compressing Volumetric Radiance Fields to 1 MB, 2022](#compressing-volumetric-radiance-fields-to-1-mb--2022)
 
