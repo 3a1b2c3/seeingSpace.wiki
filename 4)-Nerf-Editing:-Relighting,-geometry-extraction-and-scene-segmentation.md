@@ -217,11 +217,13 @@ Mesh based rendering has been around long and gpus are optimized for it.
 
 * https://docs.nerf.studio/en/latest/quickstart/export_geometry.html
 
+### NeuralEditor: Editing Neural Radiance Fields via Manipulating Point Clouds, 2023
+https://immortalco.github.io/NeuralEditor/
+![image](https://user-images.githubusercontent.com/74843139/236797522-e7a2d946-0312-4b67-ab52-578cceb0521b.png)
 
 
 ##### TSDF (truncated signed distance function) Fusion 
 is a meshing algorithm that uses depth maps to extract a surface as a mesh. This method works for all models.
-##### Poisson surface reconstruction
 
 ##### Poisson surface reconstruction
 
