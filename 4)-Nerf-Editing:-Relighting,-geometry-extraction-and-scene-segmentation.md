@@ -145,7 +145,9 @@ Same authors as Nerd paper above
 
 <img src="https://user-images.githubusercontent.com/74843139/192761239-77516cc4-d364-4de1-ba91-9e808fdf4699.png" width=500>
 
-
+https://half-potato.gitlab.io/posts/nmf/
+[Neural Microfacet Fields - Alexander Mai's Homepage](https://half-potato.gitlab.io/posts/nmf/)
+A method for recovering materials, geometry (volumetric density), and environmental illumination from a collection of images of a scene.
 ###  NeAI: A Pre-convoluted Representation for Plug-and-Play Neural Ambient Illumination, 2023
 
 abs: https://buff.ly/41JfMmh
@@ -227,7 +229,15 @@ is a meshing algorithm that uses depth maps to extract a surface as a mesh. This
 
 ##### Poisson surface reconstruction
 
-## nerf2mesh 2023
+## nerf2mesh, 2023
+better licensing pytorch
 https://github.com/3a1b2c3/nerf2mesh
 
+## nerf2mesh, 2023
 ![image](https://user-images.githubusercontent.com/74843139/232436822-c80f4bae-de27-455b-96da-8c14ed4dd38e.png)
+![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/9dc16b7f-f2c2-4289-9d85-d60e40a3d59a)
+
+## Neural Microfacet Fields for Inverse Rendering 2023
+https://half-potato.gitlab.io/posts/nmf/
+[Neural Microfacet Fields - Alexander Mai's Homepage](https://half-potato.gitlab.io/posts/nmf/)
+A method for recovering materials, geometry (volumetric density), and environmental illumination from a collection of images of a scene.
