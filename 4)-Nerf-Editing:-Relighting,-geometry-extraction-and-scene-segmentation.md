@@ -14,6 +14,7 @@
   * [Full scene de-compositing](#full-scene-de-compositing)
     + [NVIDIA Nvdiffrast – Modular Primitives for High-Performance Differentiable Rendering, 2022](#nvidia-nvdiffrast---modular-primitives-for-high-performance-differentiable-rendering--2022)
     + [SAMURAI: Shape And Material from Unconstrained Real-world Arbitrary Image collections, 2022](#samurai--shape-and-material-from-unconstrained-real-world-arbitrary-image-collections--2022)
+    + [NeAI: A Pre-convoluted Representation for Plug-and-Play Neural Ambient Illumination, 2023](#neai--a-pre-convoluted-representation-for-plug-and-play-neural-ambient-illumination--2023)
     + [IntrinsicNeRF: Learning Intrinsic Neural Radiance Fields for Editable Novel View Synthesis, 2022](#intrinsicnerf--learning-intrinsic-neural-radiance-fields-for-editable-novel-view-synthesis--2022)
     + [2022 nvdiffrec: Textured meshes form scenes](#2022-nvdiffrec--textured-meshes-form-scenes)
   * [Editing and In painting](#editing-and-in-painting)
@@ -25,12 +26,15 @@
     + [LERF: Language Embedded Radiance Fields](#lerf--language-embedded-radiance-fields)
   * [Reference-guided Controllable Inpainting of Neural Radiance Fields, 2023](#reference-guided-controllable-inpainting-of-neural-radiance-fields--2023)
   * [Conversion to geometry](#conversion-to-geometry)
+    + [NeuralEditor: Editing Neural Radiance Fields via Manipulating Point Clouds, 2023](#neuraleditor--editing-neural-radiance-fields-via-manipulating-point-clouds--2023)
+      - [DynIBaR Neural Dynamic Image-Based Rendering, 2023](#dynibar-neural-dynamic-image-based-rendering--2023)
         * [TSDF (truncated signed distance function) Fusion](#tsdf--truncated-signed-distance-function--fusion)
         * [Poisson surface reconstruction](#poisson-surface-reconstruction)
-        * [Poisson surface reconstruction](#poisson-surface-reconstruction-1)
-  * [nerf2mesh 2023](#nerf2mesh-2023)
+  * [nerf2mesh, 2023](#nerf2mesh--2023)
+  * [Neural Microfacet Fields for Inverse Rendering 2023](#neural-microfacet-fields-for-inverse-rendering-2023)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 # Shading/BRDF and light extraction
 Over the past year (2020), we’ve learned how to make the rendering process differentiable, and turn it into a deep learning module. This sparks the imagination, because the deep learning motto is: “If it’s differentiable, we can learn through it”. If we know how to differentially go from 3D to 2D, it means we can use deep learning and backpropagation to go back from 2D to 3D as well.
