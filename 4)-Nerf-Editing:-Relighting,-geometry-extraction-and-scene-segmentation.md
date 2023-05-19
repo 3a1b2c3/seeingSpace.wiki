@@ -223,6 +223,14 @@ Mesh based rendering has been around long and gpus are optimized for it.
 https://immortalco.github.io/NeuralEditor/
 ![image](https://user-images.githubusercontent.com/74843139/236797522-e7a2d946-0312-4b67-ab52-578cceb0521b.png)
 
+[#nerf](https://www.linkedin.com/feed/hashtag/?keywords=nerf&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7065177353060061184) [#vfx](https://www.linkedin.com/feed/hashtag/?keywords=vfx&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7065177353060061184) more a swiss knife [#slowmotion](https://www.linkedin.com/feed/hashtag/?keywords=slowmotion&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7065177353060061184), 3d [#stabilsation](https://www.linkedin.com/feed/hashtag/?keywords=stabilsation&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7065177353060061184) [#stereo](https://www.linkedin.com/feed/hashtag/?keywords=stereo&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7065177353060061184) and the kitchen sink
+https://lnkd.in/gaDFaNQq
+
+#### DynIBaR Neural Dynamic Image-Based Rendering, 2023
+Retiming, Stabilization, stereo with nerf reconstruction
+https://dynibar.github.io/
+
+![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/46c7f7b7-d407-483e-823a-4cccf8535cc4)
 
 ##### TSDF (truncated signed distance function) Fusion 
 is a meshing algorithm that uses depth maps to extract a surface as a mesh. This method works for all models.
@@ -233,7 +241,6 @@ is a meshing algorithm that uses depth maps to extract a surface as a mesh. This
 better licensing pytorch
 https://github.com/3a1b2c3/nerf2mesh
 
-## nerf2mesh, 2023
 ![image](https://user-images.githubusercontent.com/74843139/232436822-c80f4bae-de27-455b-96da-8c14ed4dd38e.png)
 ![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/9dc16b7f-f2c2-4289-9d85-d60e40a3d59a)
 
