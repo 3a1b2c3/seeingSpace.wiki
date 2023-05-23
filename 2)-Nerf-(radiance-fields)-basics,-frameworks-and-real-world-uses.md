@@ -81,6 +81,10 @@ https://github.com/NVlabs/instant-ngp/raw/master/docs/assets_readme/fox.gif
 See also https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu
 * Practical tip for capturing https://www.linkedin.com/posts/jonathanstephens_how-to-capture-images-for-3d-reconstruction-activity-6979541705494597632-rlRs
 
+## Registration, 2023
+https://github.com/ripl/nerfuser
+![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/be96343a-45a6-47d0-b76a-1e196932e776)
+
 
 ## Speed optimizations
 ### Encodings
