@@ -252,3 +252,7 @@ https://github.com/3a1b2c3/nerf2mesh
 https://half-potato.gitlab.io/posts/nmf/
 [Neural Microfacet Fields - Alexander Mai's Homepage](https://half-potato.gitlab.io/posts/nmf/)
 A method for recovering materials, geometry (volumetric density), and environmental illumination from a collection of images of a scene.
+
+### https://github.com/UX-Decoder/Segment-Everything-Everywhere-All-At-Once
+https://github.com/UX-Decoder/Segment-Everything-Everywhere-All-At-Once
+![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/c17759b4-e5b9-448d-b62b-bb1cbc5f046a)
