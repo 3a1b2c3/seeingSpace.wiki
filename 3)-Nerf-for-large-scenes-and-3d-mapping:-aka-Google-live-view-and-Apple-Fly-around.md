@@ -127,6 +127,16 @@ https://support.apple.com/en-au/guide/iphone/iph81a3f978/ios
 https://arxiv.org/pdf/2203.11283.pdf
 ![image](https://user-images.githubusercontent.com/74843139/230531528-8f54e278-5709-4d3e-9246-e526664d2454.png)
 
+#### NeRFuser, 2023
+* https://github.com/3a1b2c3/nerfuser based on bnerfstudio
+![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/1f9f1455-2970-418a-9e07-94362a99ce34)
+
+
+#### PlaNeRF: SVD Unsupervised 3D Plane Regularization for NeRF Large-Scale Scene Reconstruction, 2023
+* https://arxiv.org/abs/2305.16914
+
+![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/5b5714f6-69d7-49b0-a28e-0df15d51910c)
+
 ### Hybrid large scale rendering
 ####  Neural Fields meet Explicit Geometric Representations for Inverse Rendering of Urban Scenes, 2023
 our contributions as follows:
