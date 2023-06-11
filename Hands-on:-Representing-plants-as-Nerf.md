@@ -1,3 +1,17 @@
+- [Public data sets](#public-data-sets)
+  * [Nerfs from flowers](#nerfs-from-flowers)
+  * [Tree and drones](#tree-and-drones)
+  * [Tree capture challenges](#tree-capture-challenges)
+- [Tests](#tests)
+  * [Drone flight free standing leavy tree, Orbits in 4 heights](#drone-flight-free-standing-leavy-tree--orbits-in-4-heights)
+    + [Mesh](#mesh)
+    + [Footage: High Orbit](#footage--high-orbit)
+    + [Mid](#mid)
+    + [Low](#low)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 ## Public data sets
  datasets for agriculture/forestry (mostly photo-based for ag.):
 https://github.com/blutjens/awesome-forests
