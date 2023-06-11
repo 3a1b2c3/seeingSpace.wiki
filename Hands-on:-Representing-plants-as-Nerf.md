@@ -16,12 +16,12 @@
 ## Public data sets
 ### Datasets for agriculture/forestry (mostly photo-based for ag.):
 * https://github.com/blutjens/awesome-forests
+GitHub - blutjens/awesome-forests: 🌳 A curated list of ground-truth...
+
 * https://plantcv.danforthcenter.org/pages/data.html
 * https://www.quantitative-plant.org/dataset
 
-### GitHub
-GitHub - blutjens/awesome-forests: 🌳 A curated list of ground-truth...
- A curated list of ground-truth forest datasets for the machine learning and forestry community. - GitHub - blutjens/awesome-forests: 🌳 A curated list of ground-truth forest datasets for the machi...
+
 
 ## Nerfs from flowers
 * Good fit for frequency based encoding
