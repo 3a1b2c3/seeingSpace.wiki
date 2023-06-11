@@ -1,5 +1,7 @@
 - [Public data sets](#public-data-sets)
-  * [Nerfs from flowers](#nerfs-from-flowers)
+  * [Datasets for agriculture/forestry (mostly photo-based for ag.):](#datasets-for-agriculture-forestry--mostly-photo-based-for-ag--)
+  * [GitHub](#github)
+- [Nerfs from flowers](#nerfs-from-flowers)
   * [Tree and drones](#tree-and-drones)
   * [Tree capture challenges](#tree-capture-challenges)
 - [Tests](#tests)
@@ -11,20 +13,17 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-
 ## Public data sets
- datasets for agriculture/forestry (mostly photo-based for ag.):
-https://github.com/blutjens/awesome-forests
-https://plantcv.danforthcenter.org/pages/data.html
-https://www.quantitative-plant.org/dataset
-GitHub
-GitHub - blutjens/awesome-forests: 🌳 A curated list of ground-truth...
-🌳 A curated list of ground-truth forest datasets for the machine learning and forestry community. - GitHub - blutjens/awesome-forests: 🌳 A curated list of ground-truth forest datasets for the machi...
-GitHub - blutjens/awesome-forests: 🌳 A curated list of ground-truth...
-Quantitative Plant | Image datasets
-Website presenting the available image analysis softwares and models for plants.
+### Datasets for agriculture/forestry (mostly photo-based for ag.):
+* https://github.com/blutjens/awesome-forests
+* https://plantcv.danforthcenter.org/pages/data.html
+* https://www.quantitative-plant.org/dataset
 
-### Nerfs from flowers
+### GitHub
+GitHub - blutjens/awesome-forests: 🌳 A curated list of ground-truth...
+ A curated list of ground-truth forest datasets for the machine learning and forestry community. - GitHub - blutjens/awesome-forests: 🌳 A curated list of ground-truth forest datasets for the machi...
+
+## Nerfs from flowers
 * Good fit for frequency based encoding
 * Easy to capture from ground
 <img src="https://user-images.githubusercontent.com/74843139/190413454-cf3715b8-5ea1-421e-92f5-605dd40afa7d.png" width=550>
