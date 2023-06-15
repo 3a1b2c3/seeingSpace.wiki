@@ -11,6 +11,8 @@
   * [Google live view, 2022](#google-live-view--2022)
   * [Apple fly around, 2022](#apple-fly-around--2022)
   * [NeRFusion: Fusing Radiance Fields for Large-Scale Scene Reconstruction, 2022](#nerfusion--fusing-radiance-fields-for-large-scale-scene-reconstruction--2022)
+  * [NeRFuser, 2023](#nerfuser--2023)
+  * [PlaNeRF: SVD Unsupervised 3D Plane Regularization for NeRF Large-Scale Scene Reconstruction, 2023](#planerf--svd-unsupervised-3d-plane-regularization-for-nerf-large-scale-scene-reconstruction--2023)
 - [Hybrid large scale rendering](#hybrid-large-scale-rendering)
   * [Neural Fields meet Explicit Geometric Representations for Inverse Rendering of Urban Scenes, 2023](#neural-fields-meet-explicit-geometric-representations-for-inverse-rendering-of-urban-scenes--2023)
 - [Nerf compositing for avatars](#nerf-compositing-for-avatars)
@@ -22,8 +24,10 @@
   * [Neural Residual Flow Fields for Efficient Video Representations](#neural-residual-flow-fields-for-efficient-video-representations)
 - [Multi-resolution Nerfs<a name="multiscale">](#multi-resolution-nerfs-a-name--multiscale--)
   * [MipNerf supersampling, 2021](#mipnerf-supersampling--2021)
-  * [Zip-NeRF: Anti-Aliased Grid-Based Neural Radiance Fields](#zip-nerf--anti-aliased-grid-based-neural-radiance-fields)
+  * [Zip-NeRF: Anti-Aliased Grid-Based Neural Radiance Fields, 2023](#zip-nerf--anti-aliased-grid-based-neural-radiance-fields--2023)
+  * [SUDS: Scalable Urban Dynamic Scenes, 2023](#suds--scalable-urban-dynamic-scenes--2023)
   * [Semantic-Aware Implicit Neural Audio-Driven Video Portrait Generation,(NeRF), 2022](#semantic-aware-implicit-neural-audio-driven-video-portrait-generation--nerf---2022)
+- [Google Reconstructing indoor spaces with NeRF, 2023](#google-reconstructing-indoor-spaces-with-nerf--2023)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
