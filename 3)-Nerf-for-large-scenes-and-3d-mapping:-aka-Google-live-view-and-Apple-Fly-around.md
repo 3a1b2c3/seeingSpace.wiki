@@ -294,3 +294,7 @@ generation.
 
 * https://alvinliu0.github.io/projects/SSP-NeRF
  
+### Google Reconstructing indoor spaces with NeRF, 2023
+https://ai.googleblog.com/2023/06/reconstructing-indoor-spaces-with-nerf.html
+
+![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/06b9fa0b-d8fa-4bf5-a1af-12981f8c9dd3)
