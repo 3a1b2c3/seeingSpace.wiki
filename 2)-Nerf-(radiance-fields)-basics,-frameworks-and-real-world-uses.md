@@ -87,6 +87,13 @@ https://github.com/ripl/nerfuser
 
 
 ## Speed optimizations
+### Metrics
+[What is PSNR (Peak Signal to Noise Ratio)?](https://neuralradiancefields.io/what-are-the-nerf-metrics/#what-is-psnr-peak-signal-to-noise-ratio)
+[What is SSIM (Structural Similarity Index Measure)?](https://neuralradiancefields.io/what-are-the-nerf-metrics/#what-is-ssim-structural-similarity-index-measure)
+[What is LPIPS (Learned Perceptual Image Patch Similarity)?](https://neuralradiancefields.io/what-are-the-nerf-metrics/#what-is-lpips-learned-perceptual-image-patch-similarity)
+[What is Whole-scene Average Prediction Error (WAPE)?](https://neuralradiancefields.io/what-are-the-nerf-metrics/#what-is-whole-scene-average-prediction-error-wape)
+https://neuralradiancefields.io/what-are-the-nerf-metrics/
+
 ### Encodings
 Encodings comparison https://docs.nerf.studio/en/latest/nerfology/model_components/visualize_encoders.html
 
