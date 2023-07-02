@@ -51,6 +51,10 @@ NeRF is good with complex geometries and deals with occlusion well.
 <small><i>Advances in Neural Rendering, https://arxiv.org/abs/2111.05849</i></small>
  <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
 
+####  Zip-NeRF: Anti-Aliased Grid-Based Neural Radiance Fields, 2023
+* https://jonbarron.info/zipnerf/
+* https://github.com/SuLvXiangXin/zipnerf-pytorch
+![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/1d7c72b0-961b-4417-af80-d17eef7f750f)
 
 
 
