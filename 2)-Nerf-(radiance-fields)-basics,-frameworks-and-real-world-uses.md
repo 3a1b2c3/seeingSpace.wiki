@@ -3,20 +3,21 @@
     + [The original NERf paper, 2020](#the-original-nerf-paper--2020)
   * [Nerf methods in comparison](#nerf-methods-in-comparison)
     + [Instant Neural Graphics Primitives (NGP), 2022](#instant-neural-graphics-primitives--ngp---2022)
+- [Registration, 2023](#registration--2023)
+    + [Zip-NeRF: Anti-Aliased Grid-Based Neural Radiance Fields, 2023](#zip-nerf--anti-aliased-grid-based-neural-radiance-fields--2023)
 - [Speed optimizations](#speed-optimizations)
+  * [Metrics](#metrics)
   * [Encodings](#encodings)
     + [Hash encoding](#hash-encoding)
+- [Neuralangelo: High-Fidelity Neural Surface Reconstruction, 2023](#neuralangelo--high-fidelity-neural-surface-reconstruction--2023)
+- [Open Nerf Frameworks, 2023](#open-nerf-frameworks--2023)
 - [Open Nerf Frameworks](#open-nerf-frameworks)
-  * [Kaolin Wisp: A PyTorch Library and Engine for Neural Fields Research, 2022](#kaolin-wisp--a-pytorch-library-and-engine-for-neural-fields-research--2022)
-  * [Pytorch3D](#pytorch3d)
-  * [Nerf Factory, 2022](#nerf-factory--2022)
-  * [Nerf Studio, 2022](#nerf-studio--2022)
-  * [Kornia, 2022](#kornia--2022)
 - [Known real world uses](#known-real-world-uses)
   * [3d Mapping](#3d-mapping)
   * [VR](#vr)
   * [Product visualization](#product-visualization)
   * [Video conferencing](#video-conferencing)
+  * [Film effects](#film-effects)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -51,11 +52,6 @@ NeRF is good with complex geometries and deals with occlusion well.
 <small><i>Advances in Neural Rendering, https://arxiv.org/abs/2111.05849</i></small>
  <small><i>Source: Advances in Neural Rendering, https://www.neuralrender.com/</i></small>
 
-####  Zip-NeRF: Anti-Aliased Grid-Based Neural Radiance Fields, 2023
-* https://jonbarron.info/zipnerf/
-* https://github.com/SuLvXiangXin/zipnerf-pytorch
-![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/1d7c72b0-961b-4417-af80-d17eef7f750f)
-
 
 
 * **Camera calibration** is often assumed to be a prerequisite, while in practice, this information is rarely accessible, and requires to be pre-computed with conventional techniques, such as  **Structure form motion (SfM) **. 
@@ -88,6 +84,11 @@ See also https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-goog
 ## Registration, 2023
 https://github.com/ripl/nerfuser
 ![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/be96343a-45a6-47d0-b76a-1e196932e776)
+
+####  Zip-NeRF: Anti-Aliased Grid-Based Neural Radiance Fields, 2023
+* https://jonbarron.info/zipnerf/
+* https://github.com/SuLvXiangXin/zipnerf-pytorch
+![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/1d7c72b0-961b-4417-af80-d17eef7f750f)
 
 
 ## Speed optimizations
