@@ -21,6 +21,12 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
+## Capture 
+### NeRF at CVPR23: Arbitrary Camera Trajectories 
+https://betterprogramming.pub/nerf-at-cvpr23-arbitrary-camera-trajectories-5a015cfc9d63
+
+![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/73ea76a0-bae2-4e59-90b1-84db76a56335)
+
 ## Neural implicit surfaces
 
 <img src="https://user-images.githubusercontent.com/74843139/208043306-8ec9f672-a77c-4483-a924-e85f2a12e8a4.png" width=600>
