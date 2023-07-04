@@ -21,11 +21,6 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-## Capture 
-### NeRF at CVPR23: Arbitrary Camera Trajectories 
-https://betterprogramming.pub/nerf-at-cvpr23-arbitrary-camera-trajectories-5a015cfc9d63
-
-![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/73ea76a0-bae2-4e59-90b1-84db76a56335)
 
 ## Neural implicit surfaces
 
@@ -85,6 +80,13 @@ Implementation of four neural graphics primitives, being neural radiance fields 
 
 https://github.com/NVlabs/instant-ngp/raw/master/docs/assets_readme/fox.gif
 See also https://github.com/3a1b2c3/seeingSpace/wiki/NVIDIA-instant-Nerf-on-google-colab,-train-a-nerf-without-a-massive-gpu
+
+
+## Capture 
+### NeRF at CVPR23: Arbitrary Camera Trajectories 
+https://betterprogramming.pub/nerf-at-cvpr23-arbitrary-camera-trajectories-5a015cfc9d63
+
+![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/73ea76a0-bae2-4e59-90b1-84db76a56335)
 * Practical tip for capturing https://www.linkedin.com/posts/jonathanstephens_how-to-capture-images-for-3d-reconstruction-activity-6979541705494597632-rlRs
 
 ## Registration, 2023
