@@ -59,6 +59,12 @@ NeRF-W was one of the first follow-up works on NeRF, and optimizes a latent appe
 
 Neural Reflectance Fields improve on NeRF by adding a local reflection model in addition to density. It yields impressive relighting results, albeit from single point light sources. NeRV uses a second “visibility” MLP to support arbitrary environment lighting and “one-bounce” indirect illumination.
 
+
+### NeRFNeR: Neural Radiance Fields with Reflections
+https://bennyguo.github.io/nerfren/
+![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/d0a2ddf5-1bda-41e6-8adf-936996027aaf)
+
+
 <img src="https://user-images.githubusercontent.com/74843139/137584259-4e0a264d-8758-4775-aa75-5ea72c18e585.png" width=500>
 
                                                                                                                 
