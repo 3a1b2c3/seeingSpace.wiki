@@ -268,3 +268,8 @@ A method for recovering materials, geometry (volumetric density), and environmen
 ### https://github.com/UX-Decoder/Segment-Everything-Everywhere-All-At-Once
 https://github.com/UX-Decoder/Segment-Everything-Everywhere-All-At-Once
 ![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/c17759b4-e5b9-448d-b62b-bb1cbc5f046a)
+
+
+### Relighting Neural Radiance Fields with Shadow and Highlight Hints, SIGGRAPH 2023
+https://nrhints.github.io/
+![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/8c5115f4-2871-4ed1-a20f-c6f725496fe4)
