@@ -1,6 +1,7 @@
-- [Shading/BRDF and light extraction](#shading-brdf-and-light-extraction)
+-- [Shading/BRDF and light extraction](#shading-brdf-and-light-extraction)
     + [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
   * [Relighting with 4D Incident Light Fields](#relighting-with-4d-incident-light-fields)
+    + [NeRFNeR: Neural Radiance Fields with Reflections](#nerfner--neural-radiance-fields-with-reflections)
     + [NeRD: Neural Reflectance Decomposition from Image Collections, 2021](#nerd--neural-reflectance-decomposition-from-image-collections--2021)
     + [Neural PIL, 2022](#neural-pil--2022)
     + [NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination, 2021](#nerfactor--neural-factorization-of-shape-and-reflectance-under-an-unknown-illumination--2021)
@@ -26,15 +27,17 @@
     + [LERF: Language Embedded Radiance Fields](#lerf--language-embedded-radiance-fields)
   * [Reference-guided Controllable Inpainting of Neural Radiance Fields, 2023](#reference-guided-controllable-inpainting-of-neural-radiance-fields--2023)
   * [Conversion to geometry](#conversion-to-geometry)
+  * [Gap filling with diffusion, 2023](#gap-filling-with-diffusion--2023)
     + [NeuralEditor: Editing Neural Radiance Fields via Manipulating Point Clouds, 2023](#neuraleditor--editing-neural-radiance-fields-via-manipulating-point-clouds--2023)
       - [DynIBaR Neural Dynamic Image-Based Rendering, 2023](#dynibar-neural-dynamic-image-based-rendering--2023)
         * [TSDF (truncated signed distance function) Fusion](#tsdf--truncated-signed-distance-function--fusion)
         * [Poisson surface reconstruction](#poisson-surface-reconstruction)
   * [nerf2mesh, 2023](#nerf2mesh--2023)
   * [Neural Microfacet Fields for Inverse Rendering 2023](#neural-microfacet-fields-for-inverse-rendering-2023)
+    + [https://github.com/UX-Decoder/Segment-Everything-Everywhere-All-At-Once](#https---githubcom-ux-decoder-segment-everything-everywhere-all-at-once)
+    + [Relighting Neural Radiance Fields with Shadow and Highlight Hints, SIGGRAPH 2023](#relighting-neural-radiance-fields-with-shadow-and-highlight-hints--siggraph-2023)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 
 # Shading/BRDF and light extraction
 Over the past year (2020), we’ve learned how to make the rendering process differentiable, and turn it into a deep learning module. This sparks the imagination, because the deep learning motto is: “If it’s differentiable, we can learn through it”. If we know how to differentially go from 3D to 2D, it means we can use deep learning and backpropagation to go back from 2D to 3D as well.
