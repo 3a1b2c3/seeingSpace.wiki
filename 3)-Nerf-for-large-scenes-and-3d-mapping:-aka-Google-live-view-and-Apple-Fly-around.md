@@ -113,6 +113,15 @@ Video results can be found on the project website [waymo.com/research/block-nerf
 * Unofficial implementation https://github.com/dvlab-research/BlockNeRFPytorch
 
 
+#### Manhattan Scenes with Unknown Manhattan Frame" was accepted to ICCV23. 
+Nikola Popovic, Danda Pani Paudel, Luc Van Gool
+
+*arXiv: https://arxiv.org/abs/2212.01331
+![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/b527e9e5-db99-436b-beb4-9ba5b789b83c)
+
+
+
+
 #### Google live view, 2022
 Uses Pixelstreaming, since google and apple are actively competing who is first techical detauls on both solutions are sparse 
 
