@@ -112,6 +112,12 @@ Also used for generative code in https://nv-tlabs.github.io/GET3D/
 
 ![image](https://user-images.githubusercontent.com/74843139/193070826-8d9b8262-a57d-4876-9cba-22539637e2a8.png)
 
+ 
+
+### DE-NeRF: DEcoupled Neural Radiance Fields for View-Consistent Appearance Editing and High-Frequency Environmental Relighting, 2023
+http://geometrylearning.com/DE-NeRF/
+![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/f3179fe5-0334-4fb0-9327-df7f6683ad95)
+
 ### Global illumination, 2022
 #### Neural Radiance Transfer Fields for Relightable Novel-view Synthesis with Global Illumination, 2022
 Main limitation of all other methods is the simplified shading model, not accounting for global illumination or shadows.
