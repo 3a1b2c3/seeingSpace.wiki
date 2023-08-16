@@ -1,4 +1,4 @@
--- [Shading/BRDF and light extraction](#shading-brdf-and-light-extraction)
+- [Shading/BRDF and light extraction](#shading-brdf-and-light-extraction)
     + [The rendering equation<a name="requation"> (published in 1986)](#the-rendering-equation-a-name--requation----published-in-1986-)
   * [Relighting with 4D Incident Light Fields](#relighting-with-4d-incident-light-fields)
     + [NeRFNeR: Neural Radiance Fields with Reflections](#nerfner--neural-radiance-fields-with-reflections)
@@ -7,6 +7,7 @@
     + [NeRFactor: Neural Factorization of Shape and Reflectance Under an Unknown Illumination, 2021](#nerfactor--neural-factorization-of-shape-and-reflectance-under-an-unknown-illumination--2021)
     + [PhySG: Inverse Rendering with Spherical Gaussians for Physics-based Material Editing and Relighting, 2021](#physg--inverse-rendering-with-spherical-gaussians-for-physics-based-material-editing-and-relighting--2021)
     + [NVIDIA DIB-R++: Learning to Predict Lighting and Material with a Hybrid Differentiable Renderer, 2021](#nvidia-dib-r----learning-to-predict-lighting-and-material-with-a-hybrid-differentiable-renderer--2021)
+    + [DE-NeRF: DEcoupled Neural Radiance Fields for View-Consistent Appearance Editing and High-Frequency Environmental Relighting, 2023](#de-nerf--decoupled-neural-radiance-fields-for-view-consistent-appearance-editing-and-high-frequency-environmental-relighting--2023)
     + [Global illumination, 2022](#global-illumination--2022)
       - [Neural Radiance Transfer Fields for Relightable Novel-view Synthesis with Global Illumination, 2022](#neural-radiance-transfer-fields-for-relightable-novel-view-synthesis-with-global-illumination--2022)
     + [Efficient and Differentiable Shadow Computation for Inverse Problems, 2022](#efficient-and-differentiable-shadow-computation-for-inverse-problems--2022)
