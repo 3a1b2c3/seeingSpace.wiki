@@ -130,15 +130,22 @@ The term peak signal-to-noise ratio (PSNR) is an expression for the ratio betwee
 <img src="https://user-images.githubusercontent.com/74843139/192751685-362f781e-ee10-45ab-9dd3-7c592be1aa07.png" width=550>
 https://github.com/NVlabs/instant-ngp
 
-## Neuralangelo: High-Fidelity Neural Surface Reconstruction, 2023
+## Capture
+### optimal-camera-placements-for-nerfs-in-subject-free-spaces, 223
+https://neuralradiancefields.io/optimal-camera-placements-for-nerfs-in-subject-free-spaces/
+
+## Light fields without nerf
+### Neuralangelo: High-Fidelity Neural Surface Reconstruction, 2023
+* https://github.com/NVlabs/neuralangelo
 ![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/8dc89ee1-19af-4630-be9e-7ab48cc8b495)
 
+
+### Gaussian splatting, 2023
+* https://github.com/graphdeco-inria/gaussian-splatting
 
 ## Open Nerf Frameworks, 2023
 https://research.nvidia.com/labs/dir/neuralangelo/
 
-
-## Open Nerf Frameworks
 https://github.com/3a1b2c3/seeingSpace/wiki/Hands-on:-Getting-started-and-Nerf-frameworks
 
 ## Known real world uses
