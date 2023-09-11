@@ -147,6 +147,8 @@ https://neuralradiancefields.io/optimal-camera-placements-for-nerfs-in-subject-f
 
 ### Gaussian splatting, 2023
 * https://github.com/graphdeco-inria/gaussian-splatting
+![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/a29d96b1-c95e-498c-adf4-5dc73f16e82c)
+But what are 3D Gaussians? They are a generalization of 1D Gaussians (the bell curve) to 3D. Essentially they are ellipsoids in 3D space, with a center, a scale, a rotation, and "softened edges". https://www.reshot.ai/3d-gaussian-splatting
 
 ## Open Nerf Frameworks, 2023
 https://research.nvidia.com/labs/dir/neuralangelo/
