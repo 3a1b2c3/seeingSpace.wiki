@@ -60,19 +60,6 @@ NeRF is good with complex geometries and deals with occlusion well.
 
 
 ### Capture
-Inconsistent Lighting: the NeRF model is sensitive to lighting. Do your best to keep the lighting uniform for all images.
-Non-uniform Radius: the best practice is to make sure your camera always lies on the “Meridian”
-Missing Views: make sure to take overlapping images when walking round the object.
-Blurry images: try to hold your phone steady when taking pictures
-
-How many windows give you a view of it (Observation Frequency).
-How varied the angles of those windows are (Angular Distribution).
-The importance of observing less-seen parts more than parts you’ve seen a lot
-
-* https://neuralradiancefields.io/optimal-camera-placements-for-nerfs-in-subject-free-spaces/
-* https://neuralradiancefields.io/nerf-gets-campy/
-![image](https://github.com/3a1b2c3/seeingSpace/assets/74843139/f9a5167b-06d2-4e87-b862-a5d84286d16b)
-
 #### Camera calibration
 * **Camera calibration** is often assumed to be a prerequisite, while in practice, this information is rarely accessible, and requires to be pre-computed with conventional techniques, such as  **Structure form motion (SfM) **. 
 * A common SfM frame work is Colmap https://colmap.github.io/
