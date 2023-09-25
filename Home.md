@@ -3,6 +3,7 @@ With neural rendering computer graphics and vision might be heading for the mome
 Dont feel like reading but just want to try Nerfs yourself: 
 <a href="https://github.com/3a1b2c3/seeingSpace/wiki/Hands-on:-Getting-started-and-Nerf-frameworks">Getting started-and Nerf frameworks</a>
 
+https://youtu.be/sr1LG47J5uc?si=l4K59vOOlJyRv6KH nerf 101 video
 
 Overview and papers:
 * TLDR: <a href="https://docs.google.com/presentation/d/1eXI6p4hGbzW6OoX3S7gc-nZbHLf5bjqtqY36pFTXLOc/edit?usp=sharing">Nerf in 10 slides</a> or my blog bost on the topic https://neuralradiancefields.io/history-of-neural-radiance-fields/
